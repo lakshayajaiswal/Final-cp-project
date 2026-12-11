@@ -34,9 +34,9 @@ const WIZARD_STEPS = [
     question_kn: 'ನಿಮ್ಮ ಸಾಮಾಜಿಕ ವರ್ಗ ಯಾವುದು?',
     question_en: 'What is your social category?',
     options: [
-      { value: 'SC',       label_kn: 'ಪರಿಶಿಷ್ಟ ಜಾತಿ (SC)',         label_en: 'Scheduled Caste (SC)' },
-      { value: 'ST',       label_kn: 'ಪರಿಶಿಷ್ಟ ಪಂಗಡ (ST)',         label_en: 'Scheduled Tribe (ST)' },
-      { value: 'OBC',      label_kn: 'ಇತರ ಹಿಂದುಳಿದ ವರ್ಗ (OBC)',    label_en: 'Other Backward Class (OBC)' },
+      { value: 'SC',       label_kn: 'ಪರಿಶಿಷ್ಟ ಜಾತಿ',               label_en: 'Scheduled Caste (SC)' },
+      { value: 'ST',       label_kn: 'ಪರಿಶಿಷ್ಟ ಪಂಗಡ',               label_en: 'Scheduled Tribe (ST)' },
+      { value: 'OBC',      label_kn: 'ಇತರ ಹಿಂದುಳಿದ ವರ್ಗ',          label_en: 'Other Backward Class (OBC)' },
       { value: 'General',  label_kn: 'ಸಾಮಾನ್ಯ ವರ್ಗ',               label_en: 'General Category' },
       { value: 'Minority', label_kn: 'ಅಲ್ಪಸಂಖ್ಯಾತ',                label_en: 'Minority' }
     ]
@@ -47,9 +47,9 @@ const WIZARD_STEPS = [
     question_kn: 'ನಿಮ್ಮ ಪಡಿತರ ಚೀಟಿ ವಿಧ ಯಾವುದು?',
     question_en: 'What type of ration card do you hold?',
     options: [
-      { value: 'AAY',  label_kn: 'ಅಂತ್ಯೋದಯ (AAY)',               label_en: 'Antyodaya (AAY)' },
-      { value: 'BPL',  label_kn: 'ಬಡತನ ರೇಖೆ ಕೆಳಗಿನವರು (BPL)',    label_en: 'Below Poverty Line (BPL)' },
-      { value: 'APL',  label_kn: 'ಬಡತನ ರೇಖೆ ಮೇಲಿನವರು (APL)',    label_en: 'Above Poverty Line (APL)' },
+      { value: 'AAY',  label_kn: 'ಅಂತ್ಯೋದಯ',                    label_en: 'Antyodaya (AAY)' },
+      { value: 'BPL',  label_kn: 'ಬಡತನ ರೇಖೆ ಕೆಳಗಿನವರು (ಬಿಪಿಎಲ್)',  label_en: 'Below Poverty Line (BPL)' },
+      { value: 'APL',  label_kn: 'ಬಡತನ ರೇಖೆ ಮೇಲಿನವರು (ಎಪಿಎಲ್)',   label_en: 'Above Poverty Line (APL)' },
       { value: 'none', label_kn: 'ಪಡಿತರ ಚೀಟಿ ಇಲ್ಲ',              label_en: 'No Ration Card' }
     ]
   },
@@ -59,11 +59,11 @@ const WIZARD_STEPS = [
     question_kn: 'ನಿಮ್ಮ ವಾರ್ಷಿಕ ಕುಟುಂಬ ಆದಾಯ ಎಷ್ಟು?',
     question_en: 'What is your annual household income?',
     options: [
-      { value: 50000,  label_kn: 'Rs.50,000 ವರೆಗೆ',           label_en: 'Up to Rs.50,000' },
-      { value: 100000, label_kn: 'Rs.50,001 - Rs.1,00,000',    label_en: 'Rs.50,001 - Rs.1,00,000' },
-      { value: 200000, label_kn: 'Rs.1,00,001 - Rs.2,00,000',  label_en: 'Rs.1,00,001 - Rs.2,00,000' },
-      { value: 500000, label_kn: 'Rs.2,00,001 - Rs.5,00,000',  label_en: 'Rs.2,00,001 - Rs.5,00,000' },
-      { value: 999999, label_kn: 'Rs.5,00,000 ಮೇಲೆ',           label_en: 'Above Rs.5,00,000' }
+      { value: 50000,  label_kn: '₹೫೦,೦೦೦ ವರೆಗೆ',               label_en: 'Up to Rs.50,000' },
+      { value: 100000, label_kn: '₹೫೦,೦೦೧ – ₹೧,೦೦,೦೦೦',         label_en: 'Rs.50,001 - Rs.1,00,000' },
+      { value: 200000, label_kn: '₹೧,೦೦,೦೦೧ – ₹೨,೦೦,೦೦೦',       label_en: 'Rs.1,00,001 - Rs.2,00,000' },
+      { value: 500000, label_kn: '₹೨,೦೦,೦೦೧ – ₹೫,೦೦,೦೦೦',       label_en: 'Rs.2,00,001 - Rs.5,00,000' },
+      { value: 999999, label_kn: '₹೫,೦೦,೦೦೦ ಕ್ಕಿಂತ ಹೆಚ್ಚು',     label_en: 'Above Rs.5,00,000' }
     ]
   },
   {

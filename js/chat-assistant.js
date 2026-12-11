@@ -108,12 +108,12 @@
     refreshLocaleStrings() {
       const lang = getLang();
       this.fab.textContent = t('chat.fab', '🤖 ಸಹಾಯಕ', '🤖 AI Helper');
-      this.fab.setAttribute('aria-label', t('chat.title', 'ಗ್ರಾಮ ಕಲ್ಯಾಣ AI ಸಹಾಯಕ', 'GramKalyan AI Assistant'));
-      this.titleEl.textContent = t('chat.title', 'ಗ್ರಾಮ ಕಲ್ಯಾಣ AI ಸಹಾಯಕ', 'GramKalyan AI Assistant');
+      this.fab.setAttribute('aria-label', t('chat.title', 'ಗ್ರಾಮ ಕಲ್ಯಾಣ ಸಹಾಯಕ', 'GramKalyan AI Assistant'));
+      this.titleEl.textContent = t('chat.title', 'ಗ್ರಾಮ ಕಲ್ಯಾಣ ಸಹಾಯಕ', 'GramKalyan AI Assistant');
       this.closeBtn.setAttribute('aria-label', t('chat.close', 'ಮುಚ್ಚಿ', 'Close'));
       this.disclosureEl.textContent = t(
         'chat.disclosure',
-        'ಗಮನಿಸಿ: ಇದು ಪರಿಶೀಲಿಸಿದ ಯೋಜನೆಗಳ ಆಧಾರದ ಮೇಲೆ ಮಾತ್ರ ಉತ್ತರಿಸುವ AI ಸಹಾಯಕ. ಆಧಾರ್, ಬ್ಯಾಂಕ್ ಅಥವಾ ರಹಸ್ಯ ಸಂಖ್ಯೆಗಳನ್ನು ಟೈಪ್ ಮಾಡಬೇಡಿ.',
+        'ಗಮನಿಸಿ: ಇದು ಪರಿಶೀಲಿಸಿದ ಯೋಜನೆಗಳ ಆಧಾರದ ಮೇಲೆ ಮಾತ್ರ ಉತ್ತರಿಸುವ ಸ್ವಯಂಚಾಲಿತ ಸಹಾಯಕ. ಆಧಾರ್, ಬ್ಯಾಂಕ್ ಅಥವಾ ರಹಸ್ಯ ಸಂಖ್ಯೆಗಳನ್ನು ಟೈಪ್ ಮಾಡಬೇಡಿ.',
         'AI Notice: Answers are grounded strictly in verified GramKalyan schemes. Do NOT enter Aadhaar, bank, or phone numbers.'
       );
       this.inputEl.placeholder = t('chat.placeholder', 'ಯೋಜನೆ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಕೇಳಿ...', 'Ask about a welfare scheme...');
@@ -326,7 +326,7 @@
         this.appendMessage(
           lang === 'en'
             ? 'AI service is not configured yet. Browse verified schemes directly below:'
-            : 'AI ಸೇವೆ ಇನ್ನೂ ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ. ದಯವಿಟ್ಟು ಕೆಳಗಿನ ಲಿಂಕ್‌ಗಳಿಂದ ಯೋಜನೆಗಳನ್ನು ನೋಡಿ:',
+            : 'ಸಹಾಯಕ ಸೇವೆ ಪ್ರಸ್ತುತ ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ. ದಯವಿಟ್ಟು ಕೆಳಗಿನ ಲಿಂಕ್‌ಗಳಿಂದ ಯೋಜನೆಗಳನ್ನು ನೋಡಿ:',
           'bot',
           [],
           this.buildOfflineFallbackLinks()
@@ -368,7 +368,7 @@
                   : 'ಸ್ವಲ್ಪ ಸಮಯದಲ್ಲಿ ಹೆಚ್ಚಿನ ಪ್ರಶ್ನೆಗಳನ್ನು ಕಳುಹಿಸಲಾಗಿದೆ. ದಯವಿಟ್ಟು 1 ನಿಮಿಷ ಕಾಯಿರಿ.')
               : (lang === 'en'
                   ? 'Unable to reach AI assistant right now. Please use our verified catalog below.'
-                  : 'AI ಸಹಾಯಕ ಈಗ ಲಭ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಕೆಳಗಿನ ಪರಿಶೀಲಿಸಿದ ಪಟ್ಟಿಯನ್ನು ಬಳಸಿ.')
+                  : 'ಸಹಾಯಕ ಸೇವೆ ಈಗ ಲಭ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಕೆಳಗಿನ ಪರಿಶೀಲಿಸಿದ ಪಟ್ಟಿಯನ್ನು ಬಳಸಿ.')
           );
           this.appendMessage(fallbackMsg, 'bot', [], this.buildOfflineFallbackLinks());
           return;

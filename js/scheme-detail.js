@@ -379,7 +379,7 @@ class SchemeDetailEngine {
         }
         const defaultDate = new Date(Date.now() + 7 * 86400000).toISOString().split('T')[0];
         const promptText = currentLang === 'kn'
-          ? 'ನೆನಪಿಸುವ ದಿನಾಂಕ ನಮೂದಿಸಿ (YYYY-MM-DD):'
+          ? 'ನೆನಪಿಸುವ ದಿನಾಂಕ ನಮೂದಿಸಿ (ವರ್ಷ-ತಿಂಗಳು-ದಿನಾಂಕ, ಉದಾ: ೨೦೨೬-೧೨-೩೧ ಅಥವಾ 2026-12-31):'
           : 'Enter reminder target date (YYYY-MM-DD):';
         const chosenDate = window.prompt(promptText, defaultDate);
         if (!chosenDate || !/^\d{4}-\d{2}-\d{2}$/.test(chosenDate.trim())) {

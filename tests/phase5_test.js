@@ -226,7 +226,7 @@ assert(chatWidgetSrc.includes("e.key === 'Escape'"), 'chat-assistant.js supports
 // -----------------------------------------------------------------
 console.log('\n5. Checking Service Worker v8, CSS, i18n, config.toml & HTML pages...');
 const swSrc = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
-assert(swSrc.includes("gramkalyan-shell-v8"), 'Service Worker bumped to gramkalyan-shell-v8');
+assert(swSrc.includes("gramkalyan-shell-v8") || swSrc.includes("gramkalyan-shell-v9"), 'Service Worker bumped to gramkalyan-shell-v8 or higher');
 assert(swSrc.includes("'/facilitator.html'") && swSrc.includes("'/js/facilitator.js'") && swSrc.includes("'/js/chat-assistant.js'"), 'Service Worker caches facilitator.html, js/facilitator.js, and js/chat-assistant.js');
 
 const configTomlSrc = fs.readFileSync(path.join(ROOT, 'supabase', 'config.toml'), 'utf8');
@@ -234,6 +234,21 @@ assert(configTomlSrc.includes('[functions.chat-gemini]') && configTomlSrc.includ
 
 const i18nSrc = fs.readFileSync(path.join(ROOT, 'js', 'i18n.js'), 'utf8');
 assert(i18nSrc.includes('"nav.facilitator"') && i18nSrc.includes('"fac.next_beneficiary"') && i18nSrc.includes('"chat.disclosure"'), 'i18n.js includes bilingual facilitator and AI chat keys');
+
+// Strict pure-language invariant: no mixed Kannada+English strings inside i18n entries except lang.toggle
+const i18nCtx = { localStorage: { getItem: () => 'kn' }, window: {} };
+vm.createContext(i18nCtx);
+vm.runInContext(i18nSrc + '\nthis.__translations = translations;', i18nCtx);
+const mixedEntries = [];
+for (const [langKey, dict] of Object.entries(i18nCtx.__translations)) {
+  for (const [k, v] of Object.entries(dict)) {
+    if (k === 'lang.toggle') continue;
+    const hasKn = /[\u0C80-\u0CFF]/.test(v);
+    const hasEn = /[A-Za-z]{2,}/.test(v);
+    if (hasKn && hasEn) mixedEntries.push(`${langKey}.${k}`);
+  }
+}
+assert(mixedEntries.length === 0, `Strict pure-language i18n check (0 mixed entries; found: ${mixedEntries.join(', ')})`);
 
 const compCss = fs.readFileSync(path.join(ROOT, 'css', 'components.css'), 'utf8');
 const a11yCss = fs.readFileSync(path.join(ROOT, 'css', 'accessibility.css'), 'utf8');

@@ -25,20 +25,20 @@ class NotificationBellWidget {
         id="gkNotifBellBtn"
         type="button"
         class="a11y-btn notif-bell-btn"
-        aria-label="Notifications / ಅಧಿಸೂಚನೆಗಳು"
+        aria-label="ಅಧಿಸೂಚನೆಗಳು"
         aria-expanded="false"
         aria-haspopup="true"
-        title="Notifications">
+        title="ಅಧಿಸೂಚನೆಗಳು">
         🔔<span id="gkNotifBadge" class="notif-badge" style="display:none;">0</span>
       </button>
-      <div id="gkNotifPanel" class="notif-panel" role="region" aria-label="Notifications List" style="display:none;">
+      <div id="gkNotifPanel" class="notif-panel" role="region" aria-label="ಅಧಿಸೂಚನೆಗಳ ಪಟ್ಟಿ" style="display:none;">
         <div class="notif-panel-header">
-          <strong id="gkNotifPanelTitle">ಅಧಿಸೂಚನೆಗಳು / Alerts</strong>
-          <button type="button" id="gkNotifCloseBtn" class="notif-close-btn" aria-label="Close notifications">✕</button>
+          <strong id="gkNotifPanelTitle">ಅಧಿಸೂಚನೆಗಳು</strong>
+          <button type="button" id="gkNotifCloseBtn" class="notif-close-btn" aria-label="ಮುಚ್ಚಿ">✕</button>
         </div>
         <div id="gkNotifList" class="notif-panel-list"></div>
         <div class="notif-panel-footer">
-          <a href="/profile.html" id="gkNotifSettingsLink">ಸೂಚನೆ ಸೆಟ್ಟಿಂಗ್ಸ್ / Settings →</a>
+          <a href="/profile.html" id="gkNotifSettingsLink">ಸೂಚನೆ ಸೆಟ್ಟಿಂಗ್ಸ್ →</a>
         </div>
       </div>
     `;
@@ -113,6 +113,12 @@ class NotificationBellWidget {
 
     if (titleEl) {
       titleEl.textContent = lang === 'kn' ? 'ಅಧಿಸೂಚನೆಗಳು ಮತ್ತು ನೆನಪುಗಳು' : 'Reminders & Alerts';
+    }
+    const bellBtn = document.getElementById('gkNotifBellBtn');
+    if (bellBtn) {
+      const bellLabel = lang === 'kn' ? 'ಅಧಿಸೂಚನೆಗಳು' : 'Notifications';
+      bellBtn.setAttribute('aria-label', bellLabel);
+      bellBtn.setAttribute('title', bellLabel);
     }
     if (settingsLink) {
       settingsLink.textContent = lang === 'kn' ? 'ಖಾತೆ & ಸೂಚನೆ ಸೆಟ್ಟಿಂಗ್ಸ್ →' : 'Profile & Alert Settings →';

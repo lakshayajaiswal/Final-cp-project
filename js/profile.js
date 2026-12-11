@@ -30,6 +30,10 @@ class ProfileController {
     });
   }
 
+  isEn() {
+    return window.i18n ? window.i18n.getLang() === 'en' : false;
+  }
+
   t(key, fallback = '') {
     return window.i18n ? window.i18n.t(key, fallback) : (fallback || key);
   }
@@ -81,28 +85,30 @@ class ProfileController {
       try {
         if (this.activeTab === 'login') {
           await window.gkAuth.signIn(email, password);
-          this.showAlert('ಯಶಸ್ವಿಯಾಗಿ ಲಾಗಿನ್ ಆಗಿದೆ / Signed in successfully.', 'success');
+          this.showAlert(this.isEn() ? 'Signed in successfully.' : 'ಯಶಸ್ವಿಯಾಗಿ ಲಾಗಿನ್ ಆಗಿದೆ.', 'success');
         } else if (this.activeTab === 'signup') {
           const signUpRes = await window.gkAuth.signUp(email, password);
           if (signUpRes?.confirmationRequired) {
-            this.showAlert('ಖಾತೆ ರಚನೆಯಾಗಿದೆ! ದಯವಿಟ್ಟು ನಿಮ್ಮ ಇಮೇಲ್‌ನಲ್ಲಿರುವ ದೃಢೀಕರಣ ಲಿಂಕ್ ಅನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ, ನಂತರ ಲಾಗಿನ್ ಆಗಿ. / Account created! Please click the confirmation link sent to your email, then sign in.', 'info');
+            this.showAlert(this.isEn()
+              ? 'Account created! Please click the confirmation link sent to your email, then sign in.'
+              : 'ಖಾತೆ ರಚನೆಯಾಗಿದೆ! ದಯವಿಟ್ಟು ನಿಮ್ಮ ಇಮೇಲ್‌ನಲ್ಲಿರುವ ದೃಢೀಕರಣ ಲಿಂಕ್ ಅನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ, ನಂತರ ಲಾಗಿನ್ ಆಗಿ.', 'info');
           } else {
-            this.showAlert('ಖಾತೆ ಯಶಸ್ವಿಯಾಗಿ ರಚನೆಯಾಗಿದೆ / Account created successfully.', 'success');
+            this.showAlert(this.isEn() ? 'Account created successfully.' : 'ಖಾತೆ ಯಶಸ್ವಿಯಾಗಿ ರಚನೆಯಾಗಿದೆ.', 'success');
           }
         } else if (this.activeTab === 'forgot') {
           await window.gkAuth.resetPassword(email);
-          this.showAlert('ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸುವ ಲಿಂಕ್ ಕಳುಹಿಸಲಾಗಿದೆ / Reset link sent to your email.', 'info');
+          this.showAlert(this.isEn() ? 'Reset link sent to your email.' : 'ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸುವ ಲಿಂಕ್ ಕಳುಹಿಸಲಾಗಿದೆ.', 'info');
         }
         await this.refreshUI();
       } catch (err) {
-        this.showAlert(err.message || 'Authentication error', 'error');
+        this.showAlert(err.message || (this.isEn() ? 'Authentication error' : 'ಲಾಗಿನ್ ದೋಷ'), 'error');
       }
     });
 
     const signOutBtn = document.getElementById('signOutBtn');
     signOutBtn?.addEventListener('click', async () => {
       await window.gkAuth.signOut();
-      this.showAlert('ಲಾಗ್‌ಔಟ್ ಮಾಡಲಾಗಿದೆ / Signed out.', 'info');
+      this.showAlert(this.isEn() ? 'Signed out.' : 'ಲಾಗ್‌ಔಟ್ ಮಾಡಲಾಗಿದೆ.', 'info');
       await this.refreshUI();
     });
   }
@@ -186,7 +192,7 @@ class ProfileController {
           </div>
           <div style="display: flex; gap: var(--space-2);">
             <a href="/scheme-detail.html?slug=${scheme.slug}" class="btn btn-outline" style="min-height: 36px; padding: 4px 10px; font-size: var(--font-size-xs);">
-              ವಿವರ / View
+              ${lang === 'kn' ? 'ವಿವರ' : 'View'}
             </a>
             <button class="btn btn-outline remove-saved-btn" data-slug="${scheme.slug}" style="min-height: 36px; padding: 4px 10px; font-size: var(--font-size-xs); color: #dc2626; border-color: #fca5a5;">
               ✕
@@ -215,7 +221,7 @@ class ProfileController {
 
     const localChecklistKeys = Object.keys(localStorage).filter(k => k.startsWith('gk_checklist_'));
     if (!localChecklistKeys.length) {
-      container.innerHTML = `<span style="font-size: var(--font-size-xs); color: var(--color-text-muted);">ಯಾವುದೇ ಸ್ಥಳೀಯ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಕಂಡುಬಂದಿಲ್ಲ / No local checklists found.</span>`;
+      container.innerHTML = `<span style="font-size: var(--font-size-xs); color: var(--color-text-muted);">${this.isEn() ? 'No local checklists found.' : 'ಯಾವುದೇ ಸ್ಥಳೀಯ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಕಂಡುಬಂದಿಲ್ಲ.'}</span>`;
       return;
     }
 
@@ -223,9 +229,10 @@ class ProfileController {
       const slug = k.replace('gk_checklist_', '');
       const data = JSON.parse(localStorage.getItem(k) || '{}');
       const count = Object.values(data).filter(Boolean).length;
+      const readyLabel = this.isEn() ? `${count} docs ready` : `${count} ದಾಖಲೆಗಳು ಸಿದ್ಧವಾಗಿವೆ`;
       return `
         <span class="badge badge--success" style="font-size: var(--font-size-xs); padding: 4px 8px;">
-          ✓ ${slug}: ${count} ದಾಖಲೆಗಳು ಸಿದ್ಧವಾಗಿವೆ (Ready)
+          ✓ ${slug}: ${readyLabel}
         </span>
       `;
     }).join('');
@@ -262,9 +269,9 @@ class ProfileController {
           notify_push_deadlines: push,
           notify_push_renewals: push
         });
-        this.showAlert('ಆಯ್ಕೆಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಉಳಿಸಲಾಗಿದೆ / Preferences saved.', 'success');
+        this.showAlert(this.isEn() ? 'Preferences saved.' : 'ಆಯ್ಕೆಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಉಳಿಸಲಾಗಿದೆ.', 'success');
       } catch (err) {
-        this.showAlert(err.message || 'Failed to save preferences', 'error');
+        this.showAlert(err.message || (this.isEn() ? 'Failed to save preferences' : 'ಆಯ್ಕೆಗಳನ್ನು ಉಳಿಸಲು ವಿಫಲವಾಗಿದೆ'), 'error');
       }
     });
   }
@@ -283,13 +290,13 @@ class ProfileController {
         });
         if (statusText) {
           statusText.textContent = res.mode === 'live'
-            ? '✓ Web Push active with VAPID endpoint.'
-            : '✓ Web Push permission granted (Demo Mode local registration).';
+            ? (this.isEn() ? '✓ Web Push active.' : '✓ ಪುಶ್ ಅಧಿಸೂಚನೆ ಸಕ್ರಿಯವಾಗಿದೆ.')
+            : (this.isEn() ? '✓ Web Push permission granted (Demo Mode).' : '✓ ಪುಶ್ ಅನುಮತಿ ನೀಡಲಾಗಿದೆ (ಡೆಮೊ ಮೋಡ್).');
         }
-        this.showAlert('ಪುಶ್ ಅಧಿಸೂಚನೆ ಸಕ್ರಿಯಗೊಂಡಿದೆ / Web Push notifications enabled.', 'success');
+        this.showAlert(this.isEn() ? 'Web Push notifications enabled.' : 'ಪುಶ್ ಅಧಿಸೂಚನೆ ಸಕ್ರಿಯಗೊಂಡಿದೆ.', 'success');
       } catch (err) {
-        if (statusText) statusText.textContent = '⚠ ' + (err.message || 'Unable to enable push.');
-        this.showAlert(err.message || 'Web Push error', 'error');
+        if (statusText) statusText.textContent = '⚠ ' + (err.message || (this.isEn() ? 'Unable to enable push.' : 'ಪುಶ್ ಸಕ್ರಿಯಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.'));
+        this.showAlert(err.message || (this.isEn() ? 'Web Push error' : 'ಪುಶ್ ದೋಷ'), 'error');
       }
     });
   }
@@ -304,9 +311,13 @@ class ProfileController {
 
     const updateStatus = () => {
       if (badge) {
-        badge.textContent = window.gkAuth.isConfigured()
-          ? 'Live Supabase Connected'
-          : (window.gkAuth.hasCredentials() ? 'Credentials Saved (SDK Offline/Demo)' : 'Demo Mode (Local)');
+        if (window.gkAuth.isConfigured()) {
+          badge.textContent = this.isEn() ? 'Live Supabase Connected' : 'ಲೈವ್ ಸುಪಾಬೇಸ್ ಸಂಪರ್ಕಿತವಾಗಿದೆ';
+        } else if (window.gkAuth.hasCredentials()) {
+          badge.textContent = this.isEn() ? 'Credentials Saved (Offline/Demo)' : 'ವಿವರಗಳು ಉಳಿದಿವೆ (ಆಫ್‌ಲೈನ್)';
+        } else {
+          badge.textContent = this.isEn() ? 'Demo Mode (Local)' : 'ಲೋಕಲ್ ಡೆಮೊ ಮೋಡ್';
+        }
       }
       if (urlInput) urlInput.value = window.gkAuth.supabaseUrl || '';
       if (keyInput) keyInput.value = window.gkAuth.supabaseAnonKey || '';
@@ -314,6 +325,7 @@ class ProfileController {
     };
 
     updateStatus();
+    window.addEventListener('languageChanged', updateStatus);
 
     form?.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -321,19 +333,19 @@ class ProfileController {
       const key = keyInput?.value.trim();
       const vapid = vapidInput?.value.trim();
       if (!url || !key) {
-        this.showAlert('Supabase URL and Anon Key are required for live mode.', 'error');
+        this.showAlert(this.isEn() ? 'Supabase URL and Anon Key are required for live mode.' : 'ಲೈವ್ ಮೋಡ್‌ಗೆ ಸುಪಾಬೇಸ್ ಯುಆರ್‌ಎಲ್ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಕೀ ಅಗತ್ಯವಿದೆ.', 'error');
         return;
       }
       await window.gkAuth.configureLiveCredentials(url, key, vapid);
       updateStatus();
-      this.showAlert('☁️ Live Supabase credentials configured! Reloading session...', 'success');
+      this.showAlert(this.isEn() ? '☁️ Live Supabase credentials configured! Reloading session...' : '☁️ ಸುಪಾಬೇಸ್ ಸಂಪರ್ಕ ಉಳಿಸಲಾಗಿದೆ! ಮರುಲೋಡ್ ಆಗುತ್ತಿದೆ...', 'success');
       await this.refreshUI();
     });
 
     resetBtn?.addEventListener('click', async () => {
       window.gkAuth.clearLiveCredentials();
       updateStatus();
-      this.showAlert('Switched back to Demo Mode (Local).', 'info');
+      this.showAlert(this.isEn() ? 'Switched back to Demo Mode (Local).' : 'ಲೋಕಲ್ ಡೆಮೊ ಮೋಡ್‌ಗೆ ಬದಲಾಯಿಸಲಾಗಿದೆ.', 'info');
       await this.refreshUI();
     });
   }
@@ -345,10 +357,10 @@ class ProfileController {
       if (window.confirm(confirmMsg)) {
         try {
           await window.gkAuth.deleteAccount();
-          this.showAlert('ಖಾತೆ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲ್ಪಟ್ಟಿದೆ / Account successfully deleted.', 'info');
+          this.showAlert(this.isEn() ? 'Account successfully deleted.' : 'ಖಾತೆ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲ್ಪಟ್ಟಿದೆ.', 'info');
           await this.refreshUI();
         } catch (err) {
-          this.showAlert(err.message || 'Deletion error', 'error');
+          this.showAlert(err.message || (this.isEn() ? 'Deletion error' : 'ಅಳಿಸುವಲ್ಲಿ ದೋಷ'), 'error');
         }
       }
     });
@@ -399,11 +411,13 @@ class ProfileController {
           phone
         });
 
-        alert(res.message_kn || res.message_en || 'ವರದಿ ಸಲ್ಲಿಕೆಯಾಗಿದೆ. ಧನ್ಯವಾದಗಳು!');
+        alert(this.isEn()
+          ? (res.message_en || 'Report submitted. Thank you!')
+          : (res.message_kn || 'ವರದಿ ಸಲ್ಲಿಕೆಯಾಗಿದೆ. ಧನ್ಯವಾದಗಳು!'));
         closeModal();
         form.reset();
       } catch (err) {
-        alert('ಸಲ್ಲಿಕೆ ವಿಫಲವಾಗಿದೆ: ' + (err.message || 'Error'));
+        alert((this.isEn() ? 'Submission failed: ' : 'ಸಲ್ಲಿಕೆ ವಿಫಲವಾಗಿದೆ: ') + (err.message || (this.isEn() ? 'Error' : 'ದೋಷ')));
       }
     });
   }

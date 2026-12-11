@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ನನ್ನ ಖಾತೆ — GramKalyan | Citizen Profile</title>
+  <title data-i18n="title.profile">ನನ್ನ ಖಾತೆ — ಗ್ರಾಮ ಕಲ್ಯಾಣ</title>
   <meta name="description" content="ಗ್ರಾಮ ಕಲ್ಯಾಣ ನಾಗರಿಕ ಖಾತೆ: ನಿಮ್ಮ ಉಳಿಸಿದ ಯೋಜನೆಗಳು, ದಾಖಲೆಗಳ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಮತ್ತು ಅಧಿಸೂಚನೆಗಳು.">
   <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
   <link rel="manifest" href="/manifest.json">
@@ -210,7 +210,7 @@
         <!-- Greeting & Sign Out Bar -->
         <div class="profile-section-card" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-3); border-left: 6px solid var(--color-primary);">
           <div>
-            <div style="font-size: var(--font-size-xs); color: var(--color-text-muted);">ಲಾಗಿನ್ ಆಗಿರುವ ಖಾತೆ / Signed in as:</div>
+            <div style="font-size: var(--font-size-xs); color: var(--color-text-muted);" data-i18n="profile.signed_in_as">ಲಾಗಿನ್ ಆಗಿರುವ ಖಾತೆ:</div>
             <strong id="userEmailDisplay" style="font-size: var(--font-size-base); color: var(--color-primary-dark);">user@example.com</strong>
           </div>
           <button id="signOutBtn" class="btn btn-outline" style="min-height: 44px;" data-i18n="profile.logout_btn">
@@ -263,8 +263,8 @@
               <button type="submit" class="btn btn-primary" data-i18n="profile.save_prefs_btn">
                 ಆಯ್ಕೆಗಳನ್ನು ಉಳಿಸಿ
               </button>
-              <button type="button" id="enablePushBtn" class="btn btn-outline">
-                🔔 ಪುಶ್ ಅಧಿಸೂಚನೆ ಸಕ್ರಿಯಗೊಳಿಸಿ / Enable Web Push
+              <button type="button" id="enablePushBtn" class="btn btn-outline" data-i18n="profile.enable_push_btn">
+                🔔 ಪುಶ್ ಅಧಿಸೂಚನೆ ಸಕ್ರಿಯಗೊಳಿಸಿ
               </button>
             </div>
             <p id="pushStatusText" style="margin-top: var(--space-2); font-size: var(--font-size-xs); color: var(--color-text-muted);"></p>
@@ -276,7 +276,7 @@
           <h2 id="dangerHeading" style="font-size: var(--font-size-base); color: #dc2626; margin-bottom: var(--space-2);" data-i18n="profile.danger_zone">
             ಖಾತೆ ನಿರ್ವಹಣೆ (DPDP ಕಾಯ್ದೆ 2023)
           </h2>
-          <p style="font-size: var(--font-size-xs); color: #7f1d1d; margin-bottom: var(--space-4);">
+          <p style="font-size: var(--font-size-xs); color: #7f1d1d; margin-bottom: var(--space-4);" data-i18n="profile.danger_text">
             ನಿಮ್ಮ ಗೌಪ್ಯತೆಯ ಹಕ್ಕು: ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ನಿಮ್ಮ ಖಾತೆ ಮತ್ತು ಎಲ್ಲಾ ಸಂಬಂಧಿತ ಡೇಟಾವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಅಳಿಸಬಹುದು.
           </p>
           <button id="deleteAccountBtn" class="btn" style="background-color: #dc2626; color: #ffffff; min-height: 48px;" data-i18n="profile.delete_account_btn">
@@ -288,27 +288,27 @@
       <!-- Cloud Backend Connection Status (Live Supabase vs Local Demo) -->
       <details id="cloudSetupDetails" class="profile-section-card" style="margin-top: var(--space-6);">
         <summary style="cursor: pointer; font-weight: 700; font-size: var(--font-size-sm); color: var(--color-primary-dark);">
-          ☁️ ಕ್ಲೌಡ್ ಸಂಪರ್ಕ ಸ್ಥಿತಿ / Cloud Backend Status: <span id="cloudModeBadge">Demo Mode (Local)</span>
+          <span data-i18n="profile.cloud_status_label">☁️ ಕ್ಲೌಡ್ ಸಂಪರ್ಕ ಸ್ಥಿತಿ:</span> <span id="cloudModeBadge">ಲೋಕಲ್ ಡೆಮೊ ಮೋಡ್</span>
         </summary>
-        <p style="font-size: var(--font-size-xs); color: var(--color-text-muted); margin: var(--space-3) 0;">
-          Connect a live Supabase project (URL + public Anon Key + optional VAPID public key) for cross-device Postgres sync, or leave blank to use offline Demo Mode.
+        <p style="font-size: var(--font-size-xs); color: var(--color-text-muted); margin: var(--space-3) 0;" data-i18n="profile.cloud_desc">
+          ಸಾಧನಗಳ ನಡುವೆ ಉಳಿಸಿದ ಯೋಜನೆಗಳು ಮತ್ತು ದಾಖಲೆಗಳನ್ನು ಸಿಂಕ್ ಮಾಡಲು ಲೈವ್ ಸುಪಾಬೇಸ್ ಪ್ರಾಜೆಕ್ಟ್ ವಿವರಗಳನ್ನು ಸೇರಿಸಿ, ಅಥವಾ ಆಫ್‌ಲೈನ್ ಡೆಮೊ ಮೋಡ್ ಬಳಸಿ.
         </p>
         <form id="cloudConfigForm" style="display: grid; gap: var(--space-3);">
           <div class="form-group" style="margin-bottom: 0;">
-            <label for="cfgSupabaseUrl">Supabase Project URL</label>
+            <label for="cfgSupabaseUrl" data-i18n="profile.cloud_url_label">ಸುಪಾಬೇಸ್ ಪ್ರಾಜೆಕ್ಟ್ ಯುಆರ್‌ಎಲ್</label>
             <input type="url" id="cfgSupabaseUrl" class="form-control" placeholder="https://your-project.supabase.co" />
           </div>
           <div class="form-group" style="margin-bottom: 0;">
-            <label for="cfgSupabaseKey">Supabase Anon Public Key</label>
+            <label for="cfgSupabaseKey" data-i18n="profile.cloud_key_label">ಸುಪಾಬೇಸ್ ಸಾರ್ವಜನಿಕ ಕೀ</label>
             <input type="text" id="cfgSupabaseKey" class="form-control" placeholder="eyJ..." />
           </div>
           <div class="form-group" style="margin-bottom: 0;">
-            <label for="cfgVapidKey">Web Push VAPID Public Key (Optional)</label>
+            <label for="cfgVapidKey" data-i18n="profile.cloud_vapid_label">ವೆಬ್ ಪುಶ್ ಸಾರ್ವಜನಿಕ ಕೀ (ಐಚ್ಛಿಕ)</label>
             <input type="text" id="cfgVapidKey" class="form-control" placeholder="BEl62i..." />
           </div>
           <div style="display: flex; flex-wrap: wrap; gap: var(--space-2);">
-            <button type="submit" class="btn btn-primary" style="min-height: 44px;">Save &amp; Connect</button>
-            <button type="button" id="resetCloudCfgBtn" class="btn btn-secondary" style="min-height: 44px;">Use Demo Mode</button>
+            <button type="submit" class="btn btn-primary" style="min-height: 44px;" data-i18n="profile.cloud_connect_btn">ಉಳಿಸಿ ಮತ್ತು ಸಂಪರ್ಕಿಸಿ</button>
+            <button type="button" id="resetCloudCfgBtn" class="btn btn-secondary" style="min-height: 44px;" data-i18n="profile.cloud_demo_btn">ಡೆಮೊ ಮೋಡ್ ಬಳಸಿ</button>
           </div>
         </form>
       </details>
@@ -390,11 +390,11 @@
         <div>
           <h3 class="footer-heading" data-i18n="footer.gov_title">ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ಗಳು</h3>
           <ul class="footer-links">
-            <li><a href="https://sevasindhuservices.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Seva Sindhu</a></li>
-            <li><a href="https://gramaone.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Grama One Portal</a></li>
-            <li><a href="https://fruits.karnataka.gov.in" target="_blank" rel="noopener noreferrer">FRUITS Portal</a></li>
-            <li><a href="https://nadakacheri.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Nadakacheri</a></li>
-            <li><a href="https://ahara.kar.nic.in" target="_blank" rel="noopener noreferrer">Ahara (Food Dept)</a></li>
+            <li><a href="https://sevasindhuservices.karnataka.gov.in" target="_blank" rel="noopener noreferrer" data-i18n="footer.portal_seva_sindhu">ಸೇವಾ ಸಿಂಧು</a></li>
+            <li><a href="https://gramaone.karnataka.gov.in" target="_blank" rel="noopener noreferrer" data-i18n="footer.portal_grama_one">ಗ್ರಾಮ ಒನ್ ಪೋರ್ಟಲ್</a></li>
+            <li><a href="https://fruits.karnataka.gov.in" target="_blank" rel="noopener noreferrer" data-i18n="footer.portal_fruits">ಫ್ರೂಟ್ಸ್ ಪೋರ್ಟಲ್</a></li>
+            <li><a href="https://nadakacheri.karnataka.gov.in" target="_blank" rel="noopener noreferrer" data-i18n="footer.portal_nadakacheri">ನಾದಕಚೇರಿ</a></li>
+            <li><a href="https://ahara.kar.nic.in" target="_blank" rel="noopener noreferrer" data-i18n="footer.portal_ahara">ಆಹಾರ (ಆಹಾರ ಇಲಾಖೆ)</a></li>
           </ul>
         </div>
       </div>

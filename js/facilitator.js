@@ -110,7 +110,9 @@ class FacilitatorEngine {
     const elapsed = (performance.now() - t0).toFixed(2);
     const badge = document.getElementById('facLatencyBadge');
     if (badge) {
-      badge.textContent = `✓ Reset in ${elapsed} ms`;
+      badge.textContent = this.getLang() === 'en'
+        ? `✓ Reset in ${elapsed} ms`
+        : `✓ ${elapsed} ಮಿ.ಸೆ.ನಲ್ಲಿ ಮರುಹೊಂದಿಸಲಾಗಿದೆ`;
     }
     return Number(elapsed);
   }
@@ -128,7 +130,9 @@ class FacilitatorEngine {
 
     const badge = document.getElementById('facLatencyBadge');
     if (badge) {
-      badge.textContent = `⚡ ${this.schemes.length} schemes evaluated in ${elapsed} ms`;
+      badge.textContent = lang === 'en'
+        ? `⚡ ${this.schemes.length} schemes evaluated in ${elapsed} ms`
+        : `⚡ ${this.schemes.length} ಯೋಜನೆಗಳನ್ನು ${elapsed} ಮಿ.ಸೆ.ನಲ್ಲಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ`;
     }
 
     this.renderResults(buckets, lang);
@@ -182,7 +186,7 @@ class FacilitatorEngine {
     container.innerHTML =
       renderGroup(kn ? '✅ ಅರ್ಹ ಯೋಜನೆಗಳು' : '✅ Eligible Schemes', buckets.eligible, 'badge-verified') +
       renderGroup(kn ? '⚠️ ಷರತ್ತುಬದ್ಧ ಅರ್ಹತೆ' : '⚠️ Conditional Eligibility', buckets.conditional, 'badge-draft') +
-      renderGroup(kn ? '🕒 ಪರಿಶೀಲನೆ ಬಾಕಿ (Unverified — Fail-Closed)' : '🕒 Pending Official Verification (Fail-Closed)', buckets.unverified, 'badge-draft');
+      renderGroup(kn ? '🕒 ಪರಿಶೀಲನೆ ಬಾಕಿ' : '🕒 Pending Official Verification', buckets.unverified, 'badge-draft');
 
     container.querySelectorAll('.fac-combine-cb').forEach(cb => {
       cb.addEventListener('change', () => {

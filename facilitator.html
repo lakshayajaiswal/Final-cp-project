@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ಗ್ರಾಮ ಮಿತ್ರ ಮೋಡ್ — GramKalyan | Facilitator Assist Mode</title>
+  <title data-i18n="title.facilitator">ಗ್ರಾಮ ಮಿತ್ರ ಮೋಡ್ — ಗ್ರಾಮ ಕಲ್ಯಾಣ</title>
   <meta name="description" content="ಗ್ರಾಮ ಒನ್ ಆಪರೇಟರ್‌ಗಳು ಮತ್ತು ಗ್ರಾಮ ಸೇವಕರಿಗಾಗಿ ತ್ವರಿತ ಬಹು-ಫಲಾನುಭವಿ ಅರ್ಹತಾ ಪರಿಶೀಲನೆ ಮತ್ತು ಸಂಯೋಜಿತ ದಾಖಲೆ ಪಟ್ಟಿ.">
   <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
   <link rel="manifest" href="/manifest.json">
@@ -94,81 +94,81 @@
             <div class="fac-field">
               <label for="facGender" data-i18n="fac.gender">ಲಿಂಗ / Gender</label>
               <select id="facGender" class="cascade-select">
-                <option value="female">ಮಹಿಳೆ / Female</option>
-                <option value="male">ಪುರುಷ / Male</option>
-                <option value="other">ಇತರೆ / Other</option>
+                <option value="female" data-i18n="fac.opt_female">ಮಹಿಳೆ</option>
+                <option value="male" data-i18n="fac.opt_male">ಪುರುಷ</option>
+                <option value="other" data-i18n="fac.opt_other">ಇತರೆ</option>
               </select>
             </div>
 
             <div class="fac-field">
-              <label for="facAge" data-i18n="fac.age">ವಯಸ್ಸು / Age</label>
+              <label for="facAge" data-i18n="fac.age">ವಯಸ್ಸು</label>
               <input type="number" id="facAge" class="cascade-select" min="1" max="120" value="35" required />
             </div>
 
             <div class="fac-field">
-              <label for="facCaste" data-i18n="fac.caste">ಸಾಮಾಜಿಕ ವರ್ಗ / Category</label>
+              <label for="facCaste" data-i18n="fac.caste">ಸಾಮಾಜಿಕ ವರ್ಗ</label>
               <select id="facCaste" class="cascade-select">
-                <option value="OBC">OBC</option>
-                <option value="SC">SC</option>
-                <option value="ST">ST</option>
-                <option value="General">General</option>
-                <option value="Minority">Minority</option>
+                <option value="OBC" data-i18n="fac.opt_obc">ಇತರ ಹಿಂದುಳಿದ ವರ್ಗ</option>
+                <option value="SC" data-i18n="fac.opt_sc">ಪರಿಶಿಷ್ಟ ಜಾತಿ</option>
+                <option value="ST" data-i18n="fac.opt_st">ಪರಿಶಿಷ್ಟ ಪಂಗಡ</option>
+                <option value="General" data-i18n="fac.opt_general">ಸಾಮಾನ್ಯ ವರ್ಗ</option>
+                <option value="Minority" data-i18n="fac.opt_minority">ಅಲ್ಪಸಂಖ್ಯಾತ</option>
               </select>
             </div>
 
             <div class="fac-field">
-              <label for="facRationCard" data-i18n="fac.ration">ಪಡಿತರ ಚೀಟಿ / Ration Card</label>
+              <label for="facRationCard" data-i18n="fac.ration">ಪಡಿತರ ಚೀಟಿ</label>
               <select id="facRationCard" class="cascade-select">
-                <option value="BPL">BPL</option>
-                <option value="AAY">AAY (ಅಂತ್ಯೋದಯ)</option>
-                <option value="APL">APL</option>
-                <option value="none">ಇಲ್ಲ / None</option>
+                <option value="BPL" data-i18n="fac.opt_bpl">ಬಡತನ ರೇಖೆ ಕೆಳಗಿನವರು (ಬಿಪಿಎಲ್)</option>
+                <option value="AAY" data-i18n="fac.opt_aay">ಅಂತ್ಯೋದಯ</option>
+                <option value="APL" data-i18n="fac.opt_apl">ಬಡತನ ರೇಖೆ ಮೇಲಿನವರು (ಎಪಿಎಲ್)</option>
+                <option value="none" data-i18n="fac.opt_none">ಇಲ್ಲ</option>
               </select>
             </div>
 
             <div class="fac-field">
-              <label for="facIncome" data-i18n="fac.income">ವಾರ್ಷಿಕ ಆದಾಯ / Annual Income</label>
+              <label for="facIncome" data-i18n="fac.income">ವಾರ್ಷಿಕ ಆದಾಯ</label>
               <select id="facIncome" class="cascade-select">
-                <option value="50000">≤ ₹50,000</option>
-                <option value="100000">₹50,001 – ₹1,00,000</option>
-                <option value="200000">₹1,00,001 – ₹2,00,000</option>
-                <option value="500000">₹2,00,001 – ₹5,00,000</option>
-                <option value="999999">&gt; ₹5,00,000</option>
+                <option value="50000" data-i18n="fac.opt_inc_50k">₹೫೦,೦೦೦ ವರೆಗೆ</option>
+                <option value="100000" data-i18n="fac.opt_inc_1l">₹೫೦,೦೦೧ – ₹೧,೦೦,೦೦೦</option>
+                <option value="200000" data-i18n="fac.opt_inc_2l">₹೧,೦೦,೦೦೧ – ₹೨,೦೦,೦೦೦</option>
+                <option value="500000" data-i18n="fac.opt_inc_5l">₹೨,೦೦,೦೦೧ – ₹೫,೦೦,೦೦೦</option>
+                <option value="999999" data-i18n="fac.opt_inc_gt5l">₹೫,೦೦,೦೦೦ ಕ್ಕಿಂತ ಹೆಚ್ಚು</option>
               </select>
             </div>
 
             <div class="fac-field">
-              <label for="facLand" data-i18n="fac.land">ಕೃಷಿ ಭೂಮಿ / Land (Acres)</label>
+              <label for="facLand" data-i18n="fac.land">ಕೃಷಿ ಭೂಮಿ (ಎಕರೆ)</label>
               <select id="facLand" class="cascade-select">
-                <option value="0">ಭೂಮಿ ಇಲ್ಲ / 0 Acres</option>
-                <option value="2">≤ 2 Acres</option>
-                <option value="5">2.01 – 5 Acres</option>
-                <option value="10">5.01 – 10 Acres</option>
-                <option value="999">&gt; 10 Acres</option>
+                <option value="0" data-i18n="fac.opt_land_0">ಭೂಮಿ ಇಲ್ಲ / ೦ ಎಕರೆ</option>
+                <option value="2" data-i18n="fac.opt_land_2">೨ ಎಕರೆ ಒಳಗೆ</option>
+                <option value="5" data-i18n="fac.opt_land_5">೨.೦೧ – ೫ ಎಕರೆ</option>
+                <option value="10" data-i18n="fac.opt_land_10">೫.೦೧ – ೧೦ ಎಕರೆ</option>
+                <option value="999" data-i18n="fac.opt_land_gt10">೧೦ ಎಕರೆಗಿಂತ ಹೆಚ್ಚು</option>
               </select>
             </div>
 
             <div class="fac-field">
-              <label for="facPension" data-i18n="fac.pension">ಹಾಲಿ ಪಿಂಚಣಿ? / Existing Pension?</label>
+              <label for="facPension" data-i18n="fac.pension">ಹಾಲಿ ಪಿಂಚಣಿ ಪಡೆಯುತ್ತಿದ್ದೀರಾ?</label>
               <select id="facPension" class="cascade-select">
-                <option value="no">ಇಲ್ಲ / No</option>
-                <option value="yes">ಹೌದು / Yes</option>
+                <option value="no" data-i18n="fac.opt_no">ಇಲ್ಲ</option>
+                <option value="yes" data-i18n="fac.opt_yes">ಹೌದು</option>
               </select>
             </div>
 
             <div class="fac-field">
-              <label for="facTax" data-i18n="fac.tax">ಆದಾಯ ತೆರಿಗೆ? / Pays Income Tax?</label>
+              <label for="facTax" data-i18n="fac.tax">ಆದಾಯ ತೆರಿಗೆ ಪಾವತಿಸುತ್ತೀರಾ?</label>
               <select id="facTax" class="cascade-select">
-                <option value="no">ಇಲ್ಲ / No</option>
-                <option value="yes">ಹೌದು / Yes</option>
+                <option value="no" data-i18n="fac.opt_no">ಇಲ್ಲ</option>
+                <option value="yes" data-i18n="fac.opt_yes">ಹೌದು</option>
               </select>
             </div>
 
             <div class="fac-field">
               <label for="facRationHead" data-i18n="fac.head">ಕುಟುಂಬದ ಯಜಮಾನ/ಯಜಮಾನಿ?</label>
               <select id="facRationHead" class="cascade-select">
-                <option value="yes">ಹೌದು / Yes</option>
-                <option value="no">ಇಲ್ಲ / No</option>
+                <option value="yes" data-i18n="fac.opt_yes">ಹೌದು</option>
+                <option value="no" data-i18n="fac.opt_no">ಇಲ್ಲ</option>
               </select>
             </div>
           </div>
@@ -225,9 +225,9 @@
         <div>
           <h3 class="footer-heading" data-i18n="footer.gov_title">ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ಗಳು</h3>
           <ul class="footer-links">
-            <li><a href="https://sevasindhuservices.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Seva Sindhu</a></li>
-            <li><a href="https://gramaone.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Grama One Portal</a></li>
-            <li><a href="https://nadakacheri.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Nadakacheri</a></li>
+            <li><a href="https://sevasindhuservices.karnataka.gov.in" target="_blank" rel="noopener noreferrer" data-i18n="footer.portal_seva_sindhu">ಸೇವಾ ಸಿಂಧು</a></li>
+            <li><a href="https://gramaone.karnataka.gov.in" target="_blank" rel="noopener noreferrer" data-i18n="footer.portal_grama_one">ಗ್ರಾಮ ಒನ್ ಪೋರ್ಟಲ್</a></li>
+            <li><a href="https://nadakacheri.karnataka.gov.in" target="_blank" rel="noopener noreferrer" data-i18n="footer.portal_nadakacheri">ನಾದಕಚೇರಿ</a></li>
           </ul>
         </div>
       </div>
