@@ -73,41 +73,85 @@
 
   <!-- Hero Section -->
   <section class="hero">
-    <div class="container">
-      <h1 class="hero-title" data-i18n="hero.title">ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು</h1>
-      <p class="hero-subtitle" data-i18n="hero.subtitle">
-        ರೈತರು, ಹಿರಿಯ ನಾಗರಿಕರು ಮತ್ತು ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳಿಗೆ ಸರ್ಕಾರದ ಯೋಜನೆಗಳು, ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ಮಾಹಿತಿಯನ್ನು ಸುಲಭ ಕನ್ನಡದಲ್ಲಿ ತಿಳಿಯಿರಿ.
-      </p>
+    <div class="container hero-split">
+      <div class="hero-main">
+        <span class="hero-pill-badge" data-i18n="hero.badge_updated">ಕರ್ನಾಟಕ ರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರ ಸರ್ಕಾರದ ಯೋಜನೆಗಳು</span>
+        <h1 class="hero-title" data-i18n="hero.title">ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          ರೈತರು, ಹಿರಿಯ ನಾಗರಿಕರು ಮತ್ತು ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳಿಗೆ ಸರ್ಕಾರದ ಯೋಜನೆಗಳು, ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ಮಾಹಿತಿಯನ್ನು ಸುಲಭ ಕನ್ನಡದಲ್ಲಿ ತಿಳಿಯಿರಿ.
+        </p>
 
-      <!-- Instant Search Bar with Voice Microphone -->
-      <div class="search-container">
-        <div class="search-bar">
-          <input
-            type="search"
-            id="searchInput"
-            class="search-input"
-            data-i18n-placeholder="search.placeholder"
-            placeholder="ಯೋಜನೆಯ ಹೆಸರು ಅಥವಾ ಇಲಾಖೆ ಹುಡುಕಿ..."
-            autocomplete="off"
-            aria-label="Search schemes"
-          />
-          <button id="clearSearchBtn" class="search-action-btn" style="display: none;" title="Clear" aria-label="Clear Search">
-            ✕
-          </button>
-          <button id="micBtn" class="search-action-btn mic-btn" title="Voice Search" aria-label="Voice Search" data-i18n-aria="search.voice_aria">
-            🎤
-          </button>
+        <!-- Instant Search Bar with Voice Microphone -->
+        <div class="search-container">
+          <div class="search-bar">
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              data-i18n-placeholder="search.placeholder"
+              placeholder="ಯೋಜನೆಯ ಹೆಸರು ಅಥವಾ ಇಲಾಖೆ ಹುಡುಕಿ..."
+              autocomplete="off"
+              aria-label="Search schemes"
+            />
+            <button id="clearSearchBtn" class="search-action-btn" style="display: none;" title="Clear" aria-label="Clear Search">
+              ✕
+            </button>
+            <button id="micBtn" class="search-action-btn mic-btn" title="Voice Search" aria-label="Voice Search" data-i18n-aria="search.voice_aria">
+              🎤
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-cta-row">
+          <a href="/eligibility.html" class="btn btn-accent" data-i18n="hero.cta_wizard">ಅರ್ಹತಾ ಪರಿಶೀಲಕ ಪ್ರಾರಂಭಿಸಿ →</a>
+          <span class="hero-cta-meta" data-i18n="hero.cta_meta">೨ ನಿಮಿಷ · ಲಾಗಿನ್ ಅಗತ್ಯವಿಲ್ಲ</span>
         </div>
       </div>
+
+      <aside class="hero-coverage-card" aria-label="Civic Coverage Summary">
+        <div class="hero-coverage-header">
+          <h2 class="hero-coverage-title" data-i18n="hero.coverage_title">ಕರ್ನಾಟಕ ನಾಗರಿಕ ವ್ಯಾಪ್ತಿ</h2>
+          <span class="badge badge-verified" data-i18n="hero.official_badge">✓ ಅಧಿಕೃತ ಮೂಲಗಳು</span>
+        </div>
+        <div class="hero-metrics-grid">
+          <div class="hero-metric-tile">
+            <span class="hero-metric-value">11</span>
+            <span class="hero-metric-label" data-i18n="hero.stat_schemes_label">ಪರಿಶೀಲಿಸಿದ ಯೋಜನೆಗಳು</span>
+          </div>
+          <div class="hero-metric-tile">
+            <span class="hero-metric-value">31</span>
+            <span class="hero-metric-label" data-i18n="hero.stat_districts_label">ಜಿಲ್ಲೆಗಳ ವ್ಯಾಪ್ತಿ</span>
+          </div>
+          <div class="hero-metric-tile">
+            <span class="hero-metric-value">198</span>
+            <span class="hero-metric-label" data-i18n="hero.stat_centers_label">ಸೇವಾ ಕೇಂದ್ರಗಳು</span>
+          </div>
+          <div class="hero-metric-tile">
+            <span class="hero-metric-value">8</span>
+            <span class="hero-metric-label" data-i18n="hero.stat_helplines_label">ಉಚಿತ ಸಹಾಯವಾಣಿಗಳು</span>
+          </div>
+        </div>
+        <p class="hero-coverage-note" data-i18n="hero.coverage_note">
+          ಎಲ್ಲಾ ಯೋಜನಾ ವಿವರಗಳನ್ನು ಸೇವಾ ಸಿಂಧು, ಕರ್ನಾಟಕ ಗೆಜೆಟ್ ಮತ್ತು ಅಧಿಕೃತ ಇಲಾಖಾ ಸುತ್ತೋಲೆಗಳಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ.
+        </p>
+      </aside>
     </div>
   </section>
 
   <!-- Main Content Area -->
   <main id="mainContent" class="main-content">
     <div class="container">
-      <!-- Sector Filter Chips -->
+      <!-- Unified Horizontal Filter Bar -->
       <section class="filter-section" aria-label="Filter by Sector">
-        <h2 class="filter-title" data-i18n="filter.dept_label">ವರ್ಗ ಮತ್ತು ಇಲಾಖೆಯ ಪ್ರಕಾರ ಹುಡುಕಿ:</h2>
+        <div class="filter-bar-header">
+          <h2 class="filter-title" data-i18n="filter.category_heading">ವರ್ಗ ಮತ್ತು ಇಲಾಖೆಯ ಪ್ರಕಾರ ಹುಡುಕಿ</h2>
+          <div class="select-wrapper">
+            <label for="deptSelect" class="form-label" data-i18n="filter.dept_short">ಇಲಾಖೆ:</label>
+            <select id="deptSelect" class="form-select">
+              <option value="all" data-i18n="filter.dept_all">ಎಲ್ಲಾ ಇಲಾಖೆಗಳು</option>
+            </select>
+          </div>
+        </div>
         <div class="chips-wrapper">
           <button class="chip-btn active" data-sector="all" data-i18n="filter.all">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</button>
           <button class="chip-btn" data-sector="agri" data-i18n="filter.agri">ಕೃಷಿ & ರೈತರು</button>
@@ -118,14 +162,6 @@
           <button class="chip-btn" data-sector="youth" data-i18n="filter.youth">ಯುವಜನ & ಶಿಕ್ಷಣ</button>
           <button class="chip-btn" data-sector="transport" data-i18n="filter.transport">ಸಾರಿಗೆ</button>
           <button class="chip-btn" data-sector="health" data-i18n="filter.health">ಆರೋಗ್ಯ</button>
-        </div>
-
-        <!-- Department Dropdown Filter -->
-        <div class="select-wrapper">
-          <label for="deptSelect" class="form-label" data-i18n="filter.dept_label">ಇಲಾಖೆಯ ಪ್ರಕಾರ ಫಿಲ್ಟರ್ ಮಾಡಿ:</label>
-          <select id="deptSelect" class="form-select">
-            <option value="all" data-i18n="filter.dept_all">ಎಲ್ಲಾ ಇಲಾಖೆಗಳು</option>
-          </select>
         </div>
       </section>
 
@@ -138,10 +174,10 @@
 
       <!-- Quick Action Cards Section -->
       <section style="margin-top: var(--space-12);" aria-label="Quick Services">
-        <h2 style="margin-bottom: var(--space-6); text-align: center; color: var(--color-primary-dark);" data-i18n="home.services_heading">
+        <h2 style="margin-bottom: var(--space-6); text-align: left; color: var(--color-primary-dark);" data-i18n="home.services_heading">
           ಗ್ರಾಮೀಣ ನಾಗರಿಕ ಸೇವೆಗಳು
         </h2>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-6);">
+        <div class="services-grid">
           <!-- Eligibility Calculator Card -->
           <div class="scheme-card" style="border-top: 6px solid var(--color-primary);">
             <h3 data-i18n="quick.eligibility_title">ಅರ್ಹತಾ ಪರಿಶೀಲಕ</h3>

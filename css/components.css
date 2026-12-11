@@ -179,32 +179,142 @@
   border-bottom-color: var(--color-accent);
 }
 
-/* Hero Section */
+/* Hero Section — Full-Width Split Civic Layout */
 .hero {
-  background: linear-gradient(135deg, var(--color-primary-light) 0%, #ffffff 100%);
+  background: linear-gradient(135deg, var(--color-primary-light) 0%, #f4fbf8 52%, #ffffff 100%);
   border-bottom: 2px solid var(--color-primary-border);
-  padding: var(--space-8) 0;
-  text-align: center;
+  padding: clamp(1.75rem, 4vw, 3.25rem) 0;
+  text-align: left;
+}
+
+.hero-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1.5rem, 3vw, 3rem);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .hero-split {
+    grid-template-columns: minmax(0, 1.35fr) minmax(320px, 0.85fr);
+  }
+}
+
+.hero-pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  background-color: #ffffff;
+  border: 1px solid var(--color-primary-border);
+  color: var(--color-primary-dark);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  margin-bottom: var(--space-4);
 }
 
 .hero-title {
-  font-size: var(--font-size-3xl);
+  font-size: clamp(1.75rem, 3.2vw, 2.65rem);
   color: var(--color-primary-dark);
-  margin-bottom: var(--space-2);
+  margin-bottom: var(--space-3);
+  letter-spacing: -0.02em;
 }
 
 .hero-subtitle {
   font-size: var(--font-size-lg);
   color: var(--color-text-muted);
-  max-width: 680px;
-  margin: 0 auto var(--space-6) auto;
+  max-width: 65ch;
+  margin: 0 0 var(--space-6) 0;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+}
+
+.hero-cta-meta {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.hero-coverage-card {
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-primary-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-md);
+}
+
+.hero-coverage-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.hero-coverage-title {
+  font-size: var(--font-size-base);
+  font-weight: 800;
+  color: var(--color-text-main);
+  margin: 0;
+}
+
+.hero-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.hero-metric-tile {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+}
+
+.hero-metric-value {
+  display: block;
+  font-size: var(--font-size-xl);
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.hero-metric-label {
+  display: block;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.hero-coverage-note {
+  margin: 0;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border-subtle);
 }
 
 /* Search Bar Component */
 .search-container {
-  max-width: 640px;
-  margin: 0 auto;
+  max-width: 760px;
+  margin: 0;
   position: relative;
+}
+
+.search-container--centered {
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .search-bar {
@@ -264,15 +374,24 @@
   100% { transform: scale(1); }
 }
 
-/* Filter Chips / Sector Pills */
+/* Filter Chips / Unified Horizontal Filter Bar */
 .filter-section {
-  margin: var(--space-6) 0 var(--space-4) 0;
+  margin: var(--space-6) 0 var(--space-5) 0;
+}
+
+.filter-bar-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
 }
 
 .filter-title {
-  font-size: var(--font-size-base);
-  font-weight: 700;
-  margin-bottom: var(--space-3);
+  font-size: var(--font-size-lg);
+  font-weight: 800;
+  margin-bottom: 0;
   color: var(--color-text-main);
 }
 
@@ -312,31 +431,33 @@
 
 /* Department Dropdown Selector */
 .select-wrapper {
-  margin-top: var(--space-4);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
 }
 
 .form-label {
   font-weight: 700;
   font-size: var(--font-size-sm);
-  color: var(--color-text-main);
+  color: var(--color-text-muted);
+  white-space: nowrap;
 }
 
 .form-select {
   min-height: var(--touch-target-min);
   padding: var(--space-2) var(--space-4);
-  font-size: var(--font-size-base);
+  font-size: var(--font-size-sm);
   font-family: inherit;
   background-color: var(--color-surface);
   border: 2px solid var(--color-border);
   border-radius: var(--radius-md);
   color: var(--color-text-main);
-  max-width: 400px;
+  min-width: 220px;
+  max-width: 100%;
 }
 
-/* Scheme Cards Grid */
+/* Scheme Cards Grid (Mobile 1 col -> Tablet 2 col -> Desktop 3 col) */
 .schemes-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -344,9 +465,34 @@
   margin-top: var(--space-6);
 }
 
-@media (min-width: 768px) {
+@media (min-width: 720px) {
   .schemes-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .schemes-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Rural Citizen Quick Services Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 720px) {
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -931,9 +1077,15 @@
   margin-bottom: var(--space-8);
 }
 
-@media (min-width: 768px) {
+@media (min-width: 720px) {
   .centers-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .centers-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -1520,9 +1672,15 @@
   gap: var(--space-4);
 }
 
-@media (min-width: 768px) {
+@media (min-width: 720px) {
   .fac-results-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .fac-results-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 

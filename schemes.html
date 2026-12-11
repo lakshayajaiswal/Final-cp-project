@@ -76,7 +76,7 @@
       </div>
 
       <!-- Search Bar -->
-      <div class="search-container" style="margin-bottom: var(--space-6);">
+      <div class="search-container search-container--centered" style="margin-bottom: var(--space-6);">
         <div class="search-bar">
           <input
             type="search"
@@ -98,7 +98,15 @@
 
       <!-- Filter Section -->
       <section class="filter-section" aria-label="Filters">
-        <h2 class="filter-title" data-i18n="filter.dept_label">ವರ್ಗ ಮತ್ತು ಇಲಾಖೆಯ ಪ್ರಕಾರ ಫಿಲ್ಟರ್ ಮಾಡಿ:</h2>
+        <div class="filter-bar-header">
+          <h2 class="filter-title" data-i18n="filter.category_heading">ವರ್ಗ ಮತ್ತು ಇಲಾಖೆಯ ಪ್ರಕಾರ ಹುಡುಕಿ</h2>
+          <div class="select-wrapper">
+            <label for="deptSelect" class="form-label" data-i18n="filter.dept_short">ಇಲಾಖೆ:</label>
+            <select id="deptSelect" class="form-select">
+              <option value="all" data-i18n="filter.dept_all">ಎಲ್ಲಾ ಇಲಾಖೆಗಳು</option>
+            </select>
+          </div>
+        </div>
         <div class="chips-wrapper">
           <button class="chip-btn active" data-sector="all" data-i18n="filter.all">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</button>
           <button class="chip-btn" data-sector="agri" data-i18n="filter.agri">ಕೃಷಿ & ರೈತರು</button>
@@ -109,13 +117,6 @@
           <button class="chip-btn" data-sector="youth" data-i18n="filter.youth">ಯುವಜನ & ಶಿಕ್ಷಣ</button>
           <button class="chip-btn" data-sector="transport" data-i18n="filter.transport">ಸಾರಿಗೆ</button>
           <button class="chip-btn" data-sector="health" data-i18n="filter.health">ಆರೋಗ್ಯ</button>
-        </div>
-
-        <div class="select-wrapper">
-          <label for="deptSelect" class="form-label" data-i18n="filter.dept_label">ಇಲಾಖೆಯ ಪ್ರಕಾರ ಫಿಲ್ಟರ್ ಮಾಡಿ:</label>
-          <select id="deptSelect" class="form-select">
-            <option value="all" data-i18n="filter.dept_all">ಎಲ್ಲಾ ಇಲಾಖೆಗಳು</option>
-          </select>
         </div>
       </section>
 

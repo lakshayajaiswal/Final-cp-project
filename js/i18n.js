@@ -35,6 +35,16 @@ const translations = {
     // Hero section
     "hero.title": "ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು",
     "hero.subtitle": "ರೈತರು, ಹಿರಿಯ ನಾಗರಿಕರು ಮತ್ತು ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳಿಗೆ ಸರ್ಕಾರದ ಯೋಜನೆಗಳು, ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ಮಾಹಿತಿಯನ್ನು ಸುಲಭ ಕನ್ನಡದಲ್ಲಿ ತಿಳಿಯಿರಿ.",
+    "hero.badge_updated": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರ ಸರ್ಕಾರದ ಯೋಜನೆಗಳು",
+    "hero.cta_wizard": "ಅರ್ಹತಾ ಪರಿಶೀಲಕ ಪ್ರಾರಂಭಿಸಿ →",
+    "hero.cta_meta": "೨ ನಿಮಿಷ · ಲಾಗಿನ್ ಅಗತ್ಯವಿಲ್ಲ",
+    "hero.coverage_title": "ಕರ್ನಾಟಕ ನಾಗರಿಕ ವ್ಯಾಪ್ತಿ",
+    "hero.official_badge": "✓ ಅಧಿಕೃತ ಮೂಲಗಳು",
+    "hero.stat_schemes_label": "ಪರಿಶೀಲಿಸಿದ ಯೋಜನೆಗಳು",
+    "hero.stat_districts_label": "ಜಿಲ್ಲೆಗಳ ವ್ಯಾಪ್ತಿ",
+    "hero.stat_centers_label": "ಸೇವಾ ಕೇಂದ್ರಗಳು",
+    "hero.stat_helplines_label": "ಉಚಿತ ಸಹಾಯವಾಣಿಗಳು",
+    "hero.coverage_note": "ಎಲ್ಲಾ ಯೋಜನಾ ವಿವರಗಳನ್ನು ಸೇವಾ ಸಿಂಧು, ಕರ್ನಾಟಕ ಗೆಜೆಟ್ ಮತ್ತು ಅಧಿಕೃತ ಇಲಾಖಾ ಸುತ್ತೋಲೆಗಳಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ.",
     
     // Search & Filters
     "search.placeholder": "ಯೋಜನೆಯ ಹೆಸರು ಅಥವಾ ಇಲಾಖೆ ಹುಡುಕಿ...",
@@ -53,6 +63,8 @@ const translations = {
     "filter.health": "ಆರೋಗ್ಯ",
     "filter.dept_all": "ಎಲ್ಲಾ ಇಲಾಖೆಗಳು",
     "filter.dept_label": "ಇಲಾಖೆಯ ಪ್ರಕಾರ ಫಿಲ್ಟರ್ ಮಾಡಿ:",
+    "filter.category_heading": "ವರ್ಗ ಮತ್ತು ಇಲಾಖೆಯ ಪ್ರಕಾರ ಹುಡುಕಿ",
+    "filter.dept_short": "ಇಲಾಖೆ:",
 
     // Badges & Statuses
     "badge.karnataka": "ಕರ್ನಾಟಕ ರಾಜ್ಯ",
@@ -333,6 +345,16 @@ const translations = {
     // Hero section
     "hero.title": "Rural Karnataka Welfare Schemes",
     "hero.subtitle": "Empowering rural farmers, senior citizens, and village families with verified government welfare benefits and step-by-step application guidance.",
+    "hero.badge_updated": "Verified Karnataka State & Central Welfare Directory",
+    "hero.cta_wizard": "Start Eligibility Wizard →",
+    "hero.cta_meta": "Takes 2 minutes · No login required",
+    "hero.coverage_title": "Karnataka Civic Coverage",
+    "hero.official_badge": "✓ Official Sources",
+    "hero.stat_schemes_label": "Verified Schemes",
+    "hero.stat_districts_label": "Districts Covered",
+    "hero.stat_centers_label": "Service Centers",
+    "hero.stat_helplines_label": "Toll-Free Helplines",
+    "hero.coverage_note": "All scheme criteria and portals are cross-checked against Seva Sindhu, Karnataka Gazette, and official department circulars.",
     
     // Search & Filters
     "search.placeholder": "Search scheme name, department or keyword...",
@@ -351,6 +373,8 @@ const translations = {
     "filter.health": "Healthcare",
     "filter.dept_all": "All Departments",
     "filter.dept_label": "Filter by Department:",
+    "filter.category_heading": "Browse by Category & Department",
+    "filter.dept_short": "Department:",
 
     // Badges & Statuses
     "badge.karnataka": "Karnataka State",
