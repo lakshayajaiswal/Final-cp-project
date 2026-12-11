@@ -4,7 +4,7 @@
  * Guarantees zero-network offline functionality for rural low-connectivity areas.
  */
 
-const CACHE_NAME = 'gramkalyan-shell-v7';
+const CACHE_NAME = 'gramkalyan-shell-v8';
 
 const APP_SHELL_FILES = [
   '/',
@@ -12,6 +12,7 @@ const APP_SHELL_FILES = [
   '/schemes.html',
   '/scheme-detail.html',
   '/eligibility.html',
+  '/facilitator.html',
   '/centers.html',
   '/profile.html',
   '/css/main.css',
@@ -24,6 +25,8 @@ const APP_SHELL_FILES = [
   '/js/catalog.js',
   '/js/scheme-detail.js',
   '/js/eligibility-engine.js',
+  '/js/facilitator.js',
+  '/js/chat-assistant.js',
   '/js/checklist-manager.js',
   '/js/voice.js',
   '/js/centers.js',

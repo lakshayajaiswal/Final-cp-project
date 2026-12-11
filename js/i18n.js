@@ -16,8 +16,10 @@ const translations = {
     "nav.home": "ಮುಖಪುಟ",
     "nav.schemes": "ಎಲ್ಲಾ ಯೋಜನೆಗಳು",
     "nav.eligibility": "ಅರ್ಹತಾ ಪರಿಶೀಲಕ",
+    "nav.facilitator": "ಗ್ರಾಮ ಮಿತ್ರ ಮೋಡ್",
     "nav.centers": "ಸೇವಾ ಕೇಂದ್ರಗಳು",
     "nav.helplines": "ಸಹಾಯವಾಣಿಗಳು",
+    "nav.profile": "ನನ್ನ ಖಾತೆ",
 
     // Language toggle
     "lang.toggle": "English",
@@ -208,6 +210,35 @@ const translations = {
     "feedback.submit_btn": "ವರದಿ ಸಲ್ಲಿಸಿ",
     "feedback.cancel_btn": "ರದ್ದುಮಾಡಿ",
 
+    // Facilitator Mode (Phase 5)
+    "fac.title": "⚡ ಗ್ರಾಮ ಮಿತ್ರ ಮೋಡ್ (Facilitator Mode)",
+    "fac.subtitle": "ಗ್ರಾಮ ಒನ್ ಆಪರೇಟರ್‌ಗಳು ಮತ್ತು ಸೇವಕರಿಗಾಗಿ ತ್ವರಿತ ಒಂದೇ-ಪರದೆ ಅರ್ಹತಾ ಪರಿಶೀಲನೆ. ಎಲ್ಲಾ ಉತ್ತರಗಳು ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತವೆ.",
+    "fac.next_beneficiary": "🔄 ಹೊಸ ಫಲಾನುಭವಿ / Next Beneficiary",
+    "fac.gender": "ಲಿಂಗ / Gender",
+    "fac.age": "ವಯಸ್ಸು / Age",
+    "fac.caste": "ಸಾಮಾಜಿಕ ವರ್ಗ / Category",
+    "fac.ration": "ಪಡಿತರ ಚೀಟಿ / Ration Card",
+    "fac.income": "ವಾರ್ಷಿಕ ಆದಾಯ / Annual Income",
+    "fac.land": "ಕೃಷಿ ಭೂಮಿ / Land (Acres)",
+    "fac.pension": "ಹಾಲಿ ಪಿಂಚಣಿ? / Existing Pension?",
+    "fac.tax": "ಆದಾಯ ತೆರಿಗೆ? / Pays Income Tax?",
+    "fac.head": "ಕುಟುಂಬದ ಯಜಮಾನ/ಯಜಮಾನಿ?",
+    "fac.evaluate_btn": "⚡ ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ / Evaluate Schemes",
+    "fac.combined_title": "📋 ಸಂಯೋಜಿತ ದಾಖಲೆ ಪಟ್ಟಿ (ಗರಿಷ್ಠ 3 ಯೋಜನೆಗಳು)",
+    "fac.print_btn": "🖨️ ಪ್ರಿಂಟ್ ಸ್ಲಿಪ್ / Print Combined Slip",
+
+    // AI Chat Assistant (Phase 5)
+    "chat.fab": "🤖 ಸಹಾಯಕ",
+    "chat.title": "ಗ್ರಾಮ ಕಲ್ಯಾಣ AI ಸಹಾಯಕ",
+    "chat.close": "ಮುಚ್ಚಿ",
+    "chat.disclosure": "ಗಮನಿಸಿ: ಇದು ಪರಿಶೀಲಿಸಿದ ಗ್ರಾಮ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳ ಆಧಾರದ ಮೇಲೆ ಮಾತ್ರ ಉತ್ತರಿಸುವ AI ಸಹಾಯಕ. ಆಧಾರ್, ಬ್ಯಾಂಕ್ ಅಥವಾ ರಹಸ್ಯ ಸಂಖ್ಯೆಗಳನ್ನು ಟೈಪ್ ಮಾಡಬೇಡಿ.",
+    "chat.welcome": "ನಮಸ್ಕಾರ! ಕರ್ನಾಟಕ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳ ಬಗ್ಗೆ ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳನ್ನು ಇಲ್ಲಿ ಕೇಳಿ (ಉದಾ: ಗೃಹ ಲಕ್ಷ್ಮಿ, ಅನ್ನ ಭಾಗ್ಯ, ಪಿಎಂ ಕಿಸಾನ್).",
+    "chat.placeholder": "ಯೋಜನೆ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಕೇಳಿ...",
+    "chat.send": "ಕಳುಹಿಸಿ",
+    "chat.mic": "ಧ್ವನಿ",
+    "chat.offline": "ನೀವು ಪ್ರಸ್ತುತ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ. ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಅರ್ಹತಾ ಪರಿಶೀಲಕ ಅಥವಾ ಎಲ್ಲಾ ಯೋಜನೆಗಳನ್ನು ಬಳಸಿ.",
+    "chat.thinking": "ಉತ್ತರವನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ...",
+
     // Footer
     "footer.about_title": "ಗ್ರಾಮ ಕಲ್ಯಾಣ ಬಗ್ಗೆ",
     "footer.about_text": "ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ನಾಗರಿಕರಿಗೆ ಸರ್ಕಾರದ ಸೌಲಭ್ಯಗಳು ಪಾರದರ್ಶಕವಾಗಿ ತಲುಪುವಂತೆ ಮಾಡಲು ರೂಪಿಸಲಾದ ಸ್ವತಂತ್ರ ನಾಗರಿಕ ಮಾಹಿತಿ ತಾಣ.",
@@ -228,8 +259,10 @@ const translations = {
     "nav.home": "Home",
     "nav.schemes": "All Schemes",
     "nav.eligibility": "Eligibility Wizard",
+    "nav.facilitator": "Facilitator Mode",
     "nav.centers": "Service Centers",
     "nav.helplines": "Helplines",
+    "nav.profile": "My Profile",
 
     // Language toggle
     "lang.toggle": "ಕನ್ನಡ",
@@ -419,6 +452,35 @@ const translations = {
     "feedback.phone_label": "Contact Phone (optional):",
     "feedback.submit_btn": "Submit Report",
     "feedback.cancel_btn": "Cancel",
+
+    // Facilitator Mode (Phase 5)
+    "fac.title": "⚡ Grama Mitra Mode (Facilitator Assist)",
+    "fac.subtitle": "Fast single-screen eligibility check for Grama One operators and facilitators. All inputs remain strictly on this device.",
+    "fac.next_beneficiary": "🔄 Next Beneficiary",
+    "fac.gender": "Gender",
+    "fac.age": "Age",
+    "fac.caste": "Social Category",
+    "fac.ration": "Ration Card",
+    "fac.income": "Annual Income",
+    "fac.land": "Agricultural Land (Acres)",
+    "fac.pension": "Receiving Existing Pension?",
+    "fac.tax": "Pays Income Tax?",
+    "fac.head": "Head of Household on Ration Card?",
+    "fac.evaluate_btn": "⚡ Evaluate Schemes",
+    "fac.combined_title": "📋 Combined Document Checklist (Max 3 Schemes)",
+    "fac.print_btn": "🖨️ Print Combined Slip",
+
+    // AI Chat Assistant (Phase 5)
+    "chat.fab": "🤖 AI Helper",
+    "chat.title": "GramKalyan AI Assistant",
+    "chat.close": "Close",
+    "chat.disclosure": "AI Notice: Answers are grounded strictly in verified GramKalyan schemes. Do NOT enter Aadhaar, bank, or phone numbers.",
+    "chat.welcome": "Namaskara! Ask any question about verified Karnataka welfare schemes (e.g., Gruha Lakshmi, Anna Bhagya, PM-KISAN).",
+    "chat.placeholder": "Ask about a welfare scheme...",
+    "chat.send": "Send",
+    "chat.mic": "Voice",
+    "chat.offline": "You are currently offline. Please use the offline Eligibility Wizard or All Schemes directory.",
+    "chat.thinking": "Checking verified schemes...",
 
     // Footer
     "footer.about_title": "About GramKalyan",

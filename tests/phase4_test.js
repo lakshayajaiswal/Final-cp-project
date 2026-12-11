@@ -178,7 +178,10 @@ assert(allPhase4KeysPresent, 'All Phase 4 translation keys present in js/i18n.js
 // -----------------------------------------------------------------
 console.log('\n5. Checking Service Worker, Cloudflare CSP & Navigation Consistency...');
 const swContent = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
-assert(swContent.includes('gramkalyan-shell-v7'), 'Service Worker bumped to gramkalyan-shell-v7');
+assert(
+  swContent.includes('gramkalyan-shell-v7') || swContent.includes('gramkalyan-shell-v8'),
+  'Service Worker bumped to gramkalyan-shell-v7 or higher'
+);
 assert(swContent.includes("'/profile.html'"), 'sw.js caches /profile.html');
 assert(swContent.includes("'/js/config.js'"), 'sw.js caches /js/config.js');
 assert(swContent.includes("'/js/supabase-client.js'"), 'sw.js caches /js/supabase-client.js');

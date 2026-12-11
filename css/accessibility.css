@@ -61,10 +61,25 @@ body.theme-high-contrast .badge {
 body.theme-high-contrast .notif-panel,
 body.theme-high-contrast .notif-item,
 body.theme-high-contrast .bookmark-icon-btn,
-body.theme-high-contrast .modal-dialog {
+body.theme-high-contrast .modal-dialog,
+body.theme-high-contrast .fac-toolbar,
+body.theme-high-contrast .fac-matrix-card,
+body.theme-high-contrast .fac-combined-card,
+body.theme-high-contrast .fac-combined-item,
+body.theme-high-contrast .gk-chat-drawer,
+body.theme-high-contrast .gk-chat-messages,
+body.theme-high-contrast .gk-chat-bubble-bot,
+body.theme-high-contrast .gk-chat-input-row,
+body.theme-high-contrast .gk-chat-chips {
   background-color: #0a0a0a;
   color: #ffffff;
   border: 2px solid #ffffff;
+}
+
+body.theme-high-contrast .gk-chat-disclosure {
+  background-color: #000000;
+  color: #facc15;
+  border-bottom: 2px solid #ffffff;
 }
 
 body.theme-high-contrast .bookmark-icon-btn.is-saved,
@@ -115,6 +130,10 @@ body.text-xlarge {
   .modal-overlay,
   .offline-banner,
   .a11y-controls,
+  .gk-chat-fab,
+  .gk-chat-drawer,
+  .fac-toolbar,
+  .fac-matrix-card,
   button,
   .btn {
     display: none !important;

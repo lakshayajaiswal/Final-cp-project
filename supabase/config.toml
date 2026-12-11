@@ -9,3 +9,9 @@ verify_jwt = false
 
 [functions.delete-user-account]
 verify_jwt = false
+
+[functions.chat-gemini]
+verify_jwt = false
+
+[functions.monitor-official-sources]
+verify_jwt = false

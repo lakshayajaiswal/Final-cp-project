@@ -126,15 +126,15 @@ gantt
 - **Planning Estimate:** Weeks 13–15
 - **Focus:** Deploy the Gemini AI chatbot proxy, automated source crawler, field test in 3 rural districts, and launch.
 - **Key Tasks:**
-  - `TASK-5.1`: Deploy `chat-gemini` Edge Function with a configurable, currently supported Gemini model (default `gemini-3.8-flash` at this revision), grounding context, persistent rate limiting, explicit user disclosure, and privacy controls. Confirm model terms/pricing before deployment.
-  - `TASK-5.2`: Implement `monitor-official-sources` scheduled function checking external portals for changes with SSRF domain allowlists, queueing diffs in `source_change_alerts`.
-  - `TASK-5.3`: Implement "Facilitator Mode" (`FEAT-12`) enabling rapid multi-person eligibility evaluation.
-  - `TASK-5.4`: Conduct on-ground usability testing in 3 districts:
+  - `TASK-5.1`: [x] Implemented `chat-gemini` Edge Function (`supabase/functions/chat-gemini/index.ts`) + accessible bilingual chat widget (`js/chat-assistant.js`) with Gemini Interactions API (configurable `GEMINI_MODEL`, default `gemini-4-hydrogen`), `published`-only XML grounding, fail-closed refusal strings, persistent atomic rate limiting, PII redaction, explicit AI disclosure, and `{ message, language }` privacy boundary. *(Awaiting Supabase secret `GEMINI_API_KEY` + Edge Function deploy)*
+  - `TASK-5.2`: [x] Implemented `monitor-official-sources` scheduled Edge Function (`supabase/functions/monitor-official-sources/index.ts`) with full `TC-SEC-13` SSRF guardrails (HTTPS-only, exact hostname allowlist, private/metadata IPv4/IPv6 blocking, DNS resolution validation, max 3 manual redirects, 2 MB limit) queueing diffs in `source_change_alerts` without altering live `schemes`. *(Awaiting Edge Function deploy)*
+  - `TASK-5.3`: [x] Implemented Facilitator Mode (`facilitator.html`, `js/facilitator.js`) with condensed single-screen input matrix, `< 50ms` beneficiary reset returning focus to `#facGender`, and combined deduplicated document checklist (up to 3 schemes).
+  - `TASK-5.4`: [ ] Conduct on-ground usability testing in 3 districts (human-gated field testing):
     - **Haveri (North Karnataka):** Smallholder farmers, dryland agriculture.
     - **Raichur (Kalyana Karnataka):** Elderly pensioners, rural women.
     - **Mandya (South Karnataka):** Grama One operators, sugarcane farmers.
-  - `TASK-5.5`: Address usability feedback and complete public launch.
-- **Verification Gate:** Gemini assistant strictly refuses uncataloged queries; zero P0/P1 defects; >90% task completion in field tests.
+  - `TASK-5.5`: [ ] Address usability feedback, deploy Phase 5 Edge Functions, and complete reviewer sign-off for public launch.
+- **Verification Gate:** [Code Verified] All Phase 5 unit/security/UI assertions pass in `tests/phase5_test.js`; `TASK-5.1` & `TASK-5.2` Edge Functions ready for `supabase functions deploy`; `TASK-5.4` field tests pending on-ground execution.
 
 ---
 

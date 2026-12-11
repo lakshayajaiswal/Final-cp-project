@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="kn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ಗ್ರಾಮ ಮಿತ್ರ ಮೋಡ್ — GramKalyan | Facilitator Assist Mode</title>
+  <meta name="description" content="ಗ್ರಾಮ ಒನ್ ಆಪರೇಟರ್‌ಗಳು ಮತ್ತು ಗ್ರಾಮ ಸೇವಕರಿಗಾಗಿ ತ್ವರಿತ ಬಹು-ಫಲಾನುಭವಿ ಅರ್ಹತಾ ಪರಿಶೀಲನೆ ಮತ್ತು ಸಂಯೋಜಿತ ದಾಖಲೆ ಪಟ್ಟಿ.">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#0b6e4f">
+
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/accessibility.css">
+  <link rel="stylesheet" href="/css/print.css">
+</head>
+<body>
+  <a href="#mainContent" class="skip-link" data-i18n="skip.link">ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ತೆರಳಿ</a>
+
+  <div class="top-disclaimer" data-i18n="top.disclaimer">
+    ಗ್ರಾಮ ಕಲ್ಯಾಣವು ನಾಗರಿಕರ ಮಾಹಿತಿ ಸೇವಾ ಪೋರ್ಟಲ್ ಆಗಿದ್ದು, ಯಾವುದೇ ಅಧಿಕೃತ ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್ ಅಲ್ಲ.
+  </div>
+
+  <div id="offlineBanner" class="offline-banner" data-i18n="offline.notice" role="alert">
+    ⚠️ ನೀವು ಪ್ರಸ್ತುತ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ. ಗ್ರಾಮ ಮಿತ್ರ ಮೋಡ್ ಆಫ್‌ಲೈನ್‌ನಲ್ಲೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ.
+  </div>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="/index.html" class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32 14 L36 24 L46 25 L38 32 L40 42 L32 37 L24 42 L26 32 L18 25 L28 24 Z" fill="#0b6e4f"/><circle cx="32" cy="32" r="6" fill="#f59e0b"/></svg>
+        </div>
+        <div class="brand-titles">
+          <span class="brand-title" data-i18n="brand.title">ಗ್ರಾಮ ಕಲ್ಯಾಣ</span>
+          <span class="brand-subtitle" data-i18n="brand.subtitle">ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಯೋಜನೆಗಳ ಮಾಹಿತಿ ಕೋಶ</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <button id="langToggleBtn" class="lang-toggle-btn" aria-label="Switch Language / ಭಾಷೆ ಬದಲಾಯಿಸಿ" data-i18n="lang.toggle">
+          English
+        </button>
+        <button id="toggleContrastBtn" class="a11y-btn" title="High Contrast Mode" aria-label="High Contrast" aria-pressed="false">
+          🌓
+        </button>
+        <button id="toggleFontBtn" class="a11y-btn" title="Text Size" aria-label="Text Size">
+          A+
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="container">
+      <ul class="nav-list">
+        <li><a href="/index.html" class="nav-link" data-i18n="nav.home">ಮುಖಪುಟ</a></li>
+        <li><a href="/schemes.html" class="nav-link" data-i18n="nav.schemes">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</a></li>
+        <li><a href="/eligibility.html" class="nav-link" data-i18n="nav.eligibility">ಅರ್ಹತಾ ಪರಿಶೀಲಕ</a></li>
+        <li><a href="/facilitator.html" class="nav-link active" data-i18n="nav.facilitator">ಗ್ರಾಮ ಮಿತ್ರ ಮೋಡ್</a></li>
+        <li><a href="/centers.html" class="nav-link" data-i18n="nav.centers">ಸೇವಾ ಕೇಂದ್ರಗಳು</a></li>
+        <li><a href="/centers.html#helplines" class="nav-link" data-i18n="nav.helplines">ಸಹಾಯವಾಣಿಗಳು</a></li>
+        <li><a href="/profile.html" class="nav-link" data-i18n="nav.profile">ನನ್ನ ಖಾತೆ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="mainContent" class="main-content">
+    <div class="container">
+      <!-- Page Header & Quick Reset Toolbar -->
+      <div class="fac-toolbar">
+        <div>
+          <h1 style="color: var(--color-primary-dark); font-size: var(--font-size-2xl);" data-i18n="fac.title">
+            ⚡ ಗ್ರಾಮ ಮಿತ್ರ ಮೋಡ್ (Facilitator Mode)
+          </h1>
+          <p style="color: var(--color-text-muted); font-size: var(--font-size-sm);" data-i18n="fac.subtitle">
+            ಗ್ರಾಮ ಒನ್ ಆಪರೇಟರ್‌ಗಳು ಮತ್ತು ಸೇವಕರಿಗಾಗಿ ತ್ವರಿತ ಒಂದೇ-ಪರದೆ ಅರ್ಹತಾ ಪರಿಶೀಲನೆ. ಎಲ್ಲಾ ಉತ್ತರಗಳು ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತವೆ.
+          </p>
+        </div>
+        <button id="nextBeneficiaryBtn" type="button" class="btn btn-accent" style="min-height: 52px; font-weight: 800; white-space: nowrap;" data-i18n="fac.next_beneficiary">
+          🔄 ಹೊಸ ಫಲಾನುಭವಿ / Next Beneficiary
+        </button>
+      </div>
+
+      <!-- Privacy Strip -->
+      <div class="checklist-alert checklist-alert--success" role="note" style="margin-bottom: var(--space-5);">
+        🔒 <span data-i18n="wizard.privacy_note">ನಿಮ್ಮ ಉತ್ತರಗಳು ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಉಳಿಯುತ್ತವೆ. ಯಾವುದೇ ವೈಯಕ್ತಿಕ ವಿವರ ಇಂಟರ್ನೆಟ್‌ಗೆ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.</span>
+      </div>
+
+      <!-- Condensed Single-Screen Input Matrix -->
+      <section class="fac-matrix-card" aria-label="Beneficiary Eligibility Inputs">
+        <form id="facForm" novalidate>
+          <div class="fac-grid">
+            <div class="fac-field">
+              <label for="facGender" data-i18n="fac.gender">ಲಿಂಗ / Gender</label>
+              <select id="facGender" class="cascade-select">
+                <option value="female">ಮಹಿಳೆ / Female</option>
+                <option value="male">ಪುರುಷ / Male</option>
+                <option value="other">ಇತರೆ / Other</option>
+              </select>
+            </div>
+
+            <div class="fac-field">
+              <label for="facAge" data-i18n="fac.age">ವಯಸ್ಸು / Age</label>
+              <input type="number" id="facAge" class="cascade-select" min="1" max="120" value="35" required />
+            </div>
+
+            <div class="fac-field">
+              <label for="facCaste" data-i18n="fac.caste">ಸಾಮಾಜಿಕ ವರ್ಗ / Category</label>
+              <select id="facCaste" class="cascade-select">
+                <option value="OBC">OBC</option>
+                <option value="SC">SC</option>
+                <option value="ST">ST</option>
+                <option value="General">General</option>
+                <option value="Minority">Minority</option>
+              </select>
+            </div>
+
+            <div class="fac-field">
+              <label for="facRationCard" data-i18n="fac.ration">ಪಡಿತರ ಚೀಟಿ / Ration Card</label>
+              <select id="facRationCard" class="cascade-select">
+                <option value="BPL">BPL</option>
+                <option value="AAY">AAY (ಅಂತ್ಯೋದಯ)</option>
+                <option value="APL">APL</option>
+                <option value="none">ಇಲ್ಲ / None</option>
+              </select>
+            </div>
+
+            <div class="fac-field">
+              <label for="facIncome" data-i18n="fac.income">ವಾರ್ಷಿಕ ಆದಾಯ / Annual Income</label>
+              <select id="facIncome" class="cascade-select">
+                <option value="50000">≤ ₹50,000</option>
+                <option value="100000">₹50,001 – ₹1,00,000</option>
+                <option value="200000">₹1,00,001 – ₹2,00,000</option>
+                <option value="500000">₹2,00,001 – ₹5,00,000</option>
+                <option value="999999">&gt; ₹5,00,000</option>
+              </select>
+            </div>
+
+            <div class="fac-field">
+              <label for="facLand" data-i18n="fac.land">ಕೃಷಿ ಭೂಮಿ / Land (Acres)</label>
+              <select id="facLand" class="cascade-select">
+                <option value="0">ಭೂಮಿ ಇಲ್ಲ / 0 Acres</option>
+                <option value="2">≤ 2 Acres</option>
+                <option value="5">2.01 – 5 Acres</option>
+                <option value="10">5.01 – 10 Acres</option>
+                <option value="999">&gt; 10 Acres</option>
+              </select>
+            </div>
+
+            <div class="fac-field">
+              <label for="facPension" data-i18n="fac.pension">ಹಾಲಿ ಪಿಂಚಣಿ? / Existing Pension?</label>
+              <select id="facPension" class="cascade-select">
+                <option value="no">ಇಲ್ಲ / No</option>
+                <option value="yes">ಹೌದು / Yes</option>
+              </select>
+            </div>
+
+            <div class="fac-field">
+              <label for="facTax" data-i18n="fac.tax">ಆದಾಯ ತೆರಿಗೆ? / Pays Income Tax?</label>
+              <select id="facTax" class="cascade-select">
+                <option value="no">ಇಲ್ಲ / No</option>
+                <option value="yes">ಹೌದು / Yes</option>
+              </select>
+            </div>
+
+            <div class="fac-field">
+              <label for="facRationHead" data-i18n="fac.head">ಕುಟುಂಬದ ಯಜಮಾನ/ಯಜಮಾನಿ?</label>
+              <select id="facRationHead" class="cascade-select">
+                <option value="yes">ಹೌದು / Yes</option>
+                <option value="no">ಇಲ್ಲ / No</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin-top: var(--space-5);">
+            <button id="facEvaluateBtn" type="submit" class="btn btn-primary" style="min-height: 48px;" data-i18n="fac.evaluate_btn">
+              ⚡ ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ / Evaluate Schemes
+            </button>
+            <span id="facLatencyBadge" style="font-size: var(--font-size-xs); color: var(--color-text-muted); font-weight: 700;"></span>
+          </div>
+        </form>
+      </section>
+
+      <!-- Combined Document Checklist Generator (Up to 3 schemes) -->
+      <section id="combinedChecklistSection" class="fac-combined-card" style="display: none;" aria-live="polite">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-3);">
+          <h2 style="font-size: var(--font-size-lg); color: var(--color-primary-dark); margin: 0;" data-i18n="fac.combined_title">
+            📋 ಸಂಯೋಜಿತ ದಾಖಲೆ ಪಟ್ಟಿ (Combined Document Checklist — ಗರಿಷ್ಠ 3 ಯೋಜನೆಗಳು)
+          </h2>
+          <button id="facPrintBtn" type="button" class="btn btn-secondary" style="min-height: 44px;" data-i18n="fac.print_btn">
+            🖨️ ಪ್ರಿಂಟ್ ಸ್ಲಿಪ್ / Print Combined Slip
+          </button>
+        </div>
+        <div id="combinedChecklistBody"></div>
+      </section>
+
+      <!-- Instant Evaluation Results -->
+      <section id="facResultsSection" aria-live="polite" style="margin-top: var(--space-6);">
+        <!-- Populated dynamically by js/facilitator.js -->
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.about_title">ಗ್ರಾಮ ಕಲ್ಯಾಣ ಬಗ್ಗೆ</h3>
+          <p data-i18n="footer.about_text">
+            ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ನಾಗರಿಕರಿಗೆ ಸರ್ಕಾರದ ಸೌಲಭ್ಯಗಳು ಪಾರದರ್ಶಕವಾಗಿ ತಲುಪುವಂತೆ ಮಾಡಲು ರೂಪಿಸಲಾದ ಸ್ವತಂತ್ರ ನಾಗರಿಕ ಮಾಹಿತಿ ತಾಣ.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.links_title">ಮುಖ್ಯ ಕೊಂಡಿಗಳು</h3>
+          <ul class="footer-links">
+            <li><a href="/index.html" data-i18n="nav.home">ಮುಖಪುಟ</a></li>
+            <li><a href="/schemes.html" data-i18n="nav.schemes">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</a></li>
+            <li><a href="/eligibility.html" data-i18n="nav.eligibility">ಅರ್ಹತಾ ಪರಿಶೀಲಕ</a></li>
+            <li><a href="/facilitator.html" data-i18n="nav.facilitator">ಗ್ರಾಮ ಮಿತ್ರ ಮೋಡ್</a></li>
+            <li><a href="/centers.html" data-i18n="nav.centers">ಸೇವಾ ಕೇಂದ್ರಗಳು</a></li>
+            <li><a href="/profile.html" data-i18n="nav.profile">ನನ್ನ ಖಾತೆ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.gov_title">ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ಗಳು</h3>
+          <ul class="footer-links">
+            <li><a href="https://sevasindhuservices.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Seva Sindhu</a></li>
+            <li><a href="https://gramaone.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Grama One Portal</a></li>
+            <li><a href="https://nadakacheri.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Nadakacheri</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">© 2026 ಗ್ರಾಮ ಕಲ್ಯಾಣ (GramKalyan) — ಗ್ರಾಮೀಣ ಜನತೆಯ ಸೇವೆಗಾಗಿ.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/i18n.js"></script>
+  <script src="/js/config.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/supabase-client.js"></script>
+  <script src="/js/notifications.js"></script>
+  <script src="/js/eligibility-engine.js"></script>
+  <script src="/js/facilitator.js"></script>
+  <script src="/js/chat-assistant.js"></script>
+</body>
+</html>
