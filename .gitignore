@@ -1,0 +1,28 @@
+# Local Environment & Secrets
+.env
+.env.*
+*.local.json
+
+# Supabase CLI Local Temp & Cache
+supabase/.temp/
+supabase/.branches/
+
+# Local AI Agent Tooling & Binaries (not part of web deployment)
+.agent/
+.agents/
+.claude/
+.codex/
+.gemini/
+.impeccable/
+agent/
+skills-lock.json
+.github/agents/
+.github/hooks/
+.github/skills/
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+__pycache__/

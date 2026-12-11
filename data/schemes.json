@@ -1,0 +1,1423 @@
+[
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1a001",
+    "slug": "gruha-lakshmi",
+    "version": "1.0.0",
+    "status": "draft",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "WCD",
+      "name_en": "Department of Women and Child Development",
+      "name_kn": "ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಇಲಾಖೆ",
+      "official_portal": "https://sevasindhuservices.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Gruha Lakshmi Scheme",
+      "kn": "ಗೃಹಲಕ್ಷ್ಮಿ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Financial assistance of ₹2,000 per month to the woman head of household recognized on Antyodaya, BPL, or APL ration cards in Karnataka.",
+      "kn": "ಕರ್ನಾಟಕದ ಅಂತ್ಯೋದಯ, ಬಿಪಿಎಲ್ ಅಥವಾ ಎಪಿಎಲ್ ಪಡಿತರ ಚೀಟಿಗಳಲ್ಲಿ ಗುರುತಿಸಲಾದ ಕುಟುಂಬದ ಯಜಮಾನಿ ಮಹಿಳೆಗೆ ಮಾಸಿಕ ₹2,000 ಆರ್ಥಿಕ ನೆರವು."
+    },
+    "benefits": {
+      "type": "direct_cash_transfer",
+      "amount_inr": 2000,
+      "frequency": "monthly",
+      "description_en": "Direct Benefit Transfer (DBT) of ₹2,000 every month directly to the Aadhaar-seeded bank account of the eligible woman head of family.",
+      "description_kn": "ಅರ್ಹ ಮಹಿಳಾ ಕುಟುಂಬದ ಯಜಮಾನಿಯ ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಪ್ರತಿ ತಿಂಗಳು ನೇರವಾಗಿ ₹2,000 ಜಮಾ (ಡಿಬಿಟಿ).",
+      "verification_status": "unverified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "female",
+      "max_annual_income_inr": null,
+      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
+      "occupation_types": ["all"],
+      "land_holding_max_acres": null,
+      "ration_card_types": ["BPL", "AAY", "APL"],
+      "required_conditions_en": [
+        "Must be a permanent resident of Karnataka.",
+        "Must be listed as the female head of the family in the Ration Card (AAY/BPL/APL).",
+        "Only one woman per household can receive the benefit."
+      ],
+      "required_conditions_kn": [
+        "ಕರ್ನಾಟಕ ರಾಜ್ಯದ ಖಾಯಂ ನಿವಾಸಿಯಾಗಿರಬೇಕು.",
+        "ಪಡಿತರ ಚೀಟಿಯಲ್ಲಿ (AAY/BPL/APL) ಮಹಿಳಾ ಮುಖ್ಯಸ್ಥೆ ಎಂದು ನಮೂದಾಗಿರಬೇಕು.",
+        "ಒಂದು ಕುಟುಂಬದ ಒಬ್ಬ ಮಹಿಳೆಗೆ ಮಾತ್ರ ಈ ಸೌಲಭ್ಯ ಲಭ್ಯ."
+      ],
+      "exclusions_en": [
+        "Woman head or her husband paying income tax is not eligible.",
+        "Woman head or her husband claiming GST returns is not eligible."
+      ],
+      "exclusions_kn": [
+        "ಮಹಿಳಾ ಯಜಮಾನಿ ಅಥವಾ ಆಕೆಯ ಪತಿ ಆದಾಯ ತೆರಿಗೆ ಪಾವತಿದಾರರಾಗಿದ್ದರೆ ಅರ್ಹರಲ್ಲ.",
+        "ಮಹಿಳಾ ಯಜಮಾನಿ ಅಥವಾ ಆಕೆಯ ಪತಿ ಜಿಎಸ್‌ಟಿ ರಿಟರ್ನ್ಸ್ ಸಲ್ಲಿಸುತ್ತಿದ್ದರೆ ಅರ್ಹರಲ್ಲ."
+      ],
+      "verification_status": "unverified"
+    },
+    "documents": [
+      {
+        "code": "RATION_CARD",
+        "name_en": "Ration Card (BPL / AAY / APL)",
+        "name_kn": "ಪಡಿತರ ಚೀಟಿ (ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯ / ಎಪಿಎಲ್)",
+        "issuing_authority_en": "Food and Civil Supplies Department",
+        "issuing_authority_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "AADHAAR_HEAD",
+        "name_en": "Aadhaar Card of Woman Head",
+        "name_kn": "ಮಹಿಳಾ ಯಜಮಾನಿಯ ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "AADHAAR_SPOUSE",
+        "name_en": "Aadhaar Card of Husband (if married)",
+        "name_kn": "ಪತಿಯ ಆಧಾರ್ ಕಾರ್ಡ್ (ವಿವಾಹಿತರಾಗಿದ್ದರೆ)",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": false,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್ ಬುಕ್",
+        "issuing_authority_en": "Scheduled Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      }
+    ],
+    "application_process": {
+      "mode": "grama_one_csc",
+      "official_portal_url": "https://sevasindhuservices.karnataka.gov.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Submission at Grama One / BSK / Karnataka One centers is subject to official government service rules. Keep receipt.",
+      "statutory_fee_notes_kn": "ಗ್ರಾಮ ಒನ್, ಬಾಪೂಜಿ ಸೇವಾ ಕೇಂದ್ರಗಳಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಕೆ ಅಧಿಕೃತ ನಿಯಮಗಳಿಗೆ ಒಳಪಟ್ಟಿರುತ್ತದೆ. ರಸೀದಿ ಪಡೆಯಿರಿ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Verify your Ration Card number and ensure your bank account is linked to Aadhaar (NPCI mapped).",
+        "Visit your nearest Grama One, Karnataka One, or Bapuji Seva Kendra with required documents.",
+        "Operator submits application on Seva Sindhu portal and provides an acknowledgment slip with tracking number.",
+        "Monthly DBT payment begins after field verification and sanction order."
+      ],
+      "steps_kn": [
+        "ನಿಮ್ಮ ಪಡಿತರ ಚೀಟಿ ಸಂಖ್ಯೆ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಆಧಾರ್ ಎನ್‌ಪಿಸಿಐ ಲಿಂಕ್ ಆಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+        "ದಾಖಲೆಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಹತ್ತಿರದ ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್ ಅಥವಾ ಬಾಪೂಜಿ ಸೇವಾ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ.",
+        "ಆಪರೇಟರ್ ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ ಸ್ವೀಕೃತಿ ರಸೀದಿ ನೀಡುತ್ತಾರೆ.",
+        "ಪರಿಶೀಲನೆ ಮತ್ತು ಮಂಜೂರಾತಿ ಆದ ನಂತರ ಮಾಸಿಕ ಡಿಬಿಟಿ ಹಣ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "1902",
+      "verification_status": "unverified"
+    },
+    "governance": {
+      "gazette_notification_no": "WCD/34/PHP/2023",
+      "order_date": "2023-06-05",
+      "verification_date": "2026-10-26",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://sevasindhuservices.karnataka.gov.in",
+      "next_review_due": "2026-12-01",
+      "approved_at": null,
+      "content_revision": 1,
+      "approved_revision": null
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://sevasindhuservices.karnataka.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1a002",
+    "slug": "sandhya-suraksha",
+    "version": "1.0.0",
+    "status": "draft",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "REV",
+      "name_en": "Revenue Department",
+      "name_kn": "ಕಂದಾಯ ಇಲಾಖೆ",
+      "official_portal": "https://nadakacheri.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Sandhya Suraksha Yojana",
+      "kn": "ಸಂಧ್ಯಾ ಸುರಕ್ಷಾ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Monthly social security pension of ₹1,200 for senior citizens aged 65 years and above residing in Karnataka who belong to low-income households.",
+      "kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ವಾಸಿಸುವ 65 ವರ್ಷ ಮತ್ತು ಮೇಲ್ಪಟ್ಟ ಕಡಿಮೆ ಆದಾಯದ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಮಾಸಿಕ ₹1,200 ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಪಿಂಚಣಿ."
+    },
+    "benefits": {
+      "type": "pension",
+      "amount_inr": 1200,
+      "frequency": "monthly",
+      "description_en": "Monthly pension of ₹1,200 deposited directly into the beneficiary's post office or bank account.",
+      "description_kn": "ಫಲಾನುಭವಿಯ ಅಂಚೆ ಕಚೇರಿ ಅಥವಾ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಪ್ರತಿ ತಿಂಗಳು ₹1,200 ಪಿಂಚಣಿ ಜಮೆ.",
+      "verification_status": "unverified"
+    },
+    "eligibility": {
+      "min_age": 65,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": 20000,
+      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
+      "occupation_types": ["all"],
+      "land_holding_max_acres": null,
+      "ration_card_types": ["BPL", "AAY"],
+      "required_conditions_en": [
+        "Applicant must be 65 years of age or older.",
+        "Combined annual income of applicant and spouse must not exceed ₹20,000.",
+        "Must be a resident of Karnataka for at least 3 years."
+      ],
+      "required_conditions_kn": [
+        "ಅರ್ಜಿದಾರರಿಗೆ ಕನಿಷ್ಠ 65 ವರ್ಷ ವಯಸ್ಸಾಗಿರಬೇಕು.",
+        "ಅರ್ಜಿದಾರರು ಮತ್ತು ಅವರ ಪತಿ/ಪತ್ನಿಯ ಒಟ್ಟು ವಾರ್ಷಿಕ ಆದಾಯ ₹20,000 ಮೀರಬಾರದು.",
+        "ಕನಿಷ್ಠ 3 ವರ್ಷಗಳಿಂದ ಕರ್ನಾಟಕದ ನಿವಾಸಿಯಾಗಿರಬೇಕು."
+      ],
+      "exclusions_en": [
+        "Persons already receiving other government old-age pensions or EPF pensions exceeding limit are not eligible."
+      ],
+      "exclusions_kn": [
+        "ಇತರ ಯಾವುದೇ ಸರ್ಕಾರಿ ವೃದ್ಧಾಪ್ಯ ಪಿಂಚಣಿ ಅಥವಾ ಇಪಿಎಫ್ ಪಿಂಚಣಿ ಪಡೆಯುತ್ತಿರುವವರು ಅರ್ಹರಲ್ಲ."
+      ],
+      "verification_status": "unverified"
+    },
+    "documents": [
+      {
+        "code": "AGE_PROOF",
+        "name_en": "Age Proof (Aadhaar / Voter ID / Birth Certificate)",
+        "name_kn": "ವಯಸ್ಸಿನ ಪುರಾವೆ (ಆಧಾರ್ / ವೋಟರ್ ಐಡಿ / ಜನನ ಪ್ರಮಾಣಪತ್ರ)",
+        "issuing_authority_en": "UIDAI / Election Commission",
+        "issuing_authority_kn": "ಚುನಾವಣಾ ಆಯೋಗ / ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "INCOME_CERT",
+        "name_en": "Income Certificate from Tahsildar (Form-F)",
+        "name_kn": "ತಹಶೀಲ್ದಾರ್ ನೀಡಿದ ಆದಾಯ ಪ್ರಮಾಣ ಪತ್ರ",
+        "issuing_authority_en": "Revenue Department (Nadakacheri)",
+        "issuing_authority_kn": "ಕಂದಾಯ ಇಲಾಖೆ (ನಾಡಕಚೇರಿ)",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "DOMICILE_CERT",
+        "name_en": "Residence Proof / Domicile Certificate",
+        "name_kn": "ವಾಸಸ್ಥಳ ದೃಢೀಕರಣ ಪತ್ರ",
+        "issuing_authority_en": "Revenue Department / Gram Panchayat",
+        "issuing_authority_kn": "ಗ್ರಾಮ ಪಂಚಾಯತ್ / ಕಂದಾಯ ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Bank or Post Office Savings Account Passbook",
+        "name_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಪೋಸ್ಟ್ ಆಫೀಸ್ ಪಾಸ್ ಬುಕ್",
+        "issuing_authority_en": "Bank / India Post",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ / ಅಂಚೆ ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      }
+    ],
+    "application_process": {
+      "mode": "department_office",
+      "official_portal_url": "https://nadakacheri.karnataka.gov.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Check Nadakacheri or Atalji Janasnehi Kendra counter fee schedule.",
+      "statutory_fee_notes_kn": "ನಾಡಕಚೇರಿ ಅಥವಾ ಅಟಲ್ ಜೀ ಜನಸ್ನೇಹಿ ಕೇಂದ್ರದ ನಿಗದಿತ ಶುಲ್ಕ ಪರಿಶೀಲಿಸಿ.",
+      "processing_sla_days": 45,
+      "steps_en": [
+        "Obtain Income Certificate (annual income under ₹20,000) from Nadakacheri.",
+        "Apply at Nadakacheri, Atalji Janasnehi Kendra, or Grama One counter.",
+        "Village Accountant and Revenue Inspector conduct field verification of age and income.",
+        "Tahsildar issues Sanction Order, and pension disbursement commences."
+      ],
+      "steps_kn": [
+        "ನಾಡಕಚೇರಿಯಿಂದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಪಡೆಯಿರಿ (ವಾರ್ಷಿಕ ಆದಾಯ ₹20,000 ಒಳಗೆ).",
+        "ನಾಡಕಚೇರಿ ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರದಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಗ್ರಾಮ ಆಡಳಿತಾಧಿಕಾರಿ (VA) ಹಾಗೂ ಕಂದಾಯ ನಿರೀಕ್ಷಕರು ಸ್ಥಳ ಪರಿಶೀಲನೆ ನಡೆಸುತ್ತಾರೆ.",
+        "ತಹಶೀಲ್ದಾರರಿಂದ ಮಂಜೂರಾತಿ ಆದೇಶ ದೊರೆತ ನಂತರ ಮಾಸಿಕ ಪಿಂಚಣಿ ಆರಂಭವಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "080-22340676",
+      "verification_status": "unverified"
+    },
+    "governance": {
+      "gazette_notification_no": "RD/152/MSC/2007",
+      "order_date": "2007-07-02",
+      "verification_date": "2026-10-26",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://nadakacheri.karnataka.gov.in",
+      "next_review_due": "2026-12-01",
+      "approved_at": null,
+      "content_revision": 1,
+      "approved_revision": null
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://nadakacheri.karnataka.gov.in",
+      "check_interval_hours": 48,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1a003",
+    "slug": "raitha-siri",
+    "version": "1.0.0",
+    "status": "draft",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "AGRI",
+      "name_en": "Department of Agriculture",
+      "name_kn": "ಕೃಷಿ ಇಲಾಖೆ",
+      "official_portal": "https://raitamitra.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Raitha Siri Scheme (Millet Promotion)",
+      "kn": "ರೈತ ಸಿರಿ ಯೋಜನೆ (ಸಿರಿಧಾನ್ಯ ಪ್ರೋತ್ಸಾಹ)"
+    },
+    "summary": {
+      "en": "Financial incentive of ₹10,000 per hectare (up to 2 hectares) for farmers growing minor millets in Karnataka to promote climate-resilient agriculture.",
+      "kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ಸಿರಿಧಾನ್ಯ ಬೆಳೆಯುವ ರೈತರಿಗೆ ಪ್ರತಿ ಹೆಕ್ಟೇರ್‌ಗೆ ₹10,000 (ಗರಿಷ್ಠ 2 ಹೆಕ್ಟೇರ್‌ವರೆಗೆ) ಆರ್ಥಿಕ ಪ್ರೋತ್ಸಾಹ ಧನ."
+    },
+    "benefits": {
+      "type": "direct_cash_transfer",
+      "amount_inr": 10000,
+      "frequency": "annual",
+      "description_en": "Incentive of ₹10,000 per hectare directly credited to farmer's bank account via DBT based on FRUITS portal crop survey verification.",
+      "description_kn": "ಫ್ರೂಟ್ಸ್ (FRUITS) ಪೋರ್ಟಲ್ ಬೆಳೆ ಸಮೀಕ್ಷೆಯ ಆಧಾರದ ಮೇಲೆ ರೈತರ ಖಾತೆಗೆ ಹೆಕ್ಟೇರ್‌ಗೆ ₹10,000 ನೇರ ಜಮೆ.",
+      "verification_status": "unverified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
+      "occupation_types": ["farmer"],
+      "land_holding_max_acres": null,
+      "ration_card_types": ["BPL", "AAY", "APL"],
+      "required_conditions_en": [
+        "Farmer must own agricultural land in Karnataka.",
+        "Must be cultivating notified millets (Siridhanya: Ragi, Foxtail, Little, Kodo, Barnyard, Proso millet).",
+        "Must have a registered FRUITS (FID) ID."
+      ],
+      "required_conditions_kn": [
+        "ಕರ್ನಾಟಕದಲ್ಲಿ ಕೃಷಿ ಭೂಮಿ ಹೊಂದಿರುವ ರೈತರಾಗಿರಬೇಕು.",
+        "ಅಧಿಸೂಚಿತ ಸಿರಿಧಾನ್ಯಗಳನ್ನು (ನವಣೆ, ಸಾಮೆ, ಹಾರಕ, ಕೊರಲೆ, ಊದಲು, ರಾಗಿ ಇತ್ಯಾದಿ) ಬೆಳೆದಿರಬೇಕು.",
+        "ಫ್ರೂಟ್ಸ್ (FRUITS) ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಾಯಿತ ಎಫ್‌ಐಡಿ (FID) ಹೊಂದಿರಬೇಕು."
+      ],
+      "exclusions_en": [
+        "Land holding exceeding 2 hectares for the incentive payout limit."
+      ],
+      "exclusions_kn": [
+        "ಪ್ರೋತ್ಸಾಹ ಧನ ಗರಿಷ್ಠ 2 ಹೆಕ್ಟೇರ್‌ಗೆ ಮಾತ್ರ ಸೀಮಿತವಾಗಿರುತ್ತದೆ."
+      ],
+      "verification_status": "unverified"
+    },
+    "documents": [
+      {
+        "code": "FRUITS_ID",
+        "name_en": "FRUITS Farmer ID (FID)",
+        "name_kn": "ಫ್ರೂಟ್ಸ್ ರೈತ ಗುರುತಿನ ಸಂಖ್ಯೆ (FID)",
+        "issuing_authority_en": "Agriculture Department (FRUITS Portal)",
+        "issuing_authority_kn": "ಕೃಷಿ ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "PAHANI_RTC",
+        "name_en": "Land Records / RTC (Pahani)",
+        "name_kn": "ಭೂಮಿ ಆರ್.ಟಿ.ಸಿ / ಪಹಣಿ",
+        "issuing_authority_en": "Revenue Department (Bhoomi)",
+        "issuing_authority_kn": "ಕಂದಾಯ ಇಲಾಖೆ (ಭೂಮಿ)",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "AADHAAR_CARD",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Linked Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್ ಬುಕ್",
+        "issuing_authority_en": "Bank",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_portal",
+      "official_portal_url": "https://fruits.karnataka.gov.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Registration on FRUITS portal at Raitha Samparka Kendra or online.",
+      "statutory_fee_notes_kn": "ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಅಥವಾ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಫ್ರೂಟ್ಸ್ ನೋಂದಣಿ.",
+      "processing_sla_days": 60,
+      "steps_en": [
+        "Register your land details and Aadhaar on the FRUITS portal (fruits.karnataka.gov.in).",
+        "Ensure millet cultivation is correctly entered during seasonal Karnataka Crop Survey (Bele Samikshe).",
+        "Department of Agriculture validates the satellite / surveyor crop data.",
+        "Financial incentive is transferred directly to bank account via DBT."
+      ],
+      "steps_kn": [
+        "ಫ್ರೂಟ್ಸ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ (fruits.karnataka.gov.in) ನಿಮ್ಮ ಜಮೀನಿನ ವಿವರ ನೋಂದಾಯಿಸಿ.",
+        "ಋತುಮಾನದ ಬೆಳೆ ಸಮೀಕ್ಷೆಯಲ್ಲಿ ಸಿರಿಧಾನ್ಯ ಬೆಳೆ ನಮೂದಾಗಿದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+        "ಕೃಷಿ ಇಲಾಖೆ ಅಧಿಕಾರಿಗಳು ಬೆಳೆ ಮಾಹಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ ಅನುಮೋದಿಸುತ್ತಾರೆ.",
+        "ಪ್ರೋತ್ಸಾಹ ಧನ ಡಿಬಿಟಿ ಮೂಲಕ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "1800-425-3553",
+      "verification_status": "unverified"
+    },
+    "governance": {
+      "gazette_notification_no": "AGRI/82/AGP/2019",
+      "order_date": "2019-02-15",
+      "verification_date": "2026-10-26",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://raitamitra.karnataka.gov.in",
+      "next_review_due": "2026-12-01",
+      "approved_at": null,
+      "content_revision": 1,
+      "approved_revision": null
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://raitamitra.karnataka.gov.in",
+      "check_interval_hours": 48,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1a004",
+    "slug": "gruha-jyothi",
+    "version": "1.0.0",
+    "status": "draft",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "ENERGY",
+      "name_en": "Energy Department",
+      "name_kn": "ಇಂಧನ ಇಲಾಖೆ",
+      "official_portal": "https://sevasindhuservices.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Gruha Jyothi Scheme",
+      "kn": "ಗೃಹ ಜ್ಯೋತಿ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Free domestic electricity up to 200 units per month for residential households in Karnataka based on their average annual consumption pattern.",
+      "kn": "ಕರ್ನಾಟಕದ ಗೃಹಬಳಕೆದಾರರಿಗೆ ಅವರ ಸರಾಸರಿ ವಿದ್ಯುತ್ ಬಳಕೆಯ ಆಧಾರದ ಮೇಲೆ ಮಾಸಿಕ ಗರಿಷ್ಠ 200 ಯೂನಿಟ್‌ವರೆಗೆ ಉಚಿತ ವಿದ್ಯುತ್."
+    },
+    "benefits": {
+      "type": "subsidy",
+      "amount_inr": null,
+      "frequency": "monthly",
+      "description_en": "Zero electricity bill for consumption within the entitled calculated quota (up to 200 units).",
+      "description_kn": "ಅರ್ಹ ಕೋಟಾದ ಮಿತಿಯೊಳಗೆ (ಗರಿಷ್ಠ 200 ಯೂನಿಟ್) ವಿದ್ಯುತ್ ಬಳಸಿದರೆ ಶೂನ್ಯ ವಿದ್ಯುತ್ ಬಿಲ್.",
+      "verification_status": "unverified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
+      "occupation_types": ["all"],
+      "land_holding_max_acres": null,
+      "ration_card_types": ["BPL", "AAY", "APL"],
+      "required_conditions_en": [
+        "Residential electricity connection located in Karnataka.",
+        "Applicable to owners or tenants residing in domestic household.",
+        "Monthly consumption must remain within average usage + 10% buffer (capped at 200 units)."
+      ],
+      "required_conditions_kn": [
+        "ಕರ್ನಾಟಕದಲ್ಲಿರುವ ಗೃಹಬಳಕೆಯ ವಿದ್ಯುತ್ ಸಂಪರ್ಕವಾಗಿರಬೇಕು.",
+        "ಮನೆಯ ಮಾಲೀಕರು ಅಥವಾ ಬಾಡಿಗೆದಾರರಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ.",
+        "ಮಾಸಿಕ ಬಳಕೆ ಸರಾಸರಿ ಬಳಕೆ + 10% ಬಫರ್ (ಗರಿಷ್ಠ 200 ಯೂನಿಟ್) ಮಿತಿಯೊಳಗೆ ಇರಬೇಕು."
+      ],
+      "exclusions_en": [
+        "Commercial and industrial electricity meters are strictly not eligible."
+      ],
+      "exclusions_kn": [
+        "ವಾಣಿಜ್ಯ ಮತ್ತು ಕೈಗಾರಿಕಾ ವಿದ್ಯುತ್ ಸಂಪರ್ಕಗಳಿಗೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ."
+      ],
+      "verification_status": "unverified"
+    },
+    "documents": [
+      {
+        "code": "ESCOM_ACCOUNT_ID",
+        "name_en": "Electricity Consumer / Account ID (from Bill)",
+        "name_kn": "ವಿದ್ಯುತ್ ಬಿಲ್‌ನಲ್ಲಿರುವ ಗ್ರಾಹಕ / ಖಾತೆ ಸಂಖ್ಯೆ (Account ID)",
+        "issuing_authority_en": "ESCOM (BESCOM / HESCOM / GESCOM / MESCOM / CHESCOM)",
+        "issuing_authority_kn": "ವಿದ್ಯುತ್ ಸರಬರಾಜು ಕಂಪನಿ (ಎಸ್ಕಾಮ್)",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "AADHAAR_CARD",
+        "name_en": "Aadhaar Card of Consumer / Resident",
+        "name_kn": "ಗ್ರಾಹಕರ ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_portal",
+      "official_portal_url": "https://sevasindhuservices.karnataka.gov.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Online application via Seva Sindhu is free of portal charge.",
+      "statutory_fee_notes_kn": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸ್ವಯಂ ಅರ್ಜಿ ಸಲ್ಲಿಕೆ ಶುಲ್ಕ ರಹಿತ.",
+      "processing_sla_days": 15,
+      "steps_en": [
+        "Keep your Electricity Bill (Account ID) and Aadhaar card handy.",
+        "Visit Seva Sindhu Gruha Jyothi portal or your local Grama One / Karnataka One center.",
+        "Select your ESCOM (BESCOM, HESCOM, GESCOM, etc.) and enter Account ID.",
+        "Verify with Aadhaar OTP and submit. Download acknowledgment."
+      ],
+      "steps_kn": [
+        "ವಿದ್ಯುತ್ ಬಿಲ್ (ಖಾತೆ ಐಡಿ) ಮತ್ತು ಆಧಾರ್ ಕಾರ್ಡ್ ಸಿದ್ಧವಾಗಿಟ್ಟುಕೊಳ್ಳಿ.",
+        "ಸೇವಾ ಸಿಂಧು ಗೃಹ ಜ್ಯೋತಿ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ.",
+        "ನಿಮ್ಮ ಎಸ್ಕಾಮ್ (ಬೆಸ್ಕಾಂ, ಹೆಸ್ಕಾಂ ಇತ್ಯಾದಿ) ಆಯ್ಕೆ ಮಾಡಿ ಖಾತೆ ಐಡಿ ನಮೂದಿಸಿ.",
+        "ಆಧಾರ್ ಒಟಿಪಿ ದೃಢೀಕರಿಸಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ ಮತ್ತು ರಸೀದಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ."
+      ],
+      "escalation_helpline": "1912",
+      "verification_status": "unverified"
+    },
+    "governance": {
+      "gazette_notification_no": "EN/44/EBS/2023",
+      "order_date": "2023-06-05",
+      "verification_date": "2026-10-26",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://sevasindhuservices.karnataka.gov.in",
+      "next_review_due": "2026-12-01",
+      "approved_at": null,
+      "content_revision": 1,
+      "approved_revision": null
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://sevasindhuservices.karnataka.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1a005",
+    "slug": "anna-bhagya",
+    "version": "1.0.0",
+    "status": "draft",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "FCS",
+      "name_en": "Food, Civil Supplies & Consumer Affairs",
+      "name_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+      "official_portal": "https://ahara.kar.nic.in"
+    },
+    "title": {
+      "en": "Anna Bhagya Yojana",
+      "kn": "ಅನ್ನ ಭಾಗ್ಯ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Provides 10 kg of food grains per person per month to BPL and Antyodaya households (5 kg rice + cash DBT transfer for remaining 5 kg).",
+      "kn": "ಬಿಪಿಎಲ್ ಮತ್ತು ಅಂತ್ಯೋದಯ ಪಡಿತರ ಕುಟುಂಬದ ಪ್ರತಿ ಸದಸ್ಯರಿಗೆ ಮಾಸಿಕ 10 ಕೆಜಿ ಆಹಾರ ಧಾನ್ಯ (5 ಕೆಜಿ ಉಚಿತ ಅಕ್ಕಿ + ಉಳಿದ 5 ಕೆಜಿಗೆ ನಗದು ಡಿಬಿಟಿ ವರ್ಗಾವಣೆ)."
+    },
+    "benefits": {
+      "type": "direct_cash_transfer",
+      "amount_inr": null,
+      "frequency": "monthly",
+      "description_en": "5 kg subsidized grain plus DBT cash equivalent (at ₹34/kg) for additional 5 kg directly to family head's bank account.",
+      "description_kn": "5 ಕೆಜಿ ಉಚಿತ ಅಕ್ಕಿ ಮತ್ತು ಹೆಚ್ಚುವರಿ 5 ಕೆಜಿ ಬದಲಾಗಿ ಪ್ರತಿ ಕೆಜಿಗೆ ₹34 ರಂತೆ ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥರ ಖಾತೆಗೆ ನಗದು ಡಿಬಿಟಿ ವರ್ಗಾವಣೆ.",
+      "verification_status": "unverified"
+    },
+    "eligibility": {
+      "min_age": null,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
+      "occupation_types": ["all"],
+      "land_holding_max_acres": null,
+      "ration_card_types": ["BPL", "AAY"],
+      "required_conditions_en": [
+        "Must possess valid Antyodaya Anna Yojana (AAY) or Priority Household (BPL) ration card in Karnataka.",
+        "Family members must have active Aadhaar authentication in the PDS database."
+      ],
+      "required_conditions_kn": [
+        "ಕರ್ನಾಟಕದ ಚಾಲ್ತಿಯಲ್ಲಿರುವ ಅಂತ್ಯೋದಯ (AAY) ಅಥವಾ ಬಿಪಿಎಲ್ (BPL) ಪಡಿತರ ಚೀಟಿ ಹೊಂದಿರಬೇಕು.",
+        "ಕುಟುಂಬದ ಸದಸ್ಯರ ಆಧಾರ್ ಪಡಿತರ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಇ-ಕೆವೈಸಿ ಲಿಂಕ್ ಆಗಿರಬೇಕು."
+      ],
+      "exclusions_en": [
+        "APL ration card holders are not eligible for free grain / DBT cash."
+      ],
+      "exclusions_kn": [
+        "ಎಪಿಎಲ್ (APL) ಪಡಿತರ ಚೀಟಿದಾರರಿಗೆ ಈ ಸೌಲಭ್ಯ ಅನ್ವಯಿಸುವುದಿಲ್ಲ."
+      ],
+      "verification_status": "unverified"
+    },
+    "documents": [
+      {
+        "code": "RATION_CARD",
+        "name_en": "BPL / AAY Ration Card",
+        "name_kn": "ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯ ಪಡಿತರ ಚೀಟಿ",
+        "issuing_authority_en": "Food and Civil Supplies Department",
+        "issuing_authority_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "AADHAAR_CARD",
+        "name_en": "Aadhaar Card of Head and Members",
+        "name_kn": "ಕುಟುಂಬದ ಸದಸ್ಯರ ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      }
+    ],
+    "application_process": {
+      "mode": "department_office",
+      "official_portal_url": "https://ahara.kar.nic.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Automatic entitlement for valid BPL/AAY cardholders with linked bank accounts.",
+      "statutory_fee_notes_kn": "ಚಾಲ್ತಿಯಲ್ಲಿರುವ ಬಿಪಿಎಲ್ ಪಡಿತರ ಚೀಟಿ ಹೊಂದಿದವರಿಗೆ ನೇರ ಸೌಲಭ್ಯ.",
+      "processing_sla_days": 1,
+      "steps_en": [
+        "Check your Ration Card status and e-KYC status at your local Fair Price Shop (FPS).",
+        "Ensure the female/male family head's bank account is Aadhaar seeded (NPCI).",
+        "Receive grains monthly at FPS and cash DBT credit directly into bank account."
+      ],
+      "steps_kn": [
+        "ನಿಮ್ಮ ನ್ಯಾಯಬೆಲೆ ಅಂಗಡಿಯಲ್ಲಿ ಪಡಿತರ ಚೀಟಿ ಇ-ಕೆವೈಸಿ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ.",
+        "ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥರ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವುದನ್ನು ಬ್ಯಾಂಕಿನಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+        "ಪ್ರತಿ ತಿಂಗಳು ನ್ಯಾಯಬೆಲೆ ಅಂಗಡಿಯಲ್ಲಿ ಅಕ್ಕಿ ಹಾಗೂ ಬ್ಯಾಂಕ್ ಖಾತೆಯಲ್ಲಿ ಡಿಬಿಟಿ ಹಣ ಪಡೆಯಿರಿ."
+      ],
+      "escalation_helpline": "1967",
+      "verification_status": "unverified"
+    },
+    "governance": {
+      "gazette_notification_no": "FCS/12/RPR/2023",
+      "order_date": "2023-06-10",
+      "verification_date": "2026-10-26",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://ahara.kar.nic.in",
+      "next_review_due": "2026-12-01",
+      "approved_at": null,
+      "content_revision": 1,
+      "approved_revision": null
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://ahara.kar.nic.in",
+      "check_interval_hours": 48,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1a006",
+    "slug": "yuva-nidhi",
+    "version": "1.0.0",
+    "status": "draft",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "SKILL",
+      "name_en": "Department of Skill Development, Entrepreneurship and Livelihood",
+      "name_kn": "ಕೌಶಲ್ಯಾಭಿವೃದ್ಧಿ, ಉದ್ಯಮಶೀಲತೆ ಮತ್ತು ಜೀವನೋಪಾಯ ಇಲಾಖೆ",
+      "official_portal": "https://sevasindhuservices.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Yuva Nidhi Scheme",
+      "kn": "ಯುವ ನಿಧಿ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Monthly unemployment assistance for educated youth in Karnataka: ₹3,000 for degree holders and ₹1,500 for diploma holders for up to 2 years.",
+      "kn": "ಕರ್ನಾಟಕದ ನಿರುದ್ಯೋಗಿ ಪದವೀಧರರಿಗೆ ಮಾಸಿಕ ₹3,000 ಹಾಗೂ ಡಿಪ್ಲೊಮಾ ಪದವೀಧರರಿಗೆ ಮಾಸಿಕ ₹1,500 ನಿರುದ್ಯೋಗ ಭತ್ಯೆ (ಗರಿಷ್ಠ 2 ವರ್ಷಗಳವರೆಗೆ)."
+    },
+    "benefits": {
+      "type": "direct_cash_transfer",
+      "amount_inr": 3000,
+      "frequency": "monthly",
+      "description_en": "₹3,000/month for degree holders or ₹1,500/month for diploma holders credited directly to Aadhaar-linked bank accounts.",
+      "description_kn": "ಪದವೀಧರರಿಗೆ ತಿಂಗಳಿಗೆ ₹3,000 ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಉತ್ತೀರ್ಣರಿಗೆ ತಿಂಗಳಿಗೆ ₹1,500 ನೇರ ಬ್ಯಾಂಕ್ ಜಮೆ.",
+      "verification_status": "unverified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 35,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
+      "occupation_types": ["unemployed_youth"],
+      "land_holding_max_acres": null,
+      "ration_card_types": ["BPL", "AAY", "APL"],
+      "required_conditions_en": [
+        "Must be a domicile of Karnataka for at least 6 years.",
+        "Graduated with a recognized degree or diploma during eligible academic years.",
+        "Must have remained unemployed for at least 180 days (6 months) after passing.",
+        "Not pursuing higher education."
+      ],
+      "required_conditions_kn": [
+        "ಕನಿಷ್ಠ 6 ವರ್ಷಗಳಿಂದ ಕರ್ನಾಟಕದಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡಿದ ನಿವಾಸಿಯಾಗಿರಬೇಕು.",
+        "ಅರ್ಹ ಶೈಕ್ಷಣಿಕ ಸಾಲಿನಲ್ಲಿ ಮಾನ್ಯತೆ ಪಡೆದ ಪದವಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ತೇರ್ಗಡೆಯಾಗಿರಬೇಕು.",
+        "ತೇರ್ಗಡೆಯಾದ ನಂತರ ಕನಿಷ್ಠ 180 ದಿನಗಳವರೆಗೆ ಉದ್ಯೋಗ ದೊರೆತಿರಬಾರದು.",
+        "ಉನ್ನತ ವ್ಯಾಸಂಗ ಮುಂದುವರಿಸುತ್ತಿರಬಾರದು."
+      ],
+      "exclusions_en": [
+        "Employed in government or private sector.",
+        "Self-employed with registered business or professional practice."
+      ],
+      "exclusions_kn": [
+        "ಸರ್ಕಾರಿ ಅಥವಾ ಖಾಸಗಿ ಕ್ಷೇತ್ರದಲ್ಲಿ ಉದ್ಯೋಗದಲ್ಲಿರುವವರು.",
+        "ಸ್ವಯಂ ಉದ್ಯೋಗ ಅಥವಾ ನೋಂದಾಯಿತ ವ್ಯಾಪಾರ ಹೊಂದಿರುವವರು."
+      ],
+      "verification_status": "unverified"
+    },
+    "documents": [
+      {
+        "code": "DEGREE_DIPLOMA_CERT",
+        "name_en": "Degree / Diploma Marks Card & Certificate",
+        "name_kn": "ಪದವಿ / ಡಿಪ್ಲೊಮಾ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಪ್ರಮಾಣಪತ್ರ",
+        "issuing_authority_en": "Recognized University / DTE Karnataka",
+        "issuing_authority_kn": "ವಿಶ್ವವಿದ್ಯಾಲಯ / ತಾಂತ್ರಿಕ ಶಿಕ್ಷಣ ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "AADHAAR_CARD",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "DOMICILE_CERT",
+        "name_en": "Karnataka Domicile / Study Certificate",
+        "name_kn": "ವ್ಯಾಸಂಗ ಪ್ರಮಾಣ ಪತ್ರ (ಕನಿಷ್ಠ 6 ವರ್ಷ)",
+        "issuing_authority_en": "Educational Institution / BEO",
+        "issuing_authority_kn": "ಶಾಲಾ-ಕಾಲೇಜು / ಕ್ಷೇತ್ರ ಶಿಕ್ಷಣಾಧಿಕಾರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar Seeded Bank Account",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಖಾತೆ",
+        "issuing_authority_en": "Bank",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_portal",
+      "official_portal_url": "https://sevasindhuservices.karnataka.gov.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Application via Seva Sindhu or Grama One / Karnataka One.",
+      "statutory_fee_notes_kn": "ಸೇವಾ ಸಿಂಧು ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರಗಳ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಕೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Verify your degree/diploma registration number.",
+        "Apply online on Seva Sindhu portal or visit a Grama One center.",
+        "Self-declare unemployment status every month on the portal to continue allowance.",
+        "Allowance stops automatically upon securing employment or after 2 years."
+      ],
+      "steps_kn": [
+        "ನಿಮ್ಮ ಪದವಿ/ಡಿಪ್ಲೊಮಾ ನೋಂದಣಿ ಸಂಖ್ಯೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರದಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಭತ್ಯೆ ಮುಂದುವರಿಯಲು ಪ್ರತಿ ತಿಂಗಳು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸ್ವಯಂ ದೃಢೀಕರಣ ಸಲ್ಲಿಸಬೇಕು.",
+        "ಉದ್ಯೋಗ ದೊರೆತ ತಕ್ಷಣ ಅಥವಾ 2 ವರ್ಷಗಳ ಪೂರ್ಣತೆಯ ನಂತರ ಭತ್ಯೆ ನಿಲ್ಲುತ್ತದೆ."
+      ],
+      "escalation_helpline": "1800-599-9918",
+      "verification_status": "unverified"
+    },
+    "governance": {
+      "gazette_notification_no": "SDEL/04/YN/2023",
+      "order_date": "2023-12-26",
+      "verification_date": "2026-10-26",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://sevasindhuservices.karnataka.gov.in",
+      "next_review_due": "2026-12-01",
+      "approved_at": null,
+      "content_revision": 1,
+      "approved_revision": null
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://sevasindhuservices.karnataka.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1a007",
+    "slug": "shakti-scheme",
+    "version": "1.0.0",
+    "status": "draft",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "TRANS",
+      "name_en": "Transport Department",
+      "name_kn": "ಸಾರಿಗೆ ಇಲಾಖೆ",
+      "official_portal": "https://transport.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Shakti Scheme (Free Bus Travel for Women)",
+      "kn": "ಶಕ್ತಿ ಯೋಜನೆ (ಮಹಿಳೆಯರಿಗೆ ಉಚಿತ ಬಸ್ ಪ್ರಯಾಣ)"
+    },
+    "summary": {
+      "en": "Free travel for all women, girl students, and transgender persons domiciled in Karnataka across state-run ordinary and express city and inter-city bus services.",
+      "kn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಮಹಿಳೆಯರು, ವಿದ್ಯಾರ್ಥಿನಿಯರು ಮತ್ತು ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರಿಗೆ ರಾಜ್ಯ ಸಾರಿಗೆ ಬಸ್‌ಗಳಲ್ಲಿ (KSRTC, BMTC, NWKRTC, KKRTC) ಉಚಿತ ಪ್ರಯಾಣ."
+    },
+    "benefits": {
+      "type": "service",
+      "amount_inr": null,
+      "frequency": "as_needed",
+      "description_en": "100% fare waiver in ordinary, express, and non-AC buses of KSRTC, BMTC, NWKRTC, and KKRTC within the territory of Karnataka.",
+      "description_kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯದ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ, ಬಿಎಂಟಿಸಿ, ವಾಯವ್ಯ ಹಾಗೂ ಕಲ್ಯಾಣ ಕರ್ನಾಟಕ ಸಾರಿಗೆ ಸಂಸ್ಥೆಗಳ ಸಾಮಾನ್ಯ ಮತ್ತು ವೇಗದೂತ ಬಸ್‌ಗಳಲ್ಲಿ ಉಚಿತ ಪ್ರಯಾಣ.",
+      "verification_status": "unverified"
+    },
+    "eligibility": {
+      "min_age": null,
+      "max_age": null,
+      "gender": "female",
+      "max_annual_income_inr": null,
+      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
+      "occupation_types": ["all"],
+      "land_holding_max_acres": null,
+      "ration_card_types": ["BPL", "AAY", "APL"],
+      "required_conditions_en": [
+        "Must be a woman, girl student, or transgender person residing in Karnataka.",
+        "Must carry a valid government-issued photo ID card with Karnataka residential address."
+      ],
+      "required_conditions_kn": [
+        "ಕರ್ನಾಟಕದ ನಿವಾಸಿಯಾದ ಮಹಿಳೆಯರು, ವಿದ್ಯಾರ್ಥಿನಿಯರು ಅಥವಾ ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರಾಗಿರಬೇಕು.",
+        "ಕರ್ನಾಟಕದ ವಿಳಾಸ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ ಗುರುತಿನ ಚೀಟಿಯನ್ನು ಪ್ರಯಾಣದ ವೇಳೆ ತೋರಿಸಬೇಕು."
+      ],
+      "exclusions_en": [
+        "Luxury, sleeper, AC, and interstate buses (e.g., Rajahamsa, Airavat, Flybus) are excluded."
+      ],
+      "exclusions_kn": [
+        "ಐಷಾರಾಮಿ, ಹವಾನಿಯಂತ್ರಿತ (AC), ಸ್ಲೀಪರ್ ಮತ್ತು ಹೊರರಾಜ್ಯಕ್ಕೆ ಸಂಚರಿಸುವ ಬಸ್‌ಗಳಲ್ಲಿ ಅನ್ವಯಿಸುವುದಿಲ್ಲ."
+      ],
+      "verification_status": "unverified"
+    },
+    "documents": [
+      {
+        "code": "PHOTO_ID",
+        "name_en": "Any Govt Photo ID with Karnataka Address (Aadhaar / Voter ID / DL)",
+        "name_kn": "ಕರ್ನಾಟಕ ವಿಳಾಸವಿರುವ ಸರ್ಕಾರಿ ಭಾವಚಿತ್ರ ಗುರುತಿನ ಚೀಟಿ (ಆಧಾರ್ / ವೋಟರ್ ಐಡಿ / ಡಿಎಲ್)",
+        "issuing_authority_en": "UIDAI / Election Commission / Transport Dept",
+        "issuing_authority_kn": "ಸರ್ಕಾರಿ ಪ್ರಾಧಿಕಾರ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      }
+    ],
+    "application_process": {
+      "mode": "department_office",
+      "official_portal_url": "https://transport.karnataka.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "No advance registration needed. Conductor issues zero-fare ticket on showing photo ID.",
+      "statutory_fee_notes_kn": "ಯಾವುದೇ ಮುಂಗಡ ಅರ್ಜಿ ಅಗತ್ಯವಿಲ್ಲ. ಬಸ್ ನಿರ್ವಾಹಕರಿಗೆ ಗುರುತಿನ ಚೀಟಿ ತೋರಿಸಿ ಶೂನ್ಯ ದರದ ಟಿಕೆಟ್ ಪಡೆಯಿರಿ.",
+      "processing_sla_days": 0,
+      "steps_en": [
+        "Board any state corporation ordinary or express bus within Karnataka.",
+        "Show your valid photo identity card confirming Karnataka domicile to the bus conductor.",
+        "Collect the zero-fare Shakti pink ticket."
+      ],
+      "steps_kn": [
+        "ಕರ್ನಾಟಕದ ಸಾಮಾನ್ಯ ಅಥವಾ ವೇಗದೂತ ಸಾರಿಗೆ ಬಸ್ ಹತ್ತಿರಿ.",
+        "ನಿಮ್ಮ ಕರ್ನಾಟಕದ ವಿಳಾಸವಿರುವ ಅಧಿಕೃತ ಗುರುತಿನ ಚೀಟಿಯನ್ನು ನಿರ್ವಾಹಕರಿಗೆ ತೋರಿಸಿ.",
+        "ಶೂನ್ಯ ದರದ ಶಕ್ತಿ ಯೋಜನೆಯ ಟಿಕೆಟ್ ಪಡೆದುಕೊಂಡು ಪ್ರಯಾಣಿಸಿ."
+      ],
+      "escalation_helpline": "080-22221321",
+      "verification_status": "unverified"
+    },
+    "governance": {
+      "gazette_notification_no": "TR/41/SHK/2023",
+      "order_date": "2023-06-05",
+      "verification_date": "2026-10-26",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://transport.karnataka.gov.in",
+      "next_review_due": "2026-12-01",
+      "approved_at": null,
+      "content_revision": 1,
+      "approved_revision": null
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://transport.karnataka.gov.in",
+      "check_interval_hours": 72,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1a008",
+    "slug": "krishi-bhagya",
+    "version": "1.0.0",
+    "status": "draft",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "AGRI",
+      "name_en": "Department of Agriculture",
+      "name_kn": "ಕೃಷಿ ಇಲಾಖೆ",
+      "official_portal": "https://raitamitra.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Krishi Bhagya Scheme",
+      "kn": "ಕೃಷಿ ಭಾಗ್ಯ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Subsidy support up to 80%-90% for farm ponds (Krishi Honda), polythene lining, diesel pumpsets, and micro-irrigation systems in dryland farming areas.",
+      "kn": "ಮಳೆ ಆಶ್ರಿತ ಒಣಭೂಮಿ ಪ್ರದೇಶಗಳಲ್ಲಿ ಕೃಷಿ ಹೊಂಡ, ಪಾಲಿಥೀನ್ ಹೊದಿಕೆ, ಡೀಸೆಲ್ ಪಂಪ್‌ಸೆಟ್ ಮತ್ತು ಹನಿ ನೀರಾವರಿ ಘಟಕಗಳಿಗೆ ಶೇ. 80 ರಿಂದ 90 ರವರೆಗೆ ಸಹಾಯಧನ."
+    },
+    "benefits": {
+      "type": "subsidy",
+      "amount_inr": null,
+      "frequency": "as_needed",
+      "description_en": "Up to 90% subsidy for SC/ST farmers and 80% for general farmers for construction of farm ponds and protective irrigation equipment.",
+      "description_kn": "ಪರಿಶಿಷ್ಟ ಜಾತಿ/ಪಂಗಡದ ರೈತರಿಗೆ ಶೇ. 90 ಹಾಗೂ ಸಾಮಾನ್ಯ ವರ್ಗದ ರೈತರಿಗೆ ಶೇ. 80 ರವರೆಗೆ ಕೃಷಿ ಹೊಂಡ ಹಾಗೂ ನೀರಾವರಿ ಉಪಕರಣಗಳಿಗೆ ಸಹಾಯಧನ.",
+      "verification_status": "unverified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
+      "occupation_types": ["farmer"],
+      "land_holding_max_acres": null,
+      "ration_card_types": ["BPL", "AAY", "APL"],
+      "required_conditions_en": [
+        "Farmer owning dryland / rainfed agricultural land in notified rain-deficient taluks.",
+        "Registered FRUITS Farmer ID."
+      ],
+      "required_conditions_kn": [
+        "ಅಧಿಸೂಚಿತ ಮಳೆಯಾಶ್ರಿತ ಒಣಭೂಮಿ ಪ್ರದೇಶಗಳಲ್ಲಿ ಕೃಷಿ ಜಮೀನು ಹೊಂದಿರುವ ರೈತರಾಗಿರಬೇಕು.",
+        "ಫ್ರೂಟ್ಸ್ (FRUITS) ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಾಯಿತರಾಗಿರಬೇಕು."
+      ],
+      "exclusions_en": [
+        "Lands with perennial canal irrigation are generally excluded."
+      ],
+      "exclusions_kn": [
+        "ಶಾಶ್ವತ ಕಾಲುವೆ ನೀರಾವರಿ ಸೌಲಭ್ಯವಿರುವ ಜಮೀನುಗಳಿಗೆ ಸಾಮಾನ್ಯವಾಗಿ ಅನ್ವಯಿಸುವುದಿಲ್ಲ."
+      ],
+      "verification_status": "unverified"
+    },
+    "documents": [
+      {
+        "code": "FRUITS_ID",
+        "name_en": "FRUITS ID",
+        "name_kn": "ಫ್ರೂಟ್ಸ್ ಗುರುತಿನ ಸಂಖ್ಯೆ",
+        "issuing_authority_en": "Agriculture Dept",
+        "issuing_authority_kn": "ಕೃಷಿ ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "PAHANI_RTC",
+        "name_en": "Pahani / RTC",
+        "name_kn": "ಪಹಣಿ / ಆರ್.ಟಿ.ಸಿ",
+        "issuing_authority_en": "Revenue Dept",
+        "issuing_authority_kn": "ಕಂದಾಯ ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "CASTE_CERT",
+        "name_en": "Caste Certificate (for SC/ST subsidy rate)",
+        "name_kn": "ಜಾತಿ ಪ್ರಮಾಣ ಪತ್ರ (ಹೆಚ್ಚುವರಿ ಸಬ್ಸಿಡಿಗಾಗಿ)",
+        "issuing_authority_en": "Tahsildar",
+        "issuing_authority_kn": "ತಹಶೀಲ್ದಾರ್",
+        "is_mandatory": false,
+        "alternatives": [],
+        "verification_status": "unverified"
+      }
+    ],
+    "application_process": {
+      "mode": "department_office",
+      "official_portal_url": "https://raitamitra.karnataka.gov.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Apply at local Raitha Samparka Kendra (RSK) or online.",
+      "statutory_fee_notes_kn": "ಹತ್ತಿರದ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರದಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+      "processing_sla_days": 60,
+      "steps_en": [
+        "Visit local Raitha Samparka Kendra (RSK) with land documents.",
+        "Assistant Agricultural Officer (AAO) verifies field location and feasible pond site.",
+        "Work order sanctioned; construction completed with geotagging.",
+        "Subsidy released directly to bank account upon verification."
+      ],
+      "steps_kn": [
+        "ಜಮೀನಿನ ದಾಖಲೆಗಳೊಂದಿಗೆ ಹತ್ತಿರದ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ.",
+        "ಸಹಾಯಕ ಕೃಷಿ ಅಧಿಕಾರಿ (AAO) ಸ್ಥಳ ಪರಿಶೀಲಿಸಿ ಹೊಂಡ ನಿರ್ಮಾಣಕ್ಕೆ ಅನುಮೋದನೆ ನೀಡುತ್ತಾರೆ.",
+        "ಕಾರ್ಯಾದೇಶ ಪಡೆದು ಹೊಂಡ ನಿರ್ಮಾಣ ಮಾಡಿದ ನಂತರ ಜಿಯೋ-ಟ್ಯಾಗಿಂಗ್ ಮಾಡಲಾಗುತ್ತದೆ.",
+        "ಪರಿಶೀಲನೆ ಪೂರ್ಣಗೊಂಡ ನಂತರ ಸಬ್ಸಿಡಿ ಮೊತ್ತ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಬಿಡುಗಡೆಯಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "1800-425-3553",
+      "verification_status": "unverified"
+    },
+    "governance": {
+      "gazette_notification_no": "AGRI/56/KB/2023",
+      "order_date": "2023-08-18",
+      "verification_date": "2026-10-26",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://raitamitra.karnataka.gov.in",
+      "next_review_due": "2026-12-01",
+      "approved_at": null,
+      "content_revision": 1,
+      "approved_revision": null
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://raitamitra.karnataka.gov.in",
+      "check_interval_hours": 72,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1a009",
+    "slug": "post-matric-scholarship",
+    "version": "1.0.0",
+    "status": "draft",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "SWD",
+      "name_en": "Social Welfare & Backward Classes Department",
+      "name_kn": "ಸಮಾಜ ಕಲ್ಯಾಣ ಮತ್ತು ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+      "official_portal": "https://ssp.postmatric.karnataka.gov.in"
+    },
+    "title": {
+      "en": "State Scholarship Portal (SSP) Post-Matric Scholarship",
+      "kn": "ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ (SSP ಪೋರ್ಟಲ್)"
+    },
+    "summary": {
+      "en": "Financial assistance covering tuition fees and maintenance allowance for SC, ST, OBC, and minority students pursuing post-matric courses (PUC, ITI, Diploma, Degree, PG).",
+      "kn": "ಪಿಯುಸಿ, ಐಟಿಐ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ, ಸ್ನಾತಕೋತ್ತರ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಎಸ್‌ಸಿ, ಎಸ್‌ಟಿ, ಹಿಂದುಳಿದ ವರ್ಗ ಹಾಗೂ ಅಲ್ಪಸಂಖ್ಯಾತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಬೋಧನಾ ಶುಲ್ಕ ಮತ್ತು ನಿರ್ವಹಣಾ ಭತ್ಯೆ."
+    },
+    "benefits": {
+      "type": "direct_cash_transfer",
+      "amount_inr": null,
+      "frequency": "annual",
+      "description_en": "College tuition fee reimbursement directly to institute and maintenance allowance transferred via DBT to student's bank account.",
+      "description_kn": "ಕಾಲೇಜು ಶುಲ್ಕ ಮರುಪಾವತಿ ಹಾಗೂ ವಿದ್ಯಾರ್ಥಿಯ ಖಾತೆಗೆ ನಿರ್ವಹಣಾ ವೆಚ್ಚದ ನೇರ ಜಮೆ.",
+      "verification_status": "unverified"
+    },
+    "eligibility": {
+      "min_age": 15,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": 250000,
+      "caste_categories": ["SC", "ST", "OBC", "Minority"],
+      "occupation_types": ["student"],
+      "land_holding_max_acres": null,
+      "ration_card_types": ["BPL", "AAY", "APL"],
+      "required_conditions_en": [
+        "Student must be admitted to a recognized post-matric course in Karnataka.",
+        "Belong to eligible SC/ST/OBC/EWS/Minority community.",
+        "Family annual income within department prescribed limit (₹2.5 Lakhs for SC/ST; ₹1 Lakh - ₹2.5 Lakhs for OBC)."
+      ],
+      "required_conditions_kn": [
+        "ಕರ್ನಾಟಕದ ಮಾನ್ಯತೆ ಪಡೆದ ಕಾಲೇಜಿನಲ್ಲಿ ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್‌ಗೆ ದಾಖಲಾಗಿರಬೇಕು.",
+        "ಎಸ್‌ಸಿ, ಎಸ್‌ಟಿ, ಹಿಂದುಳಿದ ವರ್ಗ ಅಥವಾ ಅಲ್ಪಸಂಖ್ಯಾತ ಸಮುದಾಯಕ್ಕೆ ಸೇರಿರಬೇಕು.",
+        "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ನಿಗದಿತ ಮಿತಿಯೊಳಗೆ ಇರಬೇಕು (ಎಸ್‌ಸಿ/ಎಸ್‌ಟಿಗೆ ₹2.5 ಲಕ್ಷ; ಹಿಂದುಳಿದ ವರ್ಗಗಳಿಗೆ ₹1 ರಿಂದ 2.5 ಲಕ್ಷ)."
+      ],
+      "exclusions_en": [
+        "Students claiming duplicate post-matric scholarship from other government agencies."
+      ],
+      "exclusions_kn": [
+        "ಇತರ ಯಾವುದೇ ಸರ್ಕಾರಿ ಏಜೆನ್ಸಿಯಿಂದ ಇದೇ ಕೋರ್ಸ್‌ಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪಡೆಯುತ್ತಿರುವವರು."
+      ],
+      "verification_status": "unverified"
+    },
+    "documents": [
+      {
+        "code": "SSP_ID",
+        "name_en": "SSP Student ID",
+        "name_kn": "ಎಸ್‌ಎಸ್‌ಪಿ ವಿದ್ಯಾರ್ಥಿ ಐಡಿ",
+        "issuing_authority_en": "SSP Portal",
+        "issuing_authority_kn": "ಎಸ್‌ಎಸ್‌ಪಿ ಪೋರ್ಟಲ್",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "RD_NUMBERS",
+        "name_en": "Caste & Income Certificate RD Numbers",
+        "name_kn": "ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರದ RD ಸಂಖ್ಯೆ",
+        "issuing_authority_en": "Revenue Dept (Nadakacheri)",
+        "issuing_authority_kn": "ಕಂದಾಯ ಇಲಾಖೆ (ನಾಡಕಚೇರಿ)",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "COLLEGE_REG",
+        "name_en": "College Admission / Registration Number",
+        "name_kn": "ಕಾಲೇಜು ಪ್ರವೇಶ / ನೋಂದಣಿ ಸಂಖ್ಯೆ",
+        "issuing_authority_en": "College / University",
+        "issuing_authority_kn": "ಕಾಲೇಜು / ವಿಶ್ವವಿದ್ಯಾಲಯ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_portal",
+      "official_portal_url": "https://ssp.postmatric.karnataka.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Online student registration on SSP is completely free.",
+      "statutory_fee_notes_kn": "ಎಸ್‌ಎಸ್‌ಪಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಕೆ ಉಚಿತವಾಗಿರುತ್ತದೆ.",
+      "processing_sla_days": 60,
+      "steps_en": [
+        "Create an account on SSP Portal using Aadhaar.",
+        "Enter your Caste/Income Certificate RD number and College registration details.",
+        "E-attestation of documents completed by college officer.",
+        "Scholarship sanctioned and disbursed via DBT to bank account."
+      ],
+      "steps_kn": [
+        "ಆಧಾರ್ ಬಳಸಿ ಎಸ್‌ಎಸ್‌ಪಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿ ಖಾತೆ ರಚಿಸಿ.",
+        "ಜಾತಿ/ಆದಾಯ ಪ್ರಮಾಣಪತ್ರದ RD ಸಂಖ್ಯೆ ಮತ್ತು ಕಾಲೇಜು ದಾಖಲಾತಿ ವಿವರ ನಮೂದಿಸಿ.",
+        "ಕಾಲೇಜು ಅಧಿಕಾರಿಯಿಂದ ಇ-ದೃಢೀಕರಣ (E-attestation) ಪೂರ್ಣಗೊಳಿಸಿ.",
+        "ಮಂಜೂರಾದ ಮೊತ್ತ ಡಿಬಿಟಿ ಮೂಲಕ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ನೇರ ಜಮೆಯಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "1902",
+      "verification_status": "unverified"
+    },
+    "governance": {
+      "gazette_notification_no": "SWD/210/SSP/2023",
+      "order_date": "2023-09-01",
+      "verification_date": "2026-10-26",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://ssp.postmatric.karnataka.gov.in",
+      "next_review_due": "2026-12-01",
+      "approved_at": null,
+      "content_revision": 1,
+      "approved_revision": null
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://ssp.postmatric.karnataka.gov.in",
+      "check_interval_hours": 48,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1a010",
+    "slug": "arogya-karnataka",
+    "version": "1.0.0",
+    "status": "draft",
+    "sponsoring_government": "centrally_sponsored",
+    "department": {
+      "code": "HEALTH",
+      "name_en": "Health and Family Welfare Department",
+      "name_kn": "ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+      "official_portal": "https://arogya.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Ayushman Bharat - Arogya Karnataka (AB-ArK)",
+      "kn": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ - ಆರೋಗ್ಯ ಕರ್ನಾಟಕ"
+    },
+    "summary": {
+      "en": "Cashless secondary and tertiary healthcare coverage up to ₹5 Lakh per eligible BPL family per year across empaneled government and private hospitals.",
+      "kn": "ಅರ್ಹ ಬಿಪಿಎಲ್ ಕುಟುಂಬಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ಗರಿಷ್ಠ ₹5 ಲಕ್ಷದವರೆಗೆ ಸರ್ಕಾರಿ ಹಾಗೂ ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ನಗದು ರಹಿತ ಚಿಕಿತ್ಸಾ ಸೌಲಭ್ಯ."
+    },
+    "benefits": {
+      "type": "insurance",
+      "amount_inr": 500000,
+      "frequency": "annual",
+      "description_en": "Up to ₹5,00,000 per year per family for BPL cardholders (Eligible category) for complex medical procedures and surgeries.",
+      "description_kn": "ಬಿಪಿಎಲ್ ಕುಟುಂಬಗಳಿಗೆ ಪ್ರಮುಖ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ ಮತ್ತು ವೈದ್ಯಕೀಯ ಚಿಕಿತ್ಸೆಗಳಿಗಾಗಿ ವರ್ಷಕ್ಕೆ ಗರಿಷ್ಠ ₹5,00,000 ವರೆಗೆ ಉಚಿತ ವಿಮಾ ರಕ್ಷಣೆ.",
+      "verification_status": "unverified"
+    },
+    "eligibility": {
+      "min_age": null,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
+      "occupation_types": ["all"],
+      "land_holding_max_acres": null,
+      "ration_card_types": ["BPL", "AAY", "APL"],
+      "required_conditions_en": [
+        "Resident of Karnataka with valid BPL/AAY card (for 100% free care) or APL card (for co-payment care).",
+        "Valid Aadhaar card for patient authentication."
+      ],
+      "required_conditions_kn": [
+        "ಕರ್ನಾಟಕದ ನಿವಾಸಿಯಾಗಿರಬೇಕು ಮತ್ತು ಚಾಲ್ತಿಯಲ್ಲಿರುವ ಬಿಪಿಎಲ್/ಅಂತ್ಯೋದಯ ಅಥವಾ ಎಪಿಎಲ್ ಕಾರ್ಡ್ ಹೊಂದಿರಬೇಕು.",
+        "ರೋಗಿಯ ದೃಢೀಕರಣಕ್ಕಾಗಿ ಆಧಾರ್ ಕಾರ್ಡ್ ಕಡ್ಡಾಯ."
+      ],
+      "exclusions_en": [
+        "Direct admission to private empaneled hospital without government hospital referral (except emergency cases)."
+      ],
+      "exclusions_kn": [
+        "ತುರ್ತು ಪರಿಸ್ಥಿತಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ, ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಯ ರೆಫರಲ್ ಇಲ್ಲದೆ ನೇರವಾಗಿ ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗೆ ದಾಖಲಾದರೆ ಸೌಲಭ್ಯ ದೊರೆಯುವುದಿಲ್ಲ."
+      ],
+      "verification_status": "unverified"
+    },
+    "documents": [
+      {
+        "code": "RATION_CARD",
+        "name_en": "BPL / APL Ration Card",
+        "name_kn": "ಬಿಪಿಎಲ್ / ಎಪಿಎಲ್ ಪಡಿತರ ಚೀಟಿ",
+        "issuing_authority_en": "Food and Civil Supplies Dept",
+        "issuing_authority_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "AADHAAR_CARD",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "unverified"
+      },
+      {
+        "code": "REFERRAL_LETTER",
+        "name_en": "Public Hospital Referral (for private hospital)",
+        "name_kn": "ಸರ್ಕಾರಿ ಸಾರ್ವಜನಿಕ ಆಸ್ಪತ್ರೆಯ ರೆಫರಲ್ ಪತ್ರ",
+        "issuing_authority_en": "Govt Taluk / District Hospital",
+        "issuing_authority_kn": "ಸರ್ಕಾರಿ ತಾಲೂಕು / ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ",
+        "is_mandatory": false,
+        "alternatives": [],
+        "verification_status": "unverified"
+      }
+    ],
+    "application_process": {
+      "mode": "department_office",
+      "official_portal_url": "https://arogya.karnataka.gov.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "AB-ArK card generation available at District / Taluk Hospital Arogya Mitra counter.",
+      "statutory_fee_notes_kn": "ತಾಲೂಕು ಅಥವಾ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆಯ ಆರೋಗ್ಯ ಮಿತ್ರ ಕೌಂಟರ್‌ನಲ್ಲಿ ಕಾರ್ಡ್ ಪಡೆಯಿರಿ.",
+      "processing_sla_days": 1,
+      "steps_en": [
+        "Visit your nearest government Public Health Center, Taluk Hospital, or District Hospital with Aadhaar and Ration Card.",
+        "Consult doctor; if specialized procedure is needed, obtain an official referral letter.",
+        "Approach the Arogya Mitra desk at the empaneled hospital for pre-authorization and cashless treatment."
+      ],
+      "steps_kn": [
+        "ಆಧಾರ್ ಮತ್ತು ಪಡಿತರ ಚೀಟಿಯೊಂದಿಗೆ ಹತ್ತಿರದ ಸರ್ಕಾರಿ ಪ್ರಾಥಮಿಕ ಆರೋಗ್ಯ ಕೇಂದ್ರ ಅಥವಾ ತಾಲೂಕು/ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆಗೆ ಭೇಟಿ ನೀಡಿ.",
+        "ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ; ಹೆಚ್ಚಿನ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿದ್ದರೆ ರೆಫರಲ್ ಪತ್ರ ಪಡೆದುಕೊಳ್ಳಿ.",
+        "ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಯಲ್ಲಿರುವ ಆರೋಗ್ಯ ಮಿತ್ರ ಕೌಂಟರ್ ಸಂಪರ್ಕಿಸಿ ನಗದು ರಹಿತ ಚಿಕಿತ್ಸೆ ಪಡೆದುಕೊಳ್ಳಿ."
+      ],
+      "escalation_helpline": "104",
+      "verification_status": "unverified"
+    },
+    "governance": {
+      "gazette_notification_no": "HFW/108/ARK/2018",
+      "order_date": "2018-03-01",
+      "verification_date": "2026-10-26",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://arogya.karnataka.gov.in",
+      "next_review_due": "2026-12-01",
+      "approved_at": null,
+      "content_revision": 1,
+      "approved_revision": null
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://arogya.karnataka.gov.in",
+      "check_interval_hours": 48,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1a999",
+    "slug": "karnataka-benchmark-welfare",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "RDPR",
+      "name_en": "Rural Development & Panchayat Raj (Verified Benchmark)",
+      "name_kn": "ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ಮತ್ತು ಪಂಚಾಯತ್ ರಾಜ್ (ಪರಿಶೀಲಿಸಿದ ಮಾದರಿ ಯೋಜನೆ)",
+      "official_portal": "https://rdpr.karnataka.gov.in"
+    },
+    "title": {
+      "en": "GramKalyan Verified Welfare Benchmark",
+      "kn": "ಗ್ರಾಮ ಕಲ್ಯಾಣ ಮಾದರಿ ಕಲ್ಯಾಣ ನೆರವು (ಪರಿಶೀಲಿತ)"
+    },
+    "summary": {
+      "en": "Demonstration benchmark welfare entitlement verifying deterministic client-side evaluation for Karnataka rural residents.",
+      "kn": "ಕರ್ನಾಟಕ ಗ್ರಾಮೀಣ ನಿವಾಸಿಗಳ ಅರ್ಹತಾ ಪರೀಕ್ಷೆಯನ್ನು ದೃಢೀಕರಿಸುವ ಪರಿಶೀಲಿತ ಮಾದರಿ ಯೋಜನೆ."
+    },
+    "benefits": {
+      "type": "direct_cash_transfer",
+      "amount_inr": 1500,
+      "frequency": "monthly",
+      "description_en": "Monthly DBT incentive of ₹1,500 deposited directly into beneficiary account.",
+      "description_kn": "ಫಲಾನುಭವಿಯ ಖಾತೆಗೆ ನೇರವಾಗಿ ಮಾಸಿಕ ₹1,500 ಡಿಬಿಟಿ ನೆರವು.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 90,
+      "gender": "all",
+      "max_annual_income_inr": 200000,
+      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
+      "occupation_types": ["all"],
+      "land_holding_max_acres": 10,
+      "ration_card_types": ["BPL", "AAY", "APL"],
+      "required_conditions_en": [
+        "Must be a resident of Karnataka.",
+        "Annual household income must be within ₹2,00,000.",
+        "Must hold a valid ration card (BPL/AAY/APL)."
+      ],
+      "required_conditions_kn": [
+        "ಕರ್ನಾಟಕದ ನಿವಾಸಿಯಾಗಿರಬೇಕು.",
+        "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹2,00,000 ಒಳಗೆ ಇರಬೇಕು.",
+        "ಮಾನ್ಯವಾದ ಪಡಿತರ ಚೀಟಿ ಹೊಂದಿರಬೇಕು."
+      ],
+      "exclusions_en": [
+        "Income tax filers are excluded."
+      ],
+      "exclusions_kn": [
+        "ಆದಾಯ ತೆರಿಗೆ ಪಾವತಿದಾರರು ಅರ್ಹರಲ್ಲ."
+      ],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "RATION_CARD",
+        "name_en": "Ration Card (BPL / AAY / APL)",
+        "name_kn": "ಪಡಿತರ ಚೀಟಿ",
+        "issuing_authority_en": "Food & Civil Supplies Department",
+        "issuing_authority_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "AADHAAR_CARD",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "grama_one_csc",
+      "official_portal_url": "https://rdpr.karnataka.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Application submission is completely free.",
+      "statutory_fee_notes_kn": "ಅರ್ಜಿ ಸಲ್ಲಿಕೆ ಸಂಪೂರ್ಣ ಉಚಿತವಾಗಿರುತ್ತದೆ.",
+      "processing_sla_days": 21,
+      "steps_en": [
+        "Visit your nearest Grama One or Gram Panchayat office.",
+        "Submit Aadhaar and Ration card details.",
+        "Obtain acknowledgment slip."
+      ],
+      "steps_kn": [
+        "ಹತ್ತಿರದ ಗ್ರಾಮ ಒನ್ ಅಥವಾ ಗ್ರಾಮ ಪಂಚಾಯತ್ ಕಚೇರಿಗೆ ಭೇಟಿ ನೀಡಿ.",
+        "ಆಧಾರ್ ಮತ್ತು ಪಡಿತರ ಚೀಟಿ ವಿವರಗಳನ್ನು ಸಲ್ಲಿಸಿ.",
+        "ಸ್ವೀಕೃತಿ ರಸೀದಿ ಪಡೆದುಕೊಳ್ಳಿ."
+      ],
+      "escalation_helpline": "1902",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "RDPR/TEST/BENCHMARK/2026",
+      "order_date": "2026-10-26",
+      "verification_date": "2026-10-26",
+      "created_by_officer_id": "00000000-0000-0000-0000-000000000001",
+      "approved_by_reviewer_id": "00000000-0000-0000-0000-000000000002",
+      "source_citation_url": "https://rdpr.karnataka.gov.in",
+      "next_review_due": "2027-01-26",
+      "approved_at": "2026-10-26T10:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://rdpr.karnataka.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": "sha256-benchmark-test-ok",
+      "last_checked_at": "2026-10-26T10:00:00Z",
+      "is_active": true
+    }
+  }
+]

@@ -1,0 +1,11 @@
+# GramKalyan — Supabase CLI Project Configuration
+project_id = "fiippxymfgyswnzoegni"
+
+[functions.submit-feedback]
+verify_jwt = false
+
+[functions.send-reminders]
+verify_jwt = false
+
+[functions.delete-user-account]
+verify_jwt = false

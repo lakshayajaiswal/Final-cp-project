@@ -1,0 +1,172 @@
+/**
+ * GramKalyan (ಗ್ರಾಮ ಕಲ್ಯಾಣ) — Accessibility & Print Stylesheet
+ * Ensures compliance with AGENTS.md, WCAG AAA contrast, and A4 print guidelines
+ */
+
+/* High Contrast Mode */
+body.theme-high-contrast {
+  --color-bg: #000000;
+  --color-surface: #0a0a0a;
+  --color-surface-raised: #171717;
+  --color-text-main: #ffffff;
+  --color-text-muted: #e5e5e5;
+  --color-text-inverse: #000000;
+  --color-border: #ffffff;
+  --color-border-subtle: #737373;
+  --color-primary: #facc15;
+  --color-primary-dark: #eab308;
+  --color-primary-light: #262626;
+  --color-primary-border: #facc15;
+  --color-accent: #38bdf8;
+  --color-gov: #60a5fa;
+  --color-gov-light: #1e293b;
+}
+
+body.theme-high-contrast .top-disclaimer {
+  background-color: #000000;
+  color: #facc15;
+  border-bottom: 2px solid #facc15;
+}
+
+body.theme-high-contrast .site-header,
+body.theme-high-contrast .site-nav {
+  background-color: #000000;
+  border-color: #ffffff;
+}
+
+body.theme-high-contrast .scheme-card,
+body.theme-high-contrast .detail-section,
+body.theme-high-contrast .detail-header-card,
+body.theme-high-contrast .search-bar,
+body.theme-high-contrast .chip-btn,
+body.theme-high-contrast .btn-secondary {
+  background-color: #0a0a0a;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+body.theme-high-contrast .btn-primary {
+  background-color: #facc15;
+  color: #000000;
+  border-color: #ffffff;
+  font-weight: 900;
+}
+
+body.theme-high-contrast .badge {
+  border: 1px solid #ffffff;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+body.theme-high-contrast .notif-panel,
+body.theme-high-contrast .notif-item,
+body.theme-high-contrast .bookmark-icon-btn,
+body.theme-high-contrast .modal-dialog {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+body.theme-high-contrast .bookmark-icon-btn.is-saved,
+body.theme-high-contrast #saveSchemeBtn.is-saved {
+  background-color: #facc15;
+  color: #000000;
+  border-color: #ffffff;
+}
+
+/* Font Resizing Controls */
+body.text-large {
+  --font-size-base: 1.375rem; /* 22px */
+  --font-size-sm: 1.125rem;   /* 18px */
+  --font-size-lg: 1.5rem;     /* 24px */
+  --font-size-xl: 1.75rem;    /* 28px */
+  --font-size-2xl: 2.25rem;   /* 36px */
+}
+
+body.text-xlarge {
+  --font-size-base: 1.625rem; /* 26px */
+  --font-size-sm: 1.375rem;   /* 22px */
+  --font-size-lg: 1.75rem;    /* 28px */
+  --font-size-xl: 2rem;       /* 32px */
+  --font-size-2xl: 2.625rem;  /* 42px */
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Dedicated Print Stylesheet — FEAT-11: A4 Summary Card */
+@media print {
+  /* Hide non-printable navigation, search, action buttons, and footer */
+  .top-disclaimer,
+  .site-header,
+  .site-nav,
+  .hero,
+  .search-container,
+  .filter-section,
+  .detail-actions-row,
+  .site-footer,
+  .modal-overlay,
+  .offline-banner,
+  .a11y-controls,
+  button,
+  .btn {
+    display: none !important;
+  }
+
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    font-size: 12pt !important;
+    line-height: 1.3 !important;
+  }
+
+  .container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .detail-header-card,
+  .detail-section,
+  .safety-box {
+    border: 1pt solid #000000 !important;
+    box-shadow: none !important;
+    margin-bottom: 12pt !important;
+    padding: 10pt !important;
+    page-break-inside: avoid;
+  }
+
+  /* Printable Header Branding */
+  .print-header {
+    display: block !important;
+    border-bottom: 2pt solid #000000;
+    padding-bottom: 8pt;
+    margin-bottom: 12pt;
+  }
+
+  .print-header h1 {
+    font-size: 18pt !important;
+    margin: 0;
+  }
+
+  .print-header p {
+    font-size: 10pt !important;
+    margin: 0;
+  }
+
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+}
+
+.print-header {
+  display: none;
+}

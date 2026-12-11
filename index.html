@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="kn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ಗ್ರಾಮ ಕಲ್ಯಾಣ — GramKalyan | ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಯೋಜನೆಗಳು</title>
+  <meta name="description" content="ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ನಾಗರಿಕರಿಗಾಗಿ ಸರ್ಕಾರದ ಯೋಜನೆಗಳು, ಅರ್ಹತಾ ಮಾನದಂಡ ಮತ್ತು ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶನ ನೀಡುವ ದ್ವಿಭಾಷಾ ಪೋರ್ಟಲ್.">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#0b6e4f">
+
+  <!-- Core CSS Modules -->
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/accessibility.css">
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a href="#mainContent" class="skip-link" data-i18n="skip.link">ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ತೆರಳಿ</a>
+
+  <!-- Top Civic Info Disclaimer -->
+  <div class="top-disclaimer" data-i18n="top.disclaimer">
+    ಗ್ರಾಮ ಕಲ್ಯಾಣವು ನಾಗರಿಕರ ಮಾಹಿತಿ ಸೇವಾ ಪೋರ್ಟಲ್ ಆಗಿದ್ದು, ಯಾವುದೇ ಅಧಿಕೃತ ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್ ಅಲ್ಲ. ಅಧಿಕೃತ ಮಾಹಿತಿ ಪೋರ್ಟಲ್‌ಗಳಿಗೆ ಮಾತ್ರ ಸಂಪರ್ಕಿಸುತ್ತದೆ.
+  </div>
+
+  <!-- Offline Status Banner -->
+  <div id="offlineBanner" class="offline-banner" data-i18n="offline.notice" role="alert">
+    ⚠️ ನೀವು ಪ್ರಸ್ತುತ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ. ಉಳಿಸಲಾದ ಮಾಹಿತಿ ಮತ್ತು ಯೋಜನೆಗಳು ಲಭ್ಯವಿವೆ.
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="/index.html" class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32 14 L36 24 L46 25 L38 32 L40 42 L32 37 L24 42 L26 32 L18 25 L28 24 Z" fill="#0b6e4f"/><circle cx="32" cy="32" r="6" fill="#f59e0b"/></svg>
+        </div>
+        <div class="brand-titles">
+          <span class="brand-title" data-i18n="brand.title">ಗ್ರಾಮ ಕಲ್ಯಾಣ</span>
+          <span class="brand-subtitle" data-i18n="brand.subtitle">ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಯೋಜನೆಗಳ ಮಾಹಿತಿ ಕೋಶ</span>
+        </div>
+      </a>
+
+      <!-- Header Actions: Language Switcher & Accessibility -->
+      <div class="header-actions">
+        <button id="langToggleBtn" class="lang-toggle-btn" aria-label="Switch Language / ಭಾಷೆ ಬದಲಾಯಿಸಿ" data-i18n="lang.toggle">
+          English
+        </button>
+        <button id="toggleContrastBtn" class="a11y-btn" title="High Contrast Mode" aria-label="High Contrast" aria-pressed="false">
+          🌓
+        </button>
+        <button id="toggleFontBtn" class="a11y-btn" title="Text Size" aria-label="Text Size">
+          A+
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="container">
+      <ul class="nav-list">
+        <li><a href="/index.html" class="nav-link active" data-i18n="nav.home">ಮುಖಪುಟ</a></li>
+        <li><a href="/schemes.html" class="nav-link" data-i18n="nav.schemes">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</a></li>
+        <li><a href="/eligibility.html" class="nav-link" data-i18n="nav.eligibility">ಅರ್ಹತಾ ಪರಿಶೀಲಕ</a></li>
+        <li><a href="/centers.html" class="nav-link" data-i18n="nav.centers">ಸೇವಾ ಕೇಂದ್ರಗಳು</a></li>
+        <li><a href="/centers.html#helplines" class="nav-link" data-i18n="nav.helplines">ಸಹಾಯವಾಣಿಗಳು</a></li>
+        <li><a href="/profile.html" class="nav-link" data-i18n="nav.profile">ನನ್ನ ಖಾತೆ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="hero-title" data-i18n="hero.title">ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು</h1>
+      <p class="hero-subtitle" data-i18n="hero.subtitle">
+        ರೈತರು, ಹಿರಿಯ ನಾಗರಿಕರು ಮತ್ತು ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳಿಗೆ ಸರ್ಕಾರದ ಯೋಜನೆಗಳು, ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ಮಾಹಿತಿಯನ್ನು ಸುಲಭ ಕನ್ನಡದಲ್ಲಿ ತಿಳಿಯಿರಿ.
+      </p>
+
+      <!-- Instant Search Bar with Voice Microphone -->
+      <div class="search-container">
+        <div class="search-bar">
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            data-i18n-placeholder="search.placeholder"
+            placeholder="ಯೋಜನೆಯ ಹೆಸರು ಅಥವಾ ಇಲಾಖೆ ಹುಡುಕಿ..."
+            autocomplete="off"
+            aria-label="Search schemes"
+          />
+          <button id="clearSearchBtn" class="search-action-btn" style="display: none;" title="Clear" aria-label="Clear Search">
+            ✕
+          </button>
+          <button id="micBtn" class="search-action-btn mic-btn" title="Voice Search" aria-label="Voice Search" data-i18n-aria="search.voice_aria">
+            🎤
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Area -->
+  <main id="mainContent" class="main-content">
+    <div class="container">
+      <!-- Sector Filter Chips -->
+      <section class="filter-section" aria-label="Filter by Sector">
+        <h2 class="filter-title" data-i18n="filter.dept_label">ವರ್ಗ ಮತ್ತು ಇಲಾಖೆಯ ಪ್ರಕಾರ ಹುಡುಕಿ:</h2>
+        <div class="chips-wrapper">
+          <button class="chip-btn active" data-sector="all" data-i18n="filter.all">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</button>
+          <button class="chip-btn" data-sector="agri" data-i18n="filter.agri">ಕೃಷಿ & ರೈತರು</button>
+          <button class="chip-btn" data-sector="pension" data-i18n="filter.pension">ಪಿಂಚಣಿ & ವೃದ್ಧಾಪ್ಯ</button>
+          <button class="chip-btn" data-sector="women" data-i18n="filter.women">ಮಹಿಳಾ ಕಲ್ಯಾಣ</button>
+          <button class="chip-btn" data-sector="energy" data-i18n="filter.energy">ವಿದ್ಯುತ್ & ಇಂಧನ</button>
+          <button class="chip-btn" data-sector="food" data-i18n="filter.food">ಆಹಾರ & ಪಡಿತರ</button>
+          <button class="chip-btn" data-sector="youth" data-i18n="filter.youth">ಯುವಜನ & ಶಿಕ್ಷಣ</button>
+          <button class="chip-btn" data-sector="transport" data-i18n="filter.transport">ಸಾರಿಗೆ</button>
+          <button class="chip-btn" data-sector="health" data-i18n="filter.health">ಆರೋಗ್ಯ</button>
+        </div>
+
+        <!-- Department Dropdown Filter -->
+        <div class="select-wrapper">
+          <label for="deptSelect" class="form-label" data-i18n="filter.dept_label">ಇಲಾಖೆಯ ಪ್ರಕಾರ ಫಿಲ್ಟರ್ ಮಾಡಿ:</label>
+          <select id="deptSelect" class="form-select">
+            <option value="all" data-i18n="filter.dept_all">ಎಲ್ಲಾ ಇಲಾಖೆಗಳು</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Schemes Cards Grid (Dynamic JS populated) -->
+      <section aria-label="Schemes Directory">
+        <div id="schemesContainer" class="schemes-grid">
+          <!-- Rendered dynamically by js/catalog.js -->
+        </div>
+      </section>
+
+      <!-- Quick Action Cards Section -->
+      <section style="margin-top: var(--space-12);" aria-label="Quick Services">
+        <h2 style="margin-bottom: var(--space-6); text-align: center; color: var(--color-primary-dark);">
+          ಗ್ರಾಮೀಣ ನಾಗರಿಕ ಸೇವೆಗಳು / Rural Citizen Services
+        </h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-6);">
+          <!-- Eligibility Calculator Card -->
+          <div class="scheme-card" style="border-top: 6px solid var(--color-primary);">
+            <h3 data-i18n="quick.eligibility_title">ಅರ್ಹತಾ ಪರಿಶೀಲಕ</h3>
+            <p data-i18n="quick.eligibility_desc">ನಿಮ್ಮ ವಯಸ್ಸು, ಕೃಷಿ ಭೂಮಿ, ಪಡಿತರ ಚೀಟಿ ನಮೂದಿಸಿ ನಿಮಗೆ ಸಿಗುವ ಯೋಜನೆಗಳನ್ನು ತಕ್ಷಣ ತಿಳಿಯಿರಿ.</p>
+            <a href="/eligibility.html" class="btn btn-outline" data-i18n="quick.eligibility_btn" style="margin-top: auto;">
+              ಅರ್ಹತೆ ಪರೀಕ್ಷಿಸಿ →
+            </a>
+          </div>
+
+          <!-- Service Centers Card -->
+          <div class="scheme-card" style="border-top: 6px solid var(--color-accent);">
+            <h3 data-i18n="quick.centers_title">ಸೇವಾ ಕೇಂದ್ರ ಶೋಧಕ</h3>
+            <p data-i18n="quick.centers_desc">ನಿಮ್ಮ ಗ್ರಾಮ ಪಂಚಾಯತಿ ವ್ಯಾಪ್ತಿಯ ಗ್ರಾಮ ಒನ್, ಬಾಪೂಜಿ ಕೇಂದ್ರ ಮತ್ತು ಕರ್ನಾಟಕ ಒನ್ ಕೇಂದ್ರಗಳನ್ನು ಹುಡುಕಿ.</p>
+            <a href="/centers.html" class="btn btn-outline" data-i18n="quick.centers_btn" style="margin-top: auto;">
+              ಕೇಂದ್ರ ಹುಡುಕಿ →
+            </a>
+          </div>
+
+          <!-- Helplines Card -->
+          <div class="scheme-card" style="border-top: 6px solid var(--color-gov);">
+            <h3 data-i18n="quick.helplines_title">ತುರ್ತು ಸಹಾಯವಾಣಿ</h3>
+            <p data-i18n="quick.helplines_desc">ಸರ್ಕಾರಿ ಇಲಾಖೆಗಳು ಹಾಗೂ ಕುಂದುಕೊರತೆ ನಿವಾರಣಾ ಉಚಿತ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಗಳು.</p>
+            <a href="/centers.html#helplines" class="btn btn-outline" data-i18n="quick.helplines_btn" style="margin-top: auto;">
+              ಸಹಾಯವಾಣಿ ಸಂಪರ್ಕಿಸಿ →
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Interstitial Security Modal -->
+  <div id="securityModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <h2 id="modalTitle" class="modal-title">
+        🌐 <span data-i18n="modal.title">ಬಾಹ್ಯ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗೆ ತೆರಳುತ್ತಿದ್ದೀರಿ</span>
+      </h2>
+      <div class="modal-body">
+        <p data-i18n="modal.body">
+          ನೀವು ಈಗ ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗೆ ತೆರಳುತ್ತಿದ್ದೀರಿ. ಅಲ್ಲಿ ಮಾತ್ರ ನಿಮ್ಮ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ. ಯಾವುದೇ ಖಾಸಗಿ ವ್ಯಕ್ತಿಗಳಿಗೆ ಒಟಿಪಿ ನೀಡಬೇಡಿ.
+        </p>
+        <p style="margin-top: 0.5rem; font-size: var(--font-size-xs); color: var(--color-text-muted);">
+          <strong id="modalTargetHost"></strong>
+        </p>
+      </div>
+      <div class="modal-footer">
+        <button id="modalCancelBtn" class="btn btn-secondary" data-i18n="modal.cancel">
+          ರದ್ದುಮಾಡಿ
+        </button>
+        <button id="modalProceedBtn" class="btn btn-primary" data-i18n="modal.proceed">
+          ಸರಿ, ಮುಂದುವರಿಯಿರಿ →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.about_title">ಗ್ರಾಮ ಕಲ್ಯಾಣ ಬಗ್ಗೆ</h3>
+          <p data-i18n="footer.about_text">
+            ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ನಾಗರಿಕರಿಗೆ ಸರ್ಕಾರದ ಸೌಲಭ್ಯಗಳು ಪಾರದರ್ಶಕವಾಗಿ ತಲುಪುವಂತೆ ಮಾಡಲು ರೂಪಿಸಲಾದ ಸ್ವತಂತ್ರ ನಾಗರಿಕ ಮಾಹಿತಿ ತಾಣ.
+          </p>
+          <p style="margin-top: 1rem; color: #94a3b8;" data-i18n="footer.privacy_note">
+            ಗ್ರಾಮ ಕಲ್ಯಾಣವು ಬಳಕೆದಾರರ ಆಧಾರ್ ಅಥವಾ ಯಾವುದೇ ವೈಯಕ್ತಿಕ ರಹಸ್ಯ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ. ಡಿಪಿಡಿಪಿ ಕಾಯ್ದೆ 2023 ರ ಅನ್ವಯ ರೂಪಿಸಲಾಗಿದೆ.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.links_title">ಮುಖ್ಯ ಕೊಂಡಿಗಳು</h3>
+          <ul class="footer-links">
+            <li><a href="/index.html" data-i18n="nav.home">ಮುಖಪುಟ</a></li>
+            <li><a href="/schemes.html" data-i18n="nav.schemes">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</a></li>
+            <li><a href="/scheme-detail.html?slug=gruha-lakshmi">ಗೃಹಲಕ್ಷ್ಮಿ ಯೋಜನೆ</a></li>
+            <li><a href="/scheme-detail.html?slug=sandhya-suraksha">ಸಂಧ್ಯಾ ಸುರಕ್ಷಾ ಯೋಜನೆ</a></li>
+            <li><a href="/scheme-detail.html?slug=raitha-siri">ರೈತ ಸಿರಿ ಯೋಜನೆ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.gov_title">ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ಗಳು</h3>
+          <ul class="footer-links">
+            <li><a href="https://sevasindhuservices.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Seva Sindhu</a></li>
+            <li><a href="https://fruits.karnataka.gov.in" target="_blank" rel="noopener noreferrer">FRUITS Portal</a></li>
+            <li><a href="https://nadakacheri.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Nadakacheri</a></li>
+            <li><a href="https://ahara.kar.nic.in" target="_blank" rel="noopener noreferrer">Ahara (Food Dept)</a></li>
+            <li><a href="https://ssp.postmatric.karnataka.gov.in" target="_blank" rel="noopener noreferrer">SSP Scholarship</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">© 2026 ಗ್ರಾಮ ಕಲ್ಯಾಣ (GramKalyan) — ಗ್ರಾಮೀಣ ಜನತೆಯ ಸೇವೆಗಾಗಿ.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="/js/i18n.js"></script>
+  <script src="/js/config.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/supabase-client.js"></script>
+  <script src="/js/notifications.js"></script>
+  <script src="/js/catalog.js"></script>
+</body>
+</html>

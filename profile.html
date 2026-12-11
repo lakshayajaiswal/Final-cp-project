@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="kn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ನನ್ನ ಖಾತೆ — GramKalyan | Citizen Profile</title>
+  <meta name="description" content="ಗ್ರಾಮ ಕಲ್ಯಾಣ ನಾಗರಿಕ ಖಾತೆ: ನಿಮ್ಮ ಉಳಿಸಿದ ಯೋಜನೆಗಳು, ದಾಖಲೆಗಳ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಮತ್ತು ಅಧಿಸೂಚನೆಗಳು.">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#0b6e4f">
+
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/accessibility.css">
+  <style>
+    .auth-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-xl);
+      padding: var(--space-6);
+      max-width: 520px;
+      margin: 0 auto var(--space-8) auto;
+      box-shadow: var(--shadow-sm);
+    }
+    .auth-tabs {
+      display: flex;
+      border-bottom: 2px solid var(--color-border);
+      margin-bottom: var(--space-6);
+    }
+    .auth-tab-btn {
+      flex: 1;
+      padding: var(--space-3);
+      background: none;
+      border: none;
+      font-weight: 700;
+      font-size: var(--font-size-sm);
+      color: var(--color-text-muted);
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      margin-bottom: -2px;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    .auth-tab-btn.active {
+      color: var(--color-primary-dark);
+      border-bottom-color: var(--color-primary);
+    }
+    .profile-section-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-5);
+      margin-bottom: var(--space-6);
+      box-shadow: var(--shadow-sm);
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      margin-bottom: var(--space-4);
+    }
+    .form-group label {
+      font-weight: 700;
+      font-size: var(--font-size-sm);
+    }
+    .form-control {
+      min-height: 48px;
+      padding: var(--space-2) var(--space-3);
+      border: 2px solid var(--color-border);
+      border-radius: var(--radius-md);
+      font-size: var(--font-size-base);
+      background: #ffffff;
+      color: var(--color-text-main);
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 3px rgba(11, 110, 79, 0.2);
+    }
+    .checkbox-label {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-size: var(--font-size-sm);
+      cursor: pointer;
+      min-height: 40px;
+    }
+    .checkbox-label input[type="checkbox"] {
+      width: 22px;
+      height: 22px;
+      cursor: pointer;
+    }
+    .danger-card {
+      border-left: 6px solid #dc2626;
+      background: #fff5f5;
+    }
+  </style>
+</head>
+<body>
+  <a href="#mainContent" class="skip-link" data-i18n="skip.link">ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ತೆರಳಿ</a>
+
+  <div class="top-disclaimer" data-i18n="top.disclaimer">
+    ಗ್ರಾಮ ಕಲ್ಯಾಣವು ನಾಗರಿಕರ ಮಾಹಿತಿ ಸೇವಾ ಪೋರ್ಟಲ್ ಆಗಿದ್ದು, ಯಾವುದೇ ಅಧಿಕೃತ ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್ ಅಲ್ಲ.
+  </div>
+
+  <div id="offlineBanner" class="offline-banner" data-i18n="offline.notice" role="alert">
+    ⚠️ ನೀವು ಪ್ರಸ್ತುತ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ. ಉಳಿಸಲಾದ ಮಾಹಿತಿ ಲಭ್ಯವಿವೆ.
+  </div>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="/index.html" class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32 14 L36 24 L46 25 L38 32 L40 42 L32 37 L24 42 L26 32 L18 25 L28 24 Z" fill="#0b6e4f"/><circle cx="32" cy="32" r="6" fill="#f59e0b"/></svg>
+        </div>
+        <div class="brand-titles">
+          <span class="brand-title" data-i18n="brand.title">ಗ್ರಾಮ ಕಲ್ಯಾಣ</span>
+          <span class="brand-subtitle" data-i18n="brand.subtitle">ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಯೋಜನೆಗಳ ಮಾಹಿತಿ ಕೋಶ</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <button id="langToggleBtn" class="lang-toggle-btn" aria-label="Switch Language / ಭಾಷೆ ಬದಲಾಯಿಸಿ" data-i18n="lang.toggle">
+          English
+        </button>
+        <button id="toggleContrastBtn" class="a11y-btn" title="High Contrast Mode" aria-label="High Contrast" aria-pressed="false">
+          🌓
+        </button>
+        <button id="toggleFontBtn" class="a11y-btn" title="Text Size" aria-label="Text Size">
+          A+
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="container">
+      <ul class="nav-list">
+        <li><a href="/index.html" class="nav-link" data-i18n="nav.home">ಮುಖಪುಟ</a></li>
+        <li><a href="/schemes.html" class="nav-link" data-i18n="nav.schemes">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</a></li>
+        <li><a href="/eligibility.html" class="nav-link" data-i18n="nav.eligibility">ಅರ್ಹತಾ ಪರಿಶೀಲಕ</a></li>
+        <li><a href="/centers.html" class="nav-link" data-i18n="nav.centers">ಸೇವಾ ಕೇಂದ್ರಗಳು</a></li>
+        <li><a href="/centers.html#helplines" class="nav-link" data-i18n="nav.helplines">ಸಹಾಯವಾಣಿಗಳು</a></li>
+        <li><a href="/profile.html" class="nav-link active" data-i18n="nav.profile">ನನ್ನ ಖಾತೆ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="mainContent" class="main-content">
+    <div class="container" style="max-width: 800px;">
+      <!-- Page Header -->
+      <div style="margin-bottom: var(--space-6);">
+        <h1 style="color: var(--color-primary-dark); font-size: var(--font-size-2xl);" data-i18n="profile.title">
+          ನಾಗರಿಕ ಖಾತೆ & ಸೆಟ್ಟಿಂಗ್ಸ್
+        </h1>
+        <p style="color: var(--color-text-muted);" data-i18n="profile.subtitle">
+          ನಿಮ್ಮ ಉಳಿಸಿದ ಯೋಜನೆಗಳು, ದಾಖಲೆಗಳ ಪಟ್ಟಿ ಮತ್ತು ಅಧಿಸೂಚನೆಗಳ ನಿರ್ವಹಣೆ.
+        </p>
+      </div>
+
+      <!-- Auth State Alert / Status Message -->
+      <div id="authAlert" style="display: none; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); margin-bottom: var(--space-4); font-size: var(--font-size-sm);" role="alert"></div>
+
+      <!-- =============================================================
+           1. Unauthenticated View (Login / Signup Tabs)
+           ============================================================= -->
+      <div id="unauthSection" class="auth-card">
+        <h2 style="font-size: var(--font-size-lg); margin-bottom: var(--space-2); color: var(--color-primary-dark);" data-i18n="profile.auth_title">
+          ಲಾಗಿನ್ ಅಥವಾ ಹೊಸ ಖಾತೆ ತೆರೆಯಿರಿ
+        </h2>
+        <p style="font-size: var(--font-size-xs); color: var(--color-text-muted); margin-bottom: var(--space-4);" data-i18n="profile.auth_subtitle">
+          ಗ್ರಾಮ ಕಲ್ಯಾಣವನ್ನು ಬಳಸಲು ಲಾಗಿನ್ ಕಡ್ಡಾಯವಲ್ಲ. ಆದರೆ ನಿಮ್ಮ ಉಳಿಸಿದ ಯೋಜನೆಗಳು ಮತ್ತು ದಾಖಲೆಗಳ ಸ್ಥಿತಿಯನ್ನು ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಸಿಂಕ್ ಮಾಡಲು ಲಾಗಿನ್ ಮಾಡಬಹುದು.
+        </p>
+
+        <!-- Tabs -->
+        <div class="auth-tabs" role="tablist">
+          <button id="tabLoginBtn" class="auth-tab-btn active" role="tab" aria-selected="true" data-i18n="profile.login_tab">
+            ಲಾಗಿನ್
+          </button>
+          <button id="tabSignupBtn" class="auth-tab-btn" role="tab" aria-selected="false" data-i18n="profile.signup_tab">
+            ಹೊಸ ಖಾತೆ
+          </button>
+          <button id="tabForgotBtn" class="auth-tab-btn" role="tab" aria-selected="false" data-i18n="profile.forgot_tab">
+            ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ?
+          </button>
+        </div>
+
+        <!-- Form -->
+        <form id="authForm" novalidate>
+          <div class="form-group">
+            <label for="authEmail" data-i18n="profile.email_label">ಇಮೇಲ್ ವಿಳಾಸ:</label>
+            <input type="email" id="authEmail" class="form-control" required placeholder="name@example.com" autocomplete="email" />
+          </div>
+
+          <div id="passwordGroup" class="form-group">
+            <label for="authPassword" data-i18n="profile.password_label">ಪಾಸ್‌ವರ್ಡ್:</label>
+            <input type="password" id="authPassword" class="form-control" required placeholder="••••••••" autocomplete="current-password" minlength="6" />
+          </div>
+
+          <button type="submit" id="authSubmitBtn" class="btn btn-primary" style="width: 100%; min-height: 48px; font-weight: 700; margin-top: var(--space-3);" data-i18n="profile.login_btn">
+            ಪ್ರವೇಶಿಸಿ (Login)
+          </button>
+        </form>
+      </div>
+
+      <!-- =============================================================
+           2. Authenticated Dashboard View
+           ============================================================= -->
+      <div id="authDashboard" style="display: none;">
+        <!-- Greeting & Sign Out Bar -->
+        <div class="profile-section-card" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-3); border-left: 6px solid var(--color-primary);">
+          <div>
+            <div style="font-size: var(--font-size-xs); color: var(--color-text-muted);">ಲಾಗಿನ್ ಆಗಿರುವ ಖಾತೆ / Signed in as:</div>
+            <strong id="userEmailDisplay" style="font-size: var(--font-size-base); color: var(--color-primary-dark);">user@example.com</strong>
+          </div>
+          <button id="signOutBtn" class="btn btn-outline" style="min-height: 44px;" data-i18n="profile.logout_btn">
+            ಲಾಗ್‌ಔಟ್ ಮಾಡಿ
+          </button>
+        </div>
+
+        <!-- Saved Schemes Section -->
+        <section class="profile-section-card" aria-labelledby="savedHeading">
+          <h2 id="savedHeading" style="font-size: var(--font-size-lg); color: var(--color-primary-dark); margin-bottom: var(--space-3);" data-i18n="profile.saved_schemes_heading">
+            ಉಳಿಸಿದ ಯೋಜನೆಗಳು (Saved Schemes)
+          </h2>
+          <div id="savedSchemesList">
+            <!-- Dynamically populated -->
+          </div>
+        </section>
+
+        <!-- Document Checklist Cloud Sync Notice -->
+        <section class="profile-section-card" aria-labelledby="checklistHeading">
+          <h2 id="checklistHeading" style="font-size: var(--font-size-lg); color: var(--color-primary-dark); margin-bottom: var(--space-2);" data-i18n="profile.checklist_sync_heading">
+            ದಾಖಲೆಗಳ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಸಿಂಕ್
+          </h2>
+          <p style="font-size: var(--font-size-sm); color: var(--color-text-muted); margin-bottom: var(--space-3);" data-i18n="profile.checklist_synced">
+            ನಿಮ್ಮ ಮೊಬೈಲ್‌ನ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಯಶಸ್ವಿಯಾಗಿ ಕ್ಲೌಡ್‌ನೊಂದಿಗೆ ಸಿಂಕ್ ಆಗಿದೆ.
+          </p>
+          <div id="syncedChecklistBadges" style="display: flex; flex-wrap: wrap; gap: var(--space-2);">
+            <!-- Populated dynamically -->
+          </div>
+        </section>
+
+        <!-- Notification Preferences -->
+        <section class="profile-section-card" aria-labelledby="notifHeading">
+          <h2 id="notifHeading" style="font-size: var(--font-size-lg); color: var(--color-primary-dark); margin-bottom: var(--space-3);" data-i18n="profile.notifications_heading">
+            ಅಧಿಸೂಚನೆಗಳ ಆಯ್ಕೆ (Notification Preferences)
+          </h2>
+          <form id="preferencesForm">
+            <label class="checkbox-label">
+              <input type="checkbox" id="prefInSite" checked />
+              <span data-i18n="profile.notify_in_site">ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ನೆನಪಿಸುವ ಸೂಚನೆಗಳು (In-Site Reminders)</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="prefEmail" />
+              <span data-i18n="profile.notify_email">ಅರ್ಜಿ ಕೊನೆ ದಿನಾಂಕಗಳ ಇಮೇಲ್ ಎಚ್ಚರಿಕೆ (Email Deadlines)</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="prefPush" />
+              <span data-i18n="profile.notify_push">ಮೊಬೈಲ್ ಪುಶ್ ಅಧಿಸೂಚನೆಗಳು (Web Push)</span>
+            </label>
+            <div style="display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-4);">
+              <button type="submit" class="btn btn-primary" data-i18n="profile.save_prefs_btn">
+                ಆಯ್ಕೆಗಳನ್ನು ಉಳಿಸಿ
+              </button>
+              <button type="button" id="enablePushBtn" class="btn btn-outline">
+                🔔 ಪುಶ್ ಅಧಿಸೂಚನೆ ಸಕ್ರಿಯಗೊಳಿಸಿ / Enable Web Push
+              </button>
+            </div>
+            <p id="pushStatusText" style="margin-top: var(--space-2); font-size: var(--font-size-xs); color: var(--color-text-muted);"></p>
+          </form>
+        </section>
+
+        <!-- Danger Zone: DPDP Act One-Click Account Deletion -->
+        <section class="profile-section-card danger-card" aria-labelledby="dangerHeading">
+          <h2 id="dangerHeading" style="font-size: var(--font-size-base); color: #dc2626; margin-bottom: var(--space-2);" data-i18n="profile.danger_zone">
+            ಖಾತೆ ನಿರ್ವಹಣೆ (DPDP ಕಾಯ್ದೆ 2023)
+          </h2>
+          <p style="font-size: var(--font-size-xs); color: #7f1d1d; margin-bottom: var(--space-4);">
+            ನಿಮ್ಮ ಗೌಪ್ಯತೆಯ ಹಕ್ಕು: ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ನಿಮ್ಮ ಖಾತೆ ಮತ್ತು ಎಲ್ಲಾ ಸಂಬಂಧಿತ ಡೇಟಾವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಅಳಿಸಬಹುದು.
+          </p>
+          <button id="deleteAccountBtn" class="btn" style="background-color: #dc2626; color: #ffffff; min-height: 48px;" data-i18n="profile.delete_account_btn">
+            ಖಾತೆ ಮತ್ತು ಎಲ್ಲಾ ಡೇಟಾ ಅಳಿಸಿ (Delete Account)
+          </button>
+        </section>
+      </div>
+
+      <!-- Cloud Backend Connection Status (Live Supabase vs Local Demo) -->
+      <details id="cloudSetupDetails" class="profile-section-card" style="margin-top: var(--space-6);">
+        <summary style="cursor: pointer; font-weight: 700; font-size: var(--font-size-sm); color: var(--color-primary-dark);">
+          ☁️ ಕ್ಲೌಡ್ ಸಂಪರ್ಕ ಸ್ಥಿತಿ / Cloud Backend Status: <span id="cloudModeBadge">Demo Mode (Local)</span>
+        </summary>
+        <p style="font-size: var(--font-size-xs); color: var(--color-text-muted); margin: var(--space-3) 0;">
+          Connect a live Supabase project (URL + public Anon Key + optional VAPID public key) for cross-device Postgres sync, or leave blank to use offline Demo Mode.
+        </p>
+        <form id="cloudConfigForm" style="display: grid; gap: var(--space-3);">
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="cfgSupabaseUrl">Supabase Project URL</label>
+            <input type="url" id="cfgSupabaseUrl" class="form-control" placeholder="https://your-project.supabase.co" />
+          </div>
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="cfgSupabaseKey">Supabase Anon Public Key</label>
+            <input type="text" id="cfgSupabaseKey" class="form-control" placeholder="eyJ..." />
+          </div>
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="cfgVapidKey">Web Push VAPID Public Key (Optional)</label>
+            <input type="text" id="cfgVapidKey" class="form-control" placeholder="BEl62i..." />
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-2);">
+            <button type="submit" class="btn btn-primary" style="min-height: 44px;">Save &amp; Connect</button>
+            <button type="button" id="resetCloudCfgBtn" class="btn btn-secondary" style="min-height: 44px;">Use Demo Mode</button>
+          </div>
+        </form>
+      </details>
+
+      <!-- Floating Feedback Button Trigger -->
+      <div style="text-align: center; margin-top: var(--space-6);">
+        <button id="openFeedbackBtn" class="btn btn-outline" style="border-style: dashed; font-size: var(--font-size-sm);" data-i18n="profile.feedback_btn">
+          📢 ದೋಷ ವರದಿ / ಪ್ರತಿಕ್ರಿಯೆ ನೀಡಿ
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- =============================================================
+       Feedback Modal (Protected Ingestion Gateway)
+       ============================================================= -->
+  <div id="feedbackModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle" aria-hidden="true">
+    <div class="modal-dialog" style="max-width: 520px;">
+      <h2 id="feedbackTitle" class="modal-title" data-i18n="feedback.title">ವರದಿ ಮಾಡಿ / ಪ್ರತಿಕ್ರಿಯೆ ನೀಡಿ</h2>
+      <p style="font-size: var(--font-size-xs); color: var(--color-text-muted); margin-bottom: var(--space-3);" data-i18n="feedback.subtitle">
+        ಯಾವುದಾದರೂ ಮಾಹಿತಿ ತಪ್ಪಾಗಿದ್ದರೆ ಅಥವಾ ಬದಲಾಗಿದ್ದರೆ ದಯವಿಟ್ಟು ನಮಗೆ ತಿಳಿಸಿ.
+      </p>
+
+      <form id="feedbackForm" novalidate>
+        <div class="form-group">
+          <label for="fbType" data-i18n="feedback.type_label">ವರದಿಯ ಪ್ರಕಾರ:</label>
+          <select id="fbType" class="form-control" required>
+            <option value="outdated_info" data-i18n="feedback.type_outdated">ಹಳೆಯ / ಬದಲಾದ ಮಾಹಿತಿ</option>
+            <option value="broken_link" data-i18n="feedback.type_broken">ಕೆಲಸ ಮಾಡದ ಲಿಂಕ್</option>
+            <option value="scheme_suggestion" data-i18n="feedback.type_suggest">ಹೊಸ ಯೋಜನೆ ಸೇರಿಸಲು ಸಲಹೆ</option>
+            <option value="general" data-i18n="feedback.type_general">ಸಾಮಾನ್ಯ ಪ್ರತಿಕ್ರಿಯೆ</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="fbMessage" data-i18n="feedback.msg_label">ವಿವರವಾದ ಸಂದೇಶ:</label>
+          <textarea id="fbMessage" class="form-control" rows="4" required minlength="5" maxlength="2000" placeholder="ವಿವರಗಳನ್ನು ಬರೆಯಿರಿ..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="fbPhone" data-i18n="feedback.phone_label">ಸಂಪರ್ಕ ಸಂಖ್ಯೆ (ಐಚ್ಛಿಕ):</label>
+          <input type="tel" id="fbPhone" class="form-control" placeholder="10-digit mobile number" maxlength="20" />
+        </div>
+
+        <div class="modal-footer" style="margin-top: var(--space-4);">
+          <button type="button" id="fbCancelBtn" class="btn btn-secondary" data-i18n="feedback.cancel_btn">ರದ್ದುಮಾಡಿ</button>
+          <button type="submit" id="fbSubmitBtn" class="btn btn-primary" data-i18n="feedback.submit_btn">ವರದಿ ಸಲ್ಲಿಸಿ</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.about_title">ಗ್ರಾಮ ಕಲ್ಯಾಣ ಬಗ್ಗೆ</h3>
+          <p data-i18n="footer.about_text">
+            ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ನಾಗರಿಕರಿಗೆ ಸರ್ಕಾರದ ಸೌಲಭ್ಯಗಳು ಪಾರದರ್ಶಕವಾಗಿ ತಲುಪುವಂತೆ ಮಾಡಲು ರೂಪಿಸಲಾದ ಸ್ವತಂತ್ರ ನಾಗರಿಕ ಮಾಹಿತಿ ತಾಣ.
+          </p>
+          <p style="margin-top: 1rem; color: #94a3b8;" data-i18n="footer.privacy_note">
+            ಗ್ರಾಮ ಕಲ್ಯಾಣವು ಬಳಕೆದಾರರ ಆಧಾರ್ ಅಥವಾ ಯಾವುದೇ ವೈಯಕ್ತಿಕ ರಹಸ್ಯ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ. ಡಿಪಿಡಿಪಿ ಕಾಯ್ದೆ 2023 ರ ಅನ್ವಯ ರೂಪಿಸಲಾಗಿದೆ.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.links_title">ಮುಖ್ಯ ಕೊಂಡಿಗಳು</h3>
+          <ul class="footer-links">
+            <li><a href="/index.html" data-i18n="nav.home">ಮುಖಪುಟ</a></li>
+            <li><a href="/schemes.html" data-i18n="nav.schemes">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</a></li>
+            <li><a href="/eligibility.html" data-i18n="nav.eligibility">ಅರ್ಹತಾ ಪರಿಶೀಲಕ</a></li>
+            <li><a href="/centers.html" data-i18n="nav.centers">ಸೇವಾ ಕೇಂದ್ರಗಳು</a></li>
+            <li><a href="/centers.html#helplines" data-i18n="nav.helplines">ಸಹಾಯವಾಣಿಗಳು</a></li>
+            <li><a href="/profile.html" data-i18n="nav.profile">ನನ್ನ ಖಾತೆ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.gov_title">ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ಗಳು</h3>
+          <ul class="footer-links">
+            <li><a href="https://sevasindhuservices.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Seva Sindhu</a></li>
+            <li><a href="https://gramaone.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Grama One Portal</a></li>
+            <li><a href="https://fruits.karnataka.gov.in" target="_blank" rel="noopener noreferrer">FRUITS Portal</a></li>
+            <li><a href="https://nadakacheri.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Nadakacheri</a></li>
+            <li><a href="https://ahara.kar.nic.in" target="_blank" rel="noopener noreferrer">Ahara (Food Dept)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">© 2026 ಗ್ರಾಮ ಕಲ್ಯಾಣ (GramKalyan) — ಗ್ರಾಮೀಣ ಜನತೆಯ ಸೇವೆಗಾಗಿ.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script id="supabaseJsCdn" src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" async></script>
+  <script src="/js/i18n.js"></script>
+  <script src="/js/config.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/supabase-client.js"></script>
+  <script src="/js/notifications.js"></script>
+  <script src="/js/profile.js"></script>
+</body>
+</html>

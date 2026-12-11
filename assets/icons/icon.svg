@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="gkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b6e4f"/>
+      <stop offset="100%" stop-color="#074a35"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="100" fill="url(#gkGrad)"/>
+  <!-- Circular Emblem Aura -->
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#8fd1b7" stroke-width="8" stroke-dasharray="16 12" opacity="0.4"/>
+  <!-- Temple / Gopuram Kalasa & Sprout Silhouette (Civic Heritage + Agriculture) -->
+  <path d="M256 90 L290 160 L350 170 L300 220 L315 285 L256 250 L197 285 L212 220 L162 170 L222 160 Z" fill="url(#goldGrad)" opacity="0.95"/>
+  <!-- Sprouting Leaf in Center (Growth, Raitha, Village Prosperity) -->
+  <path d="M256 220 C290 260 330 330 310 400 C270 410 210 390 190 340 C180 300 220 250 256 220 Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M256 230 C275 270 290 320 280 380" stroke="#0b6e4f" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- Protective Hands / Canopy -->
+  <path d="M110 360 C150 430 256 450 256 450 C256 450 362 430 402 360 C360 410 256 420 256 420 C256 420 152 410 110 360 Z" fill="url(#goldGrad)"/>
+</svg>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="kn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ಅರ್ಹತಾ ಪರಿಶೀಲಕ — GramKalyan | Eligibility Wizard</title>
+  <meta name="description" content="ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಯೋಜನೆಗಳಿಗೆ ನಿಮ್ಮ ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ. Check your eligibility for Karnataka government welfare schemes.">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#0b6e4f">
+
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/accessibility.css">
+  <link rel="stylesheet" href="/css/print.css">
+
+  <style>
+    /* ── Wizard-specific styles ──────────────────────────────── */
+    .wizard-page-hero {
+      background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
+      color: #ffffff;
+      padding: var(--space-8) 0 var(--space-6) 0;
+      text-align: center;
+    }
+    .wizard-page-hero h1 { font-size: var(--font-size-2xl); margin-bottom: var(--space-2); }
+    .wizard-page-hero p  { font-size: var(--font-size-base); opacity: 0.9; }
+
+    /* Progress bar */
+    .wizard-progress-track {
+      background: rgba(255,255,255,0.3);
+      height: 8px;
+      border-radius: 4px;
+      margin-top: var(--space-4);
+      overflow: hidden;
+    }
+    .wizard-progress-fill {
+      height: 100%;
+      background: #f59e0b;
+      border-radius: 4px;
+      transition: width 0.3s ease;
+    }
+    .wizard-progress-text {
+      font-size: var(--font-size-sm);
+      opacity: 0.85;
+      margin-top: var(--space-2);
+    }
+
+    /* Card */
+    .wizard-card {
+      background: var(--color-surface);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-lg);
+      padding: var(--space-6);
+      margin-top: -var(--space-6);
+      max-width: 680px;
+      margin-left: auto;
+      margin-right: auto;
+      position: relative;
+      top: -32px;
+    }
+    .wizard-question {
+      font-size: var(--font-size-xl);
+      font-weight: 700;
+      color: var(--color-text-main);
+      margin-bottom: var(--space-5);
+      line-height: 1.4;
+    }
+
+    /* Radio/option buttons */
+    .wizard-options { display: flex; flex-direction: column; gap: var(--space-3); }
+    .wizard-yesno { flex-direction: row; gap: var(--space-4); }
+    .wizard-yesno .wizard-option-label { flex: 1; }
+
+    .wizard-option-label {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      padding: var(--space-4);
+      border: 2px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      cursor: pointer;
+      transition: border-color 0.2s, background-color 0.2s;
+      min-height: 56px;
+    }
+    .wizard-option-label:hover,
+    .wizard-option-label.selected {
+      border-color: var(--color-primary);
+      background-color: var(--color-primary-light);
+    }
+    .wizard-radio { width: 22px; height: 22px; flex-shrink: 0; accent-color: var(--color-primary); }
+    .wizard-option-text { font-size: var(--font-size-base); font-weight: 600; }
+
+    /* Number input */
+    .wizard-number-wrap {
+      display: flex; align-items: center; gap: var(--space-3);
+    }
+    .wizard-number-input {
+      flex: 1;
+      font-size: var(--font-size-xl);
+      font-weight: 700;
+      padding: var(--space-4);
+      border: 2px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      text-align: center;
+      width: 100%;
+      max-width: 200px;
+    }
+    .wizard-number-input:focus {
+      border-color: var(--color-primary);
+      outline: none;
+    }
+    .wizard-unit { font-size: var(--font-size-lg); font-weight: 600; color: var(--color-text-muted); }
+    .wizard-hint { font-size: var(--font-size-sm); color: var(--color-text-muted); margin-top: var(--space-2); }
+
+    /* Nav buttons */
+    .wizard-nav {
+      display: flex;
+      gap: var(--space-3);
+      margin-top: var(--space-6);
+      justify-content: space-between;
+      align-items: center;
+    }
+    .wizard-validation-error {
+      background: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #fca5a5;
+      border-radius: var(--radius-md);
+      padding: var(--space-3);
+      font-size: var(--font-size-sm);
+      font-weight: 600;
+      margin-top: var(--space-3);
+      display: none;
+    }
+
+    /* ── Results section ──────────────────────────────────────── */
+    .results-summary-banner {
+      background: linear-gradient(135deg, #064e3b, #065f46);
+      color: #fff;
+      border-radius: var(--radius-xl);
+      padding: var(--space-6);
+      text-align: center;
+      margin-bottom: var(--space-6);
+    }
+    .results-summary-icon { font-size: 3rem; margin-bottom: var(--space-2); }
+    .results-summary-title { font-size: var(--font-size-xl); font-weight: 700; margin-bottom: var(--space-3); }
+    .results-summary-note { font-size: var(--font-size-sm); opacity: 0.85; }
+
+    .results-bucket-heading {
+      font-size: var(--font-size-lg);
+      font-weight: 700;
+      margin: var(--space-6) 0 var(--space-3) 0;
+    }
+    .eligible-heading   { color: #065f46; }
+    .conditional-heading{ color: #92400e; }
+
+    .result-card {
+      border: 2px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-4);
+      margin-bottom: var(--space-4);
+      background: var(--color-surface);
+    }
+    .result-card--eligible    { border-color: #16a34a; background: #f0fdf4; }
+    .result-card--conditional { border-color: #d97706; background: #fffbeb; }
+    .result-card--ineligible  { border-color: #e5e7eb; background: #f9fafb; }
+    .result-card--unverified  { border-color: #d1d5db; background: #f9fafb; }
+
+    .result-card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-2); flex-wrap: wrap; margin-bottom: var(--space-2); }
+    .result-card-title  { font-size: var(--font-size-base); font-weight: 700; color: var(--color-text-main); }
+    .result-card-dept   { font-size: var(--font-size-xs); color: var(--color-text-muted); text-align: right; }
+    .result-card-summary{ font-size: var(--font-size-sm); color: var(--color-text-muted); margin-bottom: var(--space-3); }
+    .result-reasons     { font-size: var(--font-size-sm); color: var(--color-text-muted); padding-left: var(--space-4); margin-bottom: var(--space-3); }
+    .result-reasons li  { margin-bottom: var(--space-1); }
+    .result-card-actions{ display: flex; gap: var(--space-2); flex-wrap: wrap; }
+
+    .results-collapse {
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      margin-bottom: var(--space-4);
+      padding: var(--space-3);
+    }
+    .results-collapse summary {
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--color-text-muted);
+      font-size: var(--font-size-sm);
+      padding: var(--space-1) 0;
+    }
+
+    .results-restart-row {
+      display: flex; gap: var(--space-3); flex-wrap: wrap;
+      margin-top: var(--space-6); justify-content: center;
+    }
+
+    /* Privacy note strip */
+    .wizard-privacy-note {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: var(--radius-md);
+      padding: var(--space-3);
+      font-size: var(--font-size-xs);
+      color: #166534;
+      margin-bottom: var(--space-4);
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+    }
+
+    @media (max-width: 480px) {
+      .wizard-card    { padding: var(--space-4); top: -16px; }
+      .wizard-question{ font-size: var(--font-size-lg); }
+      .wizard-yesno   { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#mainContent" class="skip-link" data-i18n="skip.link">ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ತೆರಳಿ</a>
+
+  <div class="top-disclaimer" data-i18n="top.disclaimer">
+    ಗ್ರಾಮ ಕಲ್ಯಾಣವು ನಾಗರಿಕರ ಮಾಹಿತಿ ಸೇವಾ ಪೋರ್ಟಲ್ ಆಗಿದ್ದು, ಯಾವುದೇ ಅಧಿಕೃತ ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್ ಅಲ್ಲ.
+  </div>
+
+  <div id="offlineBanner" class="offline-banner" data-i18n="offline.notice" role="alert">
+    ⚠️ ನೀವು ಪ್ರಸ್ತುತ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ. ಅರ್ಹತಾ ಪರಿಶೀಲಕ ಆಫ್‌ಲೈನ್‌ನಲ್ಲೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ.
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="/index.html" class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32 14 L36 24 L46 25 L38 32 L40 42 L32 37 L24 42 L26 32 L18 25 L28 24 Z" fill="#0b6e4f"/><circle cx="32" cy="32" r="6" fill="#f59e0b"/></svg>
+        </div>
+        <div class="brand-titles">
+          <span class="brand-title" data-i18n="brand.title">ಗ್ರಾಮ ಕಲ್ಯಾಣ</span>
+          <span class="brand-subtitle" data-i18n="brand.subtitle">ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಯೋಜನೆಗಳ ಮಾಹಿತಿ ಕೋಶ</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <button id="langToggleBtn" class="lang-toggle-btn" aria-label="Switch Language" data-i18n="lang.toggle">English</button>
+        <button id="toggleContrastBtn" class="a11y-btn" title="High Contrast" aria-label="High Contrast" aria-pressed="false">🌓</button>
+        <button id="toggleFontBtn" class="a11y-btn" title="Text Size" aria-label="Text Size">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Nav -->
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="container">
+      <ul class="nav-list">
+        <li><a href="/index.html" class="nav-link" data-i18n="nav.home">ಮುಖಪುಟ</a></li>
+        <li><a href="/schemes.html" class="nav-link" data-i18n="nav.schemes">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</a></li>
+        <li><a href="/eligibility.html" class="nav-link active" data-i18n="nav.eligibility">ಅರ್ಹತಾ ಪರಿಶೀಲಕ</a></li>
+        <li><a href="/centers.html" class="nav-link" data-i18n="nav.centers">ಸೇವಾ ಕೇಂದ್ರಗಳು</a></li>
+        <li><a href="/centers.html#helplines" class="nav-link" data-i18n="nav.helplines">ಸಹಾಯವಾಣಿಗಳು</a></li>
+        <li><a href="/profile.html" class="nav-link" data-i18n="nav.profile">ನನ್ನ ಖಾತೆ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="wizard-page-hero" aria-labelledby="wizardHeroTitle">
+    <div class="container">
+      <h1 id="wizardHeroTitle" data-i18n="wizard.title">🎯 ಅರ್ಹತಾ ಪರಿಶೀಲಕ</h1>
+      <p data-i18n="wizard.subtitle">ಕೆಲವು ಸರಳ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ — ನಿಮಗೆ ಯಾವ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು ಸಿಗಬಹುದು ಎಂದು ತಿಳಿಯಿರಿ.</p>
+      <div class="wizard-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="wizardProgressTrack">
+        <div class="wizard-progress-fill" id="wizardProgressBar" style="width:0%"></div>
+      </div>
+      <p class="wizard-progress-text" id="wizardProgressText">ಹಂತ 1 / 9</p>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main id="mainContent">
+    <div class="container" style="padding-top: var(--space-2); padding-bottom: var(--space-10);">
+
+      <!-- Privacy note -->
+      <div class="wizard-privacy-note" role="note">
+        🔒 <span data-i18n="wizard.privacy_note">ನಿಮ್ಮ ಉತ್ತರಗಳು ನಿಮ್ಮ ಮೊಬೈಲ್‌ನಲ್ಲೇ ಉಳಿಯುತ್ತವೆ. ಯಾವುದೇ ಮಾಹಿತಿ ಇಂಟರ್ನೆಟ್‌ಗೆ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.</span>
+      </div>
+
+      <!-- Wizard Card (question area) -->
+      <div id="wizardCard" class="wizard-card" role="form" aria-label="Eligibility Wizard">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-3); margin-bottom: var(--space-4);">
+          <p class="wizard-question" id="wizardQuestion" style="margin-bottom: 0;">ಲೋಡ್ ಆಗುತ್ತಿದೆ...</p>
+          <button id="wizardVoiceBtn" class="speaker-btn" title="Listen Question / ಪ್ರಶ್ನೆ ಕೇಳಿ" aria-label="Listen Question">🔊</button>
+        </div>
+        <div id="wizardInputArea"></div>
+        <div id="wizardValidationError" class="wizard-validation-error" role="alert"></div>
+        <div class="wizard-nav">
+          <button id="wizardBackBtn" class="btn btn-secondary" style="display:none">← ಹಿಂದೆ</button>
+          <div style="flex:1"></div>
+          <button id="wizardNextBtn" class="btn btn-primary btn-large">ಮುಂದೆ →</button>
+        </div>
+      </div>
+
+      <!-- Results Section (hidden until wizard completes) -->
+      <div id="wizardResults" style="display:none;" aria-live="polite">
+        <div id="wizardResultsContent"></div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.about_title">ಗ್ರಾಮ ಕಲ್ಯಾಣ ಬಗ್ಗೆ</h3>
+          <p data-i18n="footer.about_text">ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ನಾಗರಿಕರಿಗೆ ಸರ್ಕಾರದ ಸೌಲಭ್ಯಗಳು ಪಾರದರ್ಶಕವಾಗಿ ತಲುಪುವಂತೆ ರೂಪಿಸಲಾದ ಸ್ವತಂತ್ರ ನಾಗರಿಕ ಮಾಹಿತಿ ತಾಣ.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.links_title">ಮುಖ್ಯ ಕೊಂಡಿಗಳು</h3>
+          <ul class="footer-links">
+            <li><a href="/index.html" data-i18n="nav.home">ಮುಖಪುಟ</a></li>
+            <li><a href="/schemes.html" data-i18n="nav.schemes">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</a></li>
+            <li><a href="/eligibility.html" data-i18n="nav.eligibility">ಅರ್ಹತಾ ಪರಿಶೀಲಕ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.gov_title">ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್‌ಗಳು</h3>
+          <ul class="footer-links">
+            <li><a href="https://sevasindhuservices.karnataka.gov.in" target="_blank" rel="noopener noreferrer">Seva Sindhu</a></li>
+            <li><a href="https://karnataka.gov.in" target="_blank" rel="noopener noreferrer">Karnataka.gov.in</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.privacy_note">ಗ್ರಾಮ ಕಲ್ಯಾಣವು ಬಳಕೆದಾರರ ಆಧಾರ್ ಅಥವಾ ಯಾವುದೇ ವೈಯಕ್ತಿಕ ರಹಸ್ಯ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ.</p>
+        <p style="margin-top:var(--space-2);" data-i18n="footer.copyright">© 2026 ಗ್ರಾಮ ಕಲ್ಯಾಣ (GramKalyan)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="/js/i18n.js"></script>
+  <script src="/js/config.js"></script>
+  <script src="/js/voice.js"></script>
+  <script src="/js/eligibility-engine.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/supabase-client.js"></script>
+  <script src="/js/notifications.js"></script>
+</body>
+</html>

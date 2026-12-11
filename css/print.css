@@ -1,0 +1,288 @@
+/**
+ * GramKalyan (ಗ್ರಾಮ ಕಲ್ಯಾಣ) — Print Stylesheet (TASK-2.5)
+ * Single-page A4 summary card for scheme details.
+ * Activated only via @media print or window.print().
+ */
+
+@media print {
+  /* ── Reset / page layout ───────────────────────────────────── */
+  @page {
+    size: A4 portrait;
+    margin: 15mm 15mm 15mm 15mm;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-family: 'Noto Sans Kannada', 'Noto Sans', Arial, sans-serif !important;
+    font-size: 11pt !important;
+    line-height: 1.5 !important;
+  }
+
+  /* ── Hide non-print elements ────────────────────────────────── */
+  .site-header,
+  .site-nav,
+  .site-footer,
+  .top-disclaimer,
+  .offline-banner,
+  .modal-overlay,
+  .search-container,
+  .back-link,
+  .btn,
+  button,
+  #ttsAudioBtn,
+  #shareWhatsappBtn,
+  #shareSmsBtn,
+  #printBtn,
+  #wizardPrintBtn,
+  #wizardVoiceBtn,
+  .speaker-btn,
+  .detail-share-row,
+  .checklist-checkbox,
+  .wizard-card,
+  .wizard-progress-track,
+  .wizard-progress-text,
+  .wizard-page-hero,
+  .wizard-privacy-note,
+  .results-restart-row,
+  .result-card-actions,
+  [aria-hidden="true"] {
+    display: none !important;
+  }
+
+  /* ── Show only print header ─────────────────────────────────── */
+  .print-header {
+    display: block !important;
+    text-align: center;
+    margin-bottom: 8mm;
+    padding-bottom: 4mm;
+    border-bottom: 2px solid #0b6e4f;
+  }
+
+  .print-header h1 {
+    font-size: 18pt;
+    color: #0b6e4f !important;
+    margin: 0 0 2mm 0;
+  }
+
+  .print-header p {
+    font-size: 9pt;
+    color: #555555;
+    margin: 0;
+  }
+
+  /* ── Main content ───────────────────────────────────────────── */
+  main,
+  #mainContent,
+  #detailContainer {
+    width: 100% !important;
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* ── Section headings ───────────────────────────────────────── */
+  .detail-section {
+    break-inside: avoid;
+    margin-bottom: 6mm;
+  }
+
+  .detail-section h2,
+  .section-heading-with-icon {
+    font-size: 12pt !important;
+    color: #0b6e4f !important;
+    border-bottom: 1px solid #0b6e4f;
+    padding-bottom: 1mm;
+    margin-bottom: 2mm;
+  }
+
+  /* ── Badges ─────────────────────────────────────────────────── */
+  .badge,
+  .badge-state,
+  .badge-gov {
+    border: 1px solid #666 !important;
+    padding: 0 2mm !important;
+    background: none !important;
+    color: #111 !important;
+    font-size: 8pt !important;
+  }
+
+  /* ── Document checklist ─────────────────────────────────────── */
+  .checklist-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 4mm;
+    margin-bottom: 2mm;
+    break-inside: avoid;
+  }
+
+  .checklist-item::before {
+    content: '[ ]';
+    font-size: 10pt;
+    flex-shrink: 0;
+  }
+
+  .checklist-item.checked::before,
+  .checklist-item:has(input:checked)::before {
+    content: '[✓]';
+  }
+
+  .doc-name {
+    font-weight: 600;
+  }
+
+  .doc-authority {
+    font-size: 9pt;
+    color: #555;
+  }
+
+  /* ── Timeline steps ─────────────────────────────────────────── */
+  .timeline-step {
+    display: flex;
+    gap: 3mm;
+    margin-bottom: 2mm;
+    break-inside: avoid;
+  }
+
+  .step-num-badge {
+    background: #0b6e4f !important;
+    color: #fff !important;
+    width: 6mm;
+    height: 6mm;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 9pt;
+    flex-shrink: 0;
+  }
+
+  /* ── Safety box ─────────────────────────────────────────────── */
+  .safety-box {
+    border: 2px solid #dc2626 !important;
+    padding: 3mm !important;
+    border-radius: 2mm;
+    margin-top: 4mm;
+    break-inside: avoid;
+  }
+
+  .safety-box-title {
+    font-weight: 700;
+    font-size: 10pt;
+    margin-bottom: 2mm;
+    color: #dc2626 !important;
+  }
+
+  /* ── Print footer note ──────────────────────────────────────── */
+  .print-only-footer {
+    display: block !important;
+    text-align: center;
+    font-size: 8pt;
+    color: #777;
+    margin-top: 6mm;
+    padding-top: 3mm;
+    border-top: 1px dashed #ccc;
+  }
+
+  /* ── Links (show URL inline) ────────────────────────────────── */
+  a[href]::after {
+    content: ' (' attr(href) ')';
+    font-size: 8pt;
+    color: #555;
+    word-break: break-all;
+  }
+  a.official-link::after,
+  a.btn::after {
+    display: none;
+  }
+
+  /* ── Suppress govBadge colors ───────────────────────────────── */
+  .hero,
+  .hero-title,
+  .hero-subtitle {
+    display: none !important;
+  }
+
+  /* ── Wizard Print Results Layout (TASK-2.5) ──────────────────── */
+  #wizardResults {
+    display: block !important;
+  }
+
+  .results-summary-banner {
+    background: none !important;
+    color: #111 !important;
+    border: 2px solid #0b6e4f !important;
+    border-radius: 2mm !important;
+    padding: 3mm !important;
+    margin-bottom: 4mm !important;
+  }
+
+  .results-summary-title {
+    font-size: 13pt !important;
+    color: #0b6e4f !important;
+    margin-bottom: 2mm !important;
+  }
+
+  .results-summary-note {
+    font-size: 8pt !important;
+    color: #555 !important;
+  }
+
+  .wizard-applicant-slip {
+    border: 1px solid #333 !important;
+    background: none !important;
+    padding: 3mm !important;
+    margin-bottom: 4mm !important;
+    break-inside: avoid;
+  }
+
+  .applicant-slip-header h4 {
+    font-size: 10pt !important;
+    color: #0b6e4f !important;
+  }
+
+  .applicant-slip-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 2mm !important;
+    font-size: 8.5pt !important;
+  }
+
+  .result-card {
+    border: 1px solid #ccc !important;
+    padding: 3mm !important;
+    margin-bottom: 3mm !important;
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+
+  .result-card--eligible {
+    border-left: 4px solid #0b6e4f !important;
+  }
+
+  .result-card--conditional {
+    border-left: 4px solid #f59e0b !important;
+  }
+
+  .result-card--ineligible {
+    border-left: 4px solid #dc2626 !important;
+  }
+
+  .result-card--unverified {
+    border-left: 4px solid #6b7280 !important;
+  }
+
+  .results-collapse {
+    display: block !important;
+  }
+}
+
+/* Always hidden — shown only when printing */
+.print-header        { display: none; }
+.print-only-footer   { display: none; }
