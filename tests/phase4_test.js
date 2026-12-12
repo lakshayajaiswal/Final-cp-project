@@ -179,7 +179,7 @@ assert(allPhase4KeysPresent, 'All Phase 4 translation keys present in js/i18n.js
 console.log('\n5. Checking Service Worker, Cloudflare CSP & Navigation Consistency...');
 const swContent = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
 assert(
-  swContent.includes('gramkalyan-shell-v7') || swContent.includes('gramkalyan-shell-v8') || swContent.includes('gramkalyan-shell-v9') || swContent.includes('gramkalyan-shell-v10') || swContent.includes('gramkalyan-shell-v11') || swContent.includes('gramkalyan-shell-v12') || swContent.includes('gramkalyan-shell-v13') || swContent.includes('gramkalyan-shell-v14') || swContent.includes('gramkalyan-shell-v15') || swContent.includes('gramkalyan-shell-v16'),
+  swContent.includes('gramkalyan-shell-v7') || swContent.includes('gramkalyan-shell-v8') || swContent.includes('gramkalyan-shell-v9') || swContent.includes('gramkalyan-shell-v10') || swContent.includes('gramkalyan-shell-v11') || swContent.includes('gramkalyan-shell-v12') || swContent.includes('gramkalyan-shell-v13') || swContent.includes('gramkalyan-shell-v14') || swContent.includes('gramkalyan-shell-v15') || swContent.includes('gramkalyan-shell-v16') || swContent.includes('gramkalyan-shell-v17'),
   'Service Worker bumped to gramkalyan-shell-v7 or higher'
 );
 assert(swContent.includes("'/profile.html'"), 'sw.js caches /profile.html');

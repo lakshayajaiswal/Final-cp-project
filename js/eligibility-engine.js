@@ -313,9 +313,12 @@ class EligibilityWizard {
     const stepData = WIZARD_STEPS[this.currentStep];
     if (!stepData) return;
     const total = WIZARD_STEPS.length;
-    const pct   = Math.round((this.currentStep / total) * 100);
+    const pct   = Math.round(((this.currentStep + 1) / total) * 100);
 
     const el = (id) => document.getElementById(id);
+
+    const progressTrackEl = el('wizardProgressTrack');
+    if (progressTrackEl) progressTrackEl.setAttribute('aria-valuenow', String(pct));
 
     const progressEl = el('wizardProgressBar');
     if (progressEl) progressEl.style.width = pct + '%';
@@ -487,6 +490,18 @@ class EligibilityWizard {
     const resultsSection = document.getElementById('wizardResults');
     if (wizardCard) wizardCard.style.display = 'none';
     if (resultsSection) resultsSection.style.display = 'block';
+
+    const progressTrackEl = document.getElementById('wizardProgressTrack');
+    if (progressTrackEl) progressTrackEl.setAttribute('aria-valuenow', '100');
+    const progressEl = document.getElementById('wizardProgressBar');
+    if (progressEl) progressEl.style.width = '100%';
+    const progressTextEl = document.getElementById('wizardProgressText');
+    if (progressTextEl) {
+      progressTextEl.textContent = this.lang === 'kn'
+        ? 'ಪೂರ್ಣಗೊಂಡಿದೆ (' + WIZARD_STEPS.length + ' / ' + WIZARD_STEPS.length + ')'
+        : 'Completed (' + WIZARD_STEPS.length + ' of ' + WIZARD_STEPS.length + ')';
+    }
+
     const buckets = evaluateAllSchemes(this.schemes, this.answers, this.lang);
     this._renderResults(buckets);
     window.scrollTo({ top: 0, behavior: 'smooth' });

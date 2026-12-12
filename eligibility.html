@@ -28,15 +28,22 @@
 
     /* Progress bar */
     .wizard-progress-track {
+      width: 100%;
+      max-width: 680px;
+      height: 12px;
       background: rgba(11, 110, 79, 0.14);
-      height: 10px;
       border-radius: 999px;
       margin-top: var(--space-4);
-      max-width: 680px;
       overflow: hidden;
+      display: flex;
+      align-items: stretch;
+      font-size: 0;
+      line-height: 0;
     }
     .wizard-progress-fill {
+      display: block;
       height: 100%;
+      width: 0%;
       background: var(--color-primary);
       border-radius: 999px;
       transition: width 0.3s ease;
@@ -263,8 +270,8 @@
     <div class="container">
       <h1 id="wizardHeroTitle" data-i18n="wizard.title">🎯 ಅರ್ಹತಾ ಪರಿಶೀಲಕ</h1>
       <p data-i18n="wizard.subtitle">ಕೆಲವು ಸರಳ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ — ನಿಮಗೆ ಯಾವ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು ಸಿಗಬಹುದು ಎಂದು ತಿಳಿಯಿರಿ.</p>
-      <div class="wizard-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="wizardProgressTrack">
-        <div class="wizard-progress-fill" id="wizardProgressBar" style="width:0%"></div>
+      <div class="wizard-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="11" id="wizardProgressTrack">
+        <div class="wizard-progress-fill" id="wizardProgressBar" style="width:11%"></div>
       </div>
       <p class="wizard-progress-text" id="wizardProgressText" data-i18n="wizard.step_initial">ಹಂತ 1 / 9</p>
     </div>
