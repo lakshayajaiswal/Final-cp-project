@@ -222,9 +222,19 @@ class EligibilityWizard {
   }
 
   async init() {
+    this.lang = (window.i18n ? window.i18n.getLang() : null) ||
+                localStorage.getItem('gk_lang') || 'kn';
+    this.renderCurrentStep();
+    this._bindNavButtons();
+
     window.addEventListener('languageChanged', () => {
       this.lang = window.i18n ? window.i18n.getLang() : this.lang;
-      this.renderCurrentStep();
+      const resultsSection = document.getElementById('wizardResults');
+      if (resultsSection && resultsSection.style.display !== 'none') {
+        this.showResults();
+      } else {
+        this.renderCurrentStep();
+      }
     });
     try {
       const resp = await fetch('/data/schemes.json');
@@ -233,7 +243,6 @@ class EligibilityWizard {
       console.warn('[EligibilityEngine] Could not load schemes.json:', e);
     }
     this.renderCurrentStep();
-    this._bindNavButtons();
   }
 
   _bindNavButtons() {
@@ -312,7 +321,17 @@ class EligibilityWizard {
     }
 
     const backBtn = el('wizardBackBtn');
-    if (backBtn) backBtn.style.display = this.currentStep === 0 ? 'none' : '';
+    if (backBtn) {
+      backBtn.style.display = this.currentStep === 0 ? 'none' : '';
+      backBtn.textContent = this.lang === 'kn' ? '← ಹಿಂದೆ' : '← Back';
+    }
+
+    const voiceBtn = el('wizardVoiceBtn');
+    if (voiceBtn) {
+      const voiceLabel = this.lang === 'kn' ? 'ಪ್ರಶ್ನೆ ಕೇಳಿ' : 'Listen Question';
+      voiceBtn.title = voiceLabel;
+      voiceBtn.setAttribute('aria-label', voiceLabel);
+    }
 
     const nextBtn = el('wizardNextBtn');
     if (nextBtn) nextBtn.textContent = this.lang === 'kn'
@@ -471,6 +490,13 @@ class EligibilityWizard {
           : 'This result is based only on your answers. Verify at a Grama One centre before submitting an official application.') +
       '</p></div>';
 
+    const getOptionLabel = (stepId, val) => {
+      if (val === undefined || val === null || val === '') return '—';
+      const step = WIZARD_STEPS.find(s => s.id === stepId);
+      const opt = step && step.options ? step.options.find(o => String(o.value) === String(val)) : null;
+      return opt ? (kn ? opt.label_kn : opt.label_en) : val;
+    };
+
     // Printable Applicant Demographic Slip (TASK-2.5)
     let answersSummaryHtml = '<div class="wizard-applicant-slip">' +
       '<div class="applicant-slip-header">' +
@@ -478,12 +504,12 @@ class EligibilityWizard {
       '<span class="slip-date">' + new Date().toLocaleDateString(kn ? 'kn-IN' : 'en-IN') + '</span>' +
       '</div>' +
       '<div class="applicant-slip-grid">' +
-      '<div><strong>' + (kn ? 'ಲಿಂಗ:' : 'Gender:') + '</strong> ' + (this.answers.gender || '—') + '</div>' +
+      '<div><strong>' + (kn ? 'ಲಿಂಗ:' : 'Gender:') + '</strong> ' + getOptionLabel('gender', this.answers.gender) + '</div>' +
       '<div><strong>' + (kn ? 'ವಯಸ್ಸು:' : 'Age:') + '</strong> ' + (this.answers.age ? this.answers.age + (kn ? ' ವರ್ಷ' : ' years') : '—') + '</div>' +
-      '<div><strong>' + (kn ? 'ಸಾಮಾಜಿಕ ವರ್ಗ:' : 'Category:') + '</strong> ' + (this.answers.caste_category || '—') + '</div>' +
-      '<div><strong>' + (kn ? 'ಪಡಿತರ ಚೀಟಿ:' : 'Ration Card:') + '</strong> ' + (this.answers.ration_card_type || '—') + '</div>' +
-      '<div><strong>' + (kn ? 'ವಾರ್ಷಿಕ ಆದಾಯ:' : 'Income:') + '</strong> ≤ ₹' + (this.answers.annual_income_inr ? this.answers.annual_income_inr.toLocaleString('en-IN') : '—') + '</div>' +
-      '<div><strong>' + (kn ? 'ಕೃಷಿ ಭೂಮಿ:' : 'Land:') + '</strong> ' + (this.answers.land_holding_acres !== undefined ? this.answers.land_holding_acres + (kn ? ' ಎಕರೆ' : ' acres') : '—') + '</div>' +
+      '<div><strong>' + (kn ? 'ಸಾಮಾಜಿಕ ವರ್ಗ:' : 'Category:') + '</strong> ' + getOptionLabel('caste_category', this.answers.caste_category) + '</div>' +
+      '<div><strong>' + (kn ? 'ಪಡಿತರ ಚೀಟಿ:' : 'Ration Card:') + '</strong> ' + getOptionLabel('ration_card_type', this.answers.ration_card_type) + '</div>' +
+      '<div><strong>' + (kn ? 'ವಾರ್ಷಿಕ ಆದಾಯ:' : 'Income:') + '</strong> ' + getOptionLabel('annual_income_inr', this.answers.annual_income_inr) + '</div>' +
+      '<div><strong>' + (kn ? 'ಕೃಷಿ ಭೂಮಿ:' : 'Land:') + '</strong> ' + getOptionLabel('land_holding_acres', this.answers.land_holding_acres) + '</div>' +
       '<div><strong>' + (kn ? 'ಪಿಂಚಣಿ ಪಡೆಯುತ್ತಿದ್ದೀರಾ:' : 'Existing Pension:') + '</strong> ' + (this.answers.receives_existing_pension === 'yes' ? (kn ? 'ಹೌದು' : 'Yes') : (kn ? 'ಇಲ್ಲ' : 'No')) + '</div>' +
       '<div><strong>' + (kn ? 'ಆದಾಯ ತೆರಿಗೆ:' : 'Income Tax:') + '</strong> ' + (this.answers.pays_income_tax === 'yes' ? (kn ? 'ಹೌದು' : 'Yes') : (kn ? 'ಇಲ್ಲ' : 'No')) + '</div>' +
       '</div>' +

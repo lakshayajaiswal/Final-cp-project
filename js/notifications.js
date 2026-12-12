@@ -120,6 +120,14 @@ class NotificationBellWidget {
       bellBtn.setAttribute('aria-label', bellLabel);
       bellBtn.setAttribute('title', bellLabel);
     }
+    const panel = document.getElementById('gkNotifPanel');
+    if (panel) {
+      panel.setAttribute('aria-label', lang === 'kn' ? 'ಅಧಿಸೂಚನೆಗಳ ಪಟ್ಟಿ' : 'Notifications List');
+    }
+    const closeBtn = document.getElementById('gkNotifCloseBtn');
+    if (closeBtn) {
+      closeBtn.setAttribute('aria-label', lang === 'kn' ? 'ಮುಚ್ಚಿ' : 'Close');
+    }
     if (settingsLink) {
       settingsLink.textContent = lang === 'kn' ? 'ಖಾತೆ & ಸೂಚನೆ ಸೆಟ್ಟಿಂಗ್ಸ್ →' : 'Profile & Alert Settings →';
     }

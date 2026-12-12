@@ -43,11 +43,12 @@ class SchemeDetailEngine {
     } catch (err) {
       console.error('[GramKalyan Detail] Failed to load scheme:', err);
       const container = document.getElementById('detailContainer');
+      const currentLang = window.i18n ? window.i18n.getLang() : 'kn';
       if (container) {
         container.innerHTML = `
           <div class="safety-box">
-            <p><strong>ಯೋಜನೆಯ ವಿವರ ಲಭ್ಯವಿಲ್ಲ / Scheme detail not available.</strong></p>
-            <p><a href="/schemes.html" class="btn btn-primary" style="margin-top: 1rem;">← ಎಲ್ಲಾ ಯೋಜನೆಗಳಿಗೆ ಹಿಂತಿರುಗಿ</a></p>
+            <p><strong>${currentLang === 'kn' ? 'ಯೋಜನೆಯ ವಿವರ ಲಭ್ಯವಿಲ್ಲ.' : 'Scheme detail not available.'}</strong></p>
+            <p><a href="/schemes.html" class="btn btn-primary" style="margin-top: 1rem;">${currentLang === 'kn' ? '← ಎಲ್ಲಾ ಯೋಜನೆಗಳಿಗೆ ಹಿಂತಿರುಗಿ' : '← Back to all schemes'}</a></p>
           </div>
         `;
       }
@@ -99,8 +100,8 @@ class SchemeDetailEngine {
     container.innerHTML = `
       <!-- Printable Header for A4 Print View -->
       <div class="print-header">
-        <h1>ಗ್ರಾಮ ಕಲ್ಯಾಣ — ${title}</h1>
-        <p>${deptName} | ಅಧಿಕೃತ ದಿನಾಂಕ: ${verificationDate}</p>
+        <h1>${currentLang === 'kn' ? 'ಗ್ರಾಮ ಕಲ್ಯಾಣ' : 'GramKalyan'} — ${title}</h1>
+        <p>${deptName} | ${currentLang === 'kn' ? 'ಅಧಿಕೃತ ದಿನಾಂಕ:' : 'Verified Date:'} ${verificationDate}</p>
       </div>
 
       <!-- Detail Header Card -->

@@ -66,11 +66,12 @@ class SchemeCatalog {
     } catch (err) {
       console.error('[GramKalyan Catalog] Failed to load schemes:', err);
       const container = document.getElementById('schemesContainer');
+      const currentLang = window.i18n ? window.i18n.getLang() : 'kn';
       if (container) {
         container.innerHTML = `
           <div class="safety-box" style="margin-top: 2rem;">
-            <p><strong>ಮಾಹಿತಿ ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ / Unable to load scheme data.</strong></p>
-            <p>ದಯವಿಟ್ಟು ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ ಅಥವಾ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.</p>
+            <p><strong>${currentLang === 'kn' ? 'ಮಾಹಿತಿ ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ.' : 'Unable to load scheme data.'}</strong></p>
+            <p>${currentLang === 'kn' ? 'ದಯವಿಟ್ಟು ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ ಅಥವಾ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.' : 'Please check your internet connection or try again.'}</p>
           </div>
         `;
       }

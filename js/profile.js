@@ -153,6 +153,13 @@ class ProfileController {
     const authDashboard = document.getElementById('authDashboard');
     const userEmailDisplay = document.getElementById('userEmailDisplay');
 
+    const submitBtn = document.getElementById('authSubmitBtn');
+    if (submitBtn) {
+      if (this.activeTab === 'signup') submitBtn.textContent = this.t('profile.signup_btn', 'Create Account');
+      else if (this.activeTab === 'forgot') submitBtn.textContent = this.t('profile.reset_btn', 'Send Password Reset Link');
+      else submitBtn.textContent = this.t('profile.login_btn', 'Sign In');
+    }
+
     if (isAuth && user) {
       if (unauthSection) unauthSection.style.display = 'none';
       if (authDashboard) authDashboard.style.display = 'block';

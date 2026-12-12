@@ -52,11 +52,12 @@ class CenterDirectoryEngine {
     } catch (err) {
       console.error('[GramKalyan Centers] Failed to load centers:', err);
       const container = document.getElementById('centersContainer');
+      const currentLang = window.i18n ? window.i18n.getLang() : 'kn';
       if (container) {
         container.innerHTML = `
           <div class="safety-box" style="grid-column: 1 / -1; margin-top: 1rem;">
-            <p><strong>ಸೇವಾ ಕೇಂದ್ರಗಳ ಮಾಹಿತಿ ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಿಲ್ಲ / Unable to load centers data.</strong></p>
-            <p>ದಯವಿಟ್ಟು ಆಫ್‌ಲೈನ್ ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ ಅಥವಾ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.</p>
+            <p><strong>${currentLang === 'kn' ? 'ಸೇವಾ ಕೇಂದ್ರಗಳ ಮಾಹಿತಿ ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಿಲ್ಲ.' : 'Unable to load service centers data.'}</strong></p>
+            <p>${currentLang === 'kn' ? 'ದಯವಿಟ್ಟು ಆಫ್‌ಲೈನ್ ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ ಅಥವಾ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.' : 'Please check your connection or try again.'}</p>
           </div>
         `;
       }

@@ -266,7 +266,7 @@
       <div class="wizard-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="wizardProgressTrack">
         <div class="wizard-progress-fill" id="wizardProgressBar" style="width:0%"></div>
       </div>
-      <p class="wizard-progress-text" id="wizardProgressText">ಹಂತ 1 / 9</p>
+      <p class="wizard-progress-text" id="wizardProgressText" data-i18n="wizard.step_initial">ಹಂತ 1 / 9</p>
     </div>
   </section>
 
@@ -282,15 +282,15 @@
       <!-- Wizard Card (question area) -->
       <div id="wizardCard" class="wizard-card" role="form" aria-label="Eligibility Wizard">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-3); margin-bottom: var(--space-4);">
-          <p class="wizard-question" id="wizardQuestion" style="margin-bottom: 0;">ಲೋಡ್ ಆಗುತ್ತಿದೆ...</p>
-          <button id="wizardVoiceBtn" class="speaker-btn" title="Listen Question / ಪ್ರಶ್ನೆ ಕೇಳಿ" aria-label="Listen Question">🔊</button>
+          <p class="wizard-question" id="wizardQuestion" style="margin-bottom: 0;" data-i18n="wizard.loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ...</p>
+          <button id="wizardVoiceBtn" class="speaker-btn" title="Listen Question" aria-label="Listen Question" data-i18n-aria="wizard.listen_aria">🔊</button>
         </div>
         <div id="wizardInputArea"></div>
         <div id="wizardValidationError" class="wizard-validation-error" role="alert"></div>
         <div class="wizard-nav">
-          <button id="wizardBackBtn" class="btn btn-secondary" style="display:none">← ಹಿಂದೆ</button>
+          <button id="wizardBackBtn" class="btn btn-secondary" style="display:none" data-i18n="wizard.back">← ಹಿಂದೆ</button>
           <div style="flex:1"></div>
-          <button id="wizardNextBtn" class="btn btn-primary btn-large">ಮುಂದೆ →</button>
+          <button id="wizardNextBtn" class="btn btn-primary btn-large" data-i18n="wizard.next">ಮುಂದೆ →</button>
         </div>
       </div>
 
