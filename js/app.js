@@ -125,34 +125,22 @@ function initInterstitialModal() {
 
 /**
  * Accessibility Controls
- * High Contrast and Font Resizing with localStorage persistence
+ * Font Resizing with localStorage persistence
  */
 function initAccessibilityControls() {
-  const contrastBtn = document.getElementById('toggleContrastBtn');
   const fontBtn = document.getElementById('toggleFontBtn');
 
-  // Load saved preferences
-  const savedContrast = localStorage.getItem('gk_contrast') === 'high';
-  const savedFontScale = localStorage.getItem('gk_font_scale') || 'normal';
+  // Ensure any previously saved contrast mode is cleared
+  document.body.classList.remove('theme-high-contrast');
+  localStorage.removeItem('gk_contrast');
 
-  if (savedContrast) {
-    document.body.classList.add('theme-high-contrast');
-    if (contrastBtn) contrastBtn.setAttribute('aria-pressed', 'true');
-  }
+  // Load saved font scale preference
+  const savedFontScale = localStorage.getItem('gk_font_scale') || 'normal';
 
   if (savedFontScale === 'large') {
     document.body.classList.add('text-large');
   } else if (savedFontScale === 'xlarge') {
     document.body.classList.add('text-xlarge');
-  }
-
-  // Contrast toggle click
-  if (contrastBtn) {
-    contrastBtn.addEventListener('click', () => {
-      const isHigh = document.body.classList.toggle('theme-high-contrast');
-      contrastBtn.setAttribute('aria-pressed', isHigh ? 'true' : 'false');
-      localStorage.setItem('gk_contrast', isHigh ? 'high' : 'normal');
-    });
   }
 
   // Font resize click cycle: normal -> large -> xlarge -> normal

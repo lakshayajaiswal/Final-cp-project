@@ -4,7 +4,7 @@
  * Guarantees zero-network offline functionality for rural low-connectivity areas.
  */
 
-const CACHE_NAME = 'gramkalyan-shell-v13';
+const CACHE_NAME = 'gramkalyan-shell-v14';
 
 const APP_SHELL_FILES = [
   '/',
