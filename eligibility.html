@@ -15,48 +15,48 @@
   <link rel="stylesheet" href="/css/print.css">
 
   <style>
-    /* ── Wizard-specific styles ──────────────────────────────── */
+    /* ── Wizard-specific styles (Aligned to Stitch Civic Green) ── */
     .wizard-page-hero {
-      background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
-      color: #ffffff;
-      padding: var(--space-8) 0 var(--space-6) 0;
-      text-align: center;
+      background: linear-gradient(135deg, #e5f4ec 0%, #f1f9f5 60%, #ffffff 100%);
+      border-bottom: 1px solid #cce3d7;
+      color: var(--color-text-main);
+      padding: clamp(1.5rem, 3vw, 2.5rem) 0;
+      text-align: left;
     }
-    .wizard-page-hero h1 { font-size: var(--font-size-2xl); margin-bottom: var(--space-2); }
-    .wizard-page-hero p  { font-size: var(--font-size-base); opacity: 0.9; }
+    .wizard-page-hero h1 { font-size: clamp(1.65rem, 2.8vw, 2.25rem); color: var(--color-primary-dark); margin-bottom: var(--space-2); }
+    .wizard-page-hero p  { font-size: var(--font-size-base); color: var(--color-text-muted); max-width: 68ch; }
 
     /* Progress bar */
     .wizard-progress-track {
-      background: rgba(255,255,255,0.3);
-      height: 8px;
-      border-radius: 4px;
+      background: rgba(11, 110, 79, 0.14);
+      height: 10px;
+      border-radius: 999px;
       margin-top: var(--space-4);
+      max-width: 680px;
       overflow: hidden;
     }
     .wizard-progress-fill {
       height: 100%;
-      background: #f59e0b;
-      border-radius: 4px;
+      background: var(--color-primary);
+      border-radius: 999px;
       transition: width 0.3s ease;
     }
     .wizard-progress-text {
       font-size: var(--font-size-sm);
-      opacity: 0.85;
+      font-weight: 700;
+      color: var(--color-primary-dark);
       margin-top: var(--space-2);
     }
 
     /* Card */
     .wizard-card {
       background: var(--color-surface);
+      border: 1.5px solid var(--color-border);
       border-radius: var(--radius-xl);
-      box-shadow: var(--shadow-lg);
+      box-shadow: var(--shadow-md);
       padding: var(--space-6);
-      margin-top: -var(--space-6);
-      max-width: 680px;
-      margin-left: auto;
-      margin-right: auto;
-      position: relative;
-      top: -32px;
+      max-width: 820px;
+      margin: var(--space-4) auto 0 auto;
     }
     .wizard-question {
       font-size: var(--font-size-xl);
@@ -207,7 +207,7 @@
     }
 
     @media (max-width: 480px) {
-      .wizard-card    { padding: var(--space-4); top: -16px; }
+      .wizard-card    { padding: var(--space-4); }
       .wizard-question{ font-size: var(--font-size-lg); }
       .wizard-yesno   { flex-direction: column; }
     }
@@ -272,11 +272,11 @@
   </section>
 
   <!-- Main -->
-  <main id="mainContent">
-    <div class="container" style="padding-top: var(--space-2); padding-bottom: var(--space-10);">
+  <main id="mainContent" class="main-content">
+    <div class="container">
 
       <!-- Privacy note -->
-      <div class="wizard-privacy-note" role="note">
+      <div class="wizard-privacy-note" style="max-width: 820px; margin: 0 auto var(--space-4) auto;" role="note">
         🔒 <span data-i18n="wizard.privacy_note">ನಿಮ್ಮ ಉತ್ತರಗಳು ನಿಮ್ಮ ಮೊಬೈಲ್‌ನಲ್ಲೇ ಉಳಿಯುತ್ತವೆ. ಯಾವುದೇ ಮಾಹಿತಿ ಇಂಟರ್ನೆಟ್‌ಗೆ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.</span>
       </div>
 
@@ -310,6 +310,9 @@
         <div>
           <h3 class="footer-heading" data-i18n="footer.about_title">ಗ್ರಾಮ ಕಲ್ಯಾಣ ಬಗ್ಗೆ</h3>
           <p data-i18n="footer.about_text">ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ನಾಗರಿಕರಿಗೆ ಸರ್ಕಾರದ ಸೌಲಭ್ಯಗಳು ಪಾರದರ್ಶಕವಾಗಿ ತಲುಪುವಂತೆ ರೂಪಿಸಲಾದ ಸ್ವತಂತ್ರ ನಾಗರಿಕ ಮಾಹಿತಿ ತಾಣ.</p>
+          <div class="footer-privacy-card" data-i18n="footer.privacy_note">
+            ಗ್ರಾಮ ಕಲ್ಯಾಣವು ಬಳಕೆದಾರರ ಆಧಾರ್ ಅಥವಾ ಯಾವುದೇ ವೈಯಕ್ತಿಕ ರಹಸ್ಯ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ. ಡಿಪಿಡಿಪಿ ಕಾಯ್ದೆ ೨೦೨೩ ರ ಅನ್ವಯ ರೂಪಿಸಲಾಗಿದೆ.
+          </div>
         </div>
         <div>
           <h3 class="footer-heading" data-i18n="footer.links_title">ಮುಖ್ಯ ಕೊಂಡಿಗಳು</h3>

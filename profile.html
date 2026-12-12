@@ -146,17 +146,19 @@
     </div>
   </nav>
 
+  <section class="page-hero-band">
+    <div class="container">
+      <h1 class="page-hero-title" data-i18n="profile.title">
+        ನಾಗರಿಕ ಖಾತೆ & ಸೆಟ್ಟಿಂಗ್ಸ್
+      </h1>
+      <p class="page-hero-subtitle" data-i18n="profile.subtitle">
+        ನಿಮ್ಮ ಉಳಿಸಿದ ಯೋಜನೆಗಳು, ದಾಖಲೆಗಳ ಪಟ್ಟಿ ಮತ್ತು ಅಧಿಸೂಚನೆಗಳ ನಿರ್ವಹಣೆ.
+      </p>
+    </div>
+  </section>
+
   <main id="mainContent" class="main-content">
-    <div class="container" style="max-width: 1080px;">
-      <!-- Page Header -->
-      <div style="margin-bottom: var(--space-6);">
-        <h1 style="color: var(--color-primary-dark); font-size: var(--font-size-2xl);" data-i18n="profile.title">
-          ನಾಗರಿಕ ಖಾತೆ & ಸೆಟ್ಟಿಂಗ್ಸ್
-        </h1>
-        <p style="color: var(--color-text-muted);" data-i18n="profile.subtitle">
-          ನಿಮ್ಮ ಉಳಿಸಿದ ಯೋಜನೆಗಳು, ದಾಖಲೆಗಳ ಪಟ್ಟಿ ಮತ್ತು ಅಧಿಸೂಚನೆಗಳ ನಿರ್ವಹಣೆ.
-        </p>
-      </div>
+    <div class="container" style="max-width: 1120px;">
 
       <!-- Auth State Alert / Status Message -->
       <div id="authAlert" style="display: none; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); margin-bottom: var(--space-4); font-size: var(--font-size-sm);" role="alert"></div>
@@ -218,71 +220,77 @@
           </button>
         </div>
 
-        <!-- Saved Schemes Section -->
-        <section class="profile-section-card" aria-labelledby="savedHeading">
-          <h2 id="savedHeading" style="font-size: var(--font-size-lg); color: var(--color-primary-dark); margin-bottom: var(--space-3);" data-i18n="profile.saved_schemes_heading">
-            ಉಳಿಸಿದ ಯೋಜನೆಗಳು (Saved Schemes)
-          </h2>
-          <div id="savedSchemesList">
-            <!-- Dynamically populated -->
+        <div class="profile-dashboard-grid">
+          <div>
+            <!-- Saved Schemes Section -->
+            <section class="profile-section-card" aria-labelledby="savedHeading">
+              <h2 id="savedHeading" style="font-size: var(--font-size-lg); color: var(--color-primary-dark); margin-bottom: var(--space-3);" data-i18n="profile.saved_schemes_heading">
+                ಉಳಿಸಿದ ಯೋಜನೆಗಳು (Saved Schemes)
+              </h2>
+              <div id="savedSchemesList">
+                <!-- Dynamically populated -->
+              </div>
+            </section>
+
+            <!-- Document Checklist Cloud Sync Notice -->
+            <section class="profile-section-card" aria-labelledby="checklistHeading">
+              <h2 id="checklistHeading" style="font-size: var(--font-size-lg); color: var(--color-primary-dark); margin-bottom: var(--space-2);" data-i18n="profile.checklist_sync_heading">
+                ದಾಖಲೆಗಳ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಸಿಂಕ್
+              </h2>
+              <p style="font-size: var(--font-size-sm); color: var(--color-text-muted); margin-bottom: var(--space-3);" data-i18n="profile.checklist_synced">
+                ನಿಮ್ಮ ಮೊಬೈಲ್‌ನ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಯಶಸ್ವಿಯಾಗಿ ಕ್ಲೌಡ್‌ನೊಂದಿಗೆ ಸಿಂಕ್ ಆಗಿದೆ.
+              </p>
+              <div id="syncedChecklistBadges" style="display: flex; flex-wrap: wrap; gap: var(--space-2);">
+                <!-- Populated dynamically -->
+              </div>
+            </section>
           </div>
-        </section>
 
-        <!-- Document Checklist Cloud Sync Notice -->
-        <section class="profile-section-card" aria-labelledby="checklistHeading">
-          <h2 id="checklistHeading" style="font-size: var(--font-size-lg); color: var(--color-primary-dark); margin-bottom: var(--space-2);" data-i18n="profile.checklist_sync_heading">
-            ದಾಖಲೆಗಳ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಸಿಂಕ್
-          </h2>
-          <p style="font-size: var(--font-size-sm); color: var(--color-text-muted); margin-bottom: var(--space-3);" data-i18n="profile.checklist_synced">
-            ನಿಮ್ಮ ಮೊಬೈಲ್‌ನ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಯಶಸ್ವಿಯಾಗಿ ಕ್ಲೌಡ್‌ನೊಂದಿಗೆ ಸಿಂಕ್ ಆಗಿದೆ.
-          </p>
-          <div id="syncedChecklistBadges" style="display: flex; flex-wrap: wrap; gap: var(--space-2);">
-            <!-- Populated dynamically -->
+          <div>
+            <!-- Notification Preferences -->
+            <section class="profile-section-card" aria-labelledby="notifHeading">
+              <h2 id="notifHeading" style="font-size: var(--font-size-lg); color: var(--color-primary-dark); margin-bottom: var(--space-3);" data-i18n="profile.notifications_heading">
+                ಅಧಿಸೂಚನೆಗಳ ಆಯ್ಕೆ (Notification Preferences)
+              </h2>
+              <form id="preferencesForm">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="prefInSite" checked />
+                  <span data-i18n="profile.notify_in_site">ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ನೆನಪಿಸುವ ಸೂಚನೆಗಳು (In-Site Reminders)</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" id="prefEmail" />
+                  <span data-i18n="profile.notify_email">ಅರ್ಜಿ ಕೊನೆ ದಿನಾಂಕಗಳ ಇಮೇಲ್ ಎಚ್ಚರಿಕೆ (Email Deadlines)</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" id="prefPush" />
+                  <span data-i18n="profile.notify_push">ಮೊಬೈಲ್ ಪುಶ್ ಅಧಿಸೂಚನೆಗಳು (Web Push)</span>
+                </label>
+                <div style="display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-4);">
+                  <button type="submit" class="btn btn-primary" data-i18n="profile.save_prefs_btn">
+                    ಆಯ್ಕೆಗಳನ್ನು ಉಳಿಸಿ
+                  </button>
+                  <button type="button" id="enablePushBtn" class="btn btn-outline" data-i18n="profile.enable_push_btn">
+                    🔔 ಪುಶ್ ಅಧಿಸೂಚನೆ ಸಕ್ರಿಯಗೊಳಿಸಿ
+                  </button>
+                </div>
+                <p id="pushStatusText" style="margin-top: var(--space-2); font-size: var(--font-size-xs); color: var(--color-text-muted);"></p>
+              </form>
+            </section>
+
+            <!-- Danger Zone: DPDP Act One-Click Account Deletion -->
+            <section class="profile-section-card danger-card" aria-labelledby="dangerHeading">
+              <h2 id="dangerHeading" style="font-size: var(--font-size-base); color: #dc2626; margin-bottom: var(--space-2);" data-i18n="profile.danger_zone">
+                ಖಾತೆ ನಿರ್ವಹಣೆ (DPDP ಕಾಯ್ದೆ 2023)
+              </h2>
+              <p style="font-size: var(--font-size-xs); color: #7f1d1d; margin-bottom: var(--space-4);" data-i18n="profile.danger_text">
+                ನಿಮ್ಮ ಗೌಪ್ಯತೆಯ ಹಕ್ಕು: ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ನಿಮ್ಮ ಖಾತೆ ಮತ್ತು ಎಲ್ಲಾ ಸಂಬಂಧಿತ ಡೇಟಾವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಅಳಿಸಬಹುದು.
+              </p>
+              <button id="deleteAccountBtn" class="btn" style="background-color: #dc2626; color: #ffffff; min-height: 48px;" data-i18n="profile.delete_account_btn">
+                ಖಾತೆ ಮತ್ತು ಎಲ್ಲಾ ಡೇಟಾ ಅಳಿಸಿ (Delete Account)
+              </button>
+            </section>
           </div>
-        </section>
-
-        <!-- Notification Preferences -->
-        <section class="profile-section-card" aria-labelledby="notifHeading">
-          <h2 id="notifHeading" style="font-size: var(--font-size-lg); color: var(--color-primary-dark); margin-bottom: var(--space-3);" data-i18n="profile.notifications_heading">
-            ಅಧಿಸೂಚನೆಗಳ ಆಯ್ಕೆ (Notification Preferences)
-          </h2>
-          <form id="preferencesForm">
-            <label class="checkbox-label">
-              <input type="checkbox" id="prefInSite" checked />
-              <span data-i18n="profile.notify_in_site">ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ನೆನಪಿಸುವ ಸೂಚನೆಗಳು (In-Site Reminders)</span>
-            </label>
-            <label class="checkbox-label">
-              <input type="checkbox" id="prefEmail" />
-              <span data-i18n="profile.notify_email">ಅರ್ಜಿ ಕೊನೆ ದಿನಾಂಕಗಳ ಇಮೇಲ್ ಎಚ್ಚರಿಕೆ (Email Deadlines)</span>
-            </label>
-            <label class="checkbox-label">
-              <input type="checkbox" id="prefPush" />
-              <span data-i18n="profile.notify_push">ಮೊಬೈಲ್ ಪುಶ್ ಅಧಿಸೂಚನೆಗಳು (Web Push)</span>
-            </label>
-            <div style="display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-4);">
-              <button type="submit" class="btn btn-primary" data-i18n="profile.save_prefs_btn">
-                ಆಯ್ಕೆಗಳನ್ನು ಉಳಿಸಿ
-              </button>
-              <button type="button" id="enablePushBtn" class="btn btn-outline" data-i18n="profile.enable_push_btn">
-                🔔 ಪುಶ್ ಅಧಿಸೂಚನೆ ಸಕ್ರಿಯಗೊಳಿಸಿ
-              </button>
-            </div>
-            <p id="pushStatusText" style="margin-top: var(--space-2); font-size: var(--font-size-xs); color: var(--color-text-muted);"></p>
-          </form>
-        </section>
-
-        <!-- Danger Zone: DPDP Act One-Click Account Deletion -->
-        <section class="profile-section-card danger-card" aria-labelledby="dangerHeading">
-          <h2 id="dangerHeading" style="font-size: var(--font-size-base); color: #dc2626; margin-bottom: var(--space-2);" data-i18n="profile.danger_zone">
-            ಖಾತೆ ನಿರ್ವಹಣೆ (DPDP ಕಾಯ್ದೆ 2023)
-          </h2>
-          <p style="font-size: var(--font-size-xs); color: #7f1d1d; margin-bottom: var(--space-4);" data-i18n="profile.danger_text">
-            ನಿಮ್ಮ ಗೌಪ್ಯತೆಯ ಹಕ್ಕು: ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ನಿಮ್ಮ ಖಾತೆ ಮತ್ತು ಎಲ್ಲಾ ಸಂಬಂಧಿತ ಡೇಟಾವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಅಳಿಸಬಹುದು.
-          </p>
-          <button id="deleteAccountBtn" class="btn" style="background-color: #dc2626; color: #ffffff; min-height: 48px;" data-i18n="profile.delete_account_btn">
-            ಖಾತೆ ಮತ್ತು ಎಲ್ಲಾ ಡೇಟಾ ಅಳಿಸಿ (Delete Account)
-          </button>
-        </section>
+        </div>
       </div>
 
       <!-- Cloud Backend Connection Status (Live Supabase vs Local Demo) -->
@@ -369,9 +377,9 @@
           <p data-i18n="footer.about_text">
             ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ನಾಗರಿಕರಿಗೆ ಸರ್ಕಾರದ ಸೌಲಭ್ಯಗಳು ಪಾರದರ್ಶಕವಾಗಿ ತಲುಪುವಂತೆ ಮಾಡಲು ರೂಪಿಸಲಾದ ಸ್ವತಂತ್ರ ನಾಗರಿಕ ಮಾಹಿತಿ ತಾಣ.
           </p>
-          <p style="margin-top: 1rem; color: #94a3b8;" data-i18n="footer.privacy_note">
-            ಗ್ರಾಮ ಕಲ್ಯಾಣವು ಬಳಕೆದಾರರ ಆಧಾರ್ ಅಥವಾ ಯಾವುದೇ ವೈಯಕ್ತಿಕ ರಹಸ್ಯ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ. ಡಿಪಿಡಿಪಿ ಕಾಯ್ದೆ 2023 ರ ಅನ್ವಯ ರೂಪಿಸಲಾಗಿದೆ.
-          </p>
+          <div class="footer-privacy-card" data-i18n="footer.privacy_note">
+            ಗ್ರಾಮ ಕಲ್ಯಾಣವು ಬಳಕೆದಾರರ ಆಧಾರ್ ಅಥವಾ ಯಾವುದೇ ವೈಯಕ್ತಿಕ ರಹಸ್ಯ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ. ಡಿಪಿಡಿಪಿ ಕಾಯ್ದೆ ೨೦೨೩ ರ ಅನ್ವಯ ರೂಪಿಸಲಾಗಿದೆ.
+          </div>
         </div>
 
         <div>

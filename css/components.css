@@ -5,10 +5,10 @@
 
 /* Top Official Disclosure Banner */
 .top-disclaimer {
-  background-color: #fef3c7;
-  color: #78350f;
-  border-bottom: 1px solid #fde68a;
-  padding: var(--space-2) var(--space-4);
+  background-color: #edf2ef;
+  color: #314039;
+  border-bottom: 1px solid #d7e2dd;
+  padding: 6px var(--space-4);
   font-size: var(--font-size-xs);
   text-align: center;
   font-weight: 500;
@@ -29,15 +29,14 @@
   display: block;
 }
 
-/* Site Header */
+/* Site Header — Clean White Civic Bar */
 .site-header {
   background-color: var(--color-surface);
-  border-bottom: 2px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
   padding: var(--space-3) 0;
   position: sticky;
   top: 0;
   z-index: 100;
-  box-shadow: var(--shadow-sm);
 }
 
 .header-container {
@@ -59,19 +58,23 @@
 .brand-icon {
   width: 44px;
   height: 44px;
-  background-color: var(--color-primary-light);
-  border: 2px solid var(--color-primary);
+  background-color: var(--color-primary);
+  border: 2px solid var(--color-primary-dark);
   border-radius: var(--radius-md);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(11, 110, 79, 0.2);
 }
 
 .brand-icon svg {
-  width: 28px;
-  height: 28px;
-  fill: var(--color-primary);
+  width: 26px;
+  height: 26px;
+}
+
+.brand-icon svg path {
+  fill: #ffffff;
 }
 
 .brand-titles {
@@ -105,10 +108,10 @@
   justify-content: center;
   min-height: var(--touch-target-min);
   padding: var(--space-2) var(--space-4);
-  background-color: var(--color-surface-raised);
+  background-color: #ffffff;
   color: var(--color-text-main);
-  border: 2px solid var(--color-border);
-  border-radius: var(--radius-full);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
   font-size: var(--font-size-sm);
   font-weight: 700;
   cursor: pointer;
@@ -130,21 +133,28 @@
 .a11y-btn {
   min-height: var(--touch-target-min);
   min-width: var(--touch-target-min);
-  padding: var(--space-2);
-  background-color: var(--color-surface-raised);
-  border: 2px solid var(--color-border);
+  padding: var(--space-2) var(--space-3);
+  background-color: #ffffff;
+  border: 1.5px solid var(--color-border);
   border-radius: var(--radius-md);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   font-weight: 700;
+  color: var(--color-text-main);
+  transition: all 0.15s ease;
 }
 
-/* Navigation Bar */
+.a11y-btn:hover {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-light);
+}
+
+/* Navigation Bar — Stitch Clean White Secondary Nav with Active Underline */
 .site-nav {
-  background-color: var(--color-primary-dark);
-  color: var(--color-text-inverse);
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
   padding: 0;
 }
 
@@ -154,9 +164,16 @@
   overflow-x: auto;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
+  gap: var(--space-1);
 }
 .nav-list::-webkit-scrollbar {
   display: none;
+}
+
+@media (min-width: 960px) {
+  .nav-list li:last-child {
+    margin-left: auto;
+  }
 }
 
 .nav-link {
@@ -164,19 +181,46 @@
   align-items: center;
   min-height: var(--touch-target-min);
   padding: var(--space-2) var(--space-4);
-  color: var(--color-text-inverse);
+  color: var(--color-text-muted);
   text-decoration: none;
   font-weight: 600;
   font-size: var(--font-size-sm);
   white-space: nowrap;
-  border-bottom: 4px solid transparent;
-  transition: background-color 0.15s ease;
+  border-bottom: 3px solid transparent;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
 }
 
-.nav-link:hover,
+.nav-link:hover {
+  color: var(--color-primary-dark);
+  background-color: var(--color-primary-light);
+}
+
 .nav-link.active {
-  background-color: rgba(255, 255, 255, 0.12);
-  border-bottom-color: var(--color-accent);
+  color: var(--color-primary-dark);
+  font-weight: 800;
+  border-bottom-color: var(--color-primary);
+}
+
+/* Sub-Page Shared Mint Hero Header Band */
+.page-hero-band {
+  background: linear-gradient(135deg, #e5f4ec 0%, #f1f9f5 60%, #ffffff 100%);
+  border-bottom: 1px solid #cce3d7;
+  padding: clamp(1.5rem, 3vw, 2.5rem) 0;
+}
+
+.page-hero-title {
+  color: var(--color-primary-dark);
+  font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+  font-weight: 800;
+  margin-bottom: var(--space-2);
+  letter-spacing: -0.02em;
+}
+
+.page-hero-subtitle {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-base);
+  max-width: 68ch;
+  margin: 0;
 }
 
 /* Hero Section — Full-Width Split Civic Layout */
@@ -496,62 +540,70 @@
   }
 }
 
-/* Individual Scheme Card */
+/* Individual Scheme Card — Stitch Crisp Modular Card */
 .scheme-card {
   background-color: var(--color-surface);
-  border: 2px solid var(--color-border);
+  border: 1.5px solid var(--color-border);
   border-radius: var(--radius-lg);
   padding: var(--space-5);
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  transition: border-color 0.2s, box-shadow 0.2s;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
   position: relative;
 }
 
 .scheme-card:hover {
   border-color: var(--color-primary);
   box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
 }
 
 .card-header {
   margin-bottom: var(--space-3);
 }
 
+.card-top-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
 .badges-row {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-2);
-  margin-bottom: var(--space-2);
 }
 
 .badge {
   display: inline-flex;
   align-items: center;
   gap: var(--space-1);
-  padding: var(--space-1) var(--space-3);
-  font-size: var(--font-size-xs);
+  padding: 4px 10px;
+  font-size: 0.78rem;
   font-weight: 700;
   border-radius: var(--radius-full);
 }
 
 .badge-state {
-  background-color: #fef3c7;
-  color: #92400e;
-  border: 1px solid #fcd34d;
+  background-color: #dff5ea;
+  color: #075a3e;
+  border: 1px solid #bce8d1;
 }
 
 .badge-central {
-  background-color: #e0e7ff;
-  color: #3730a3;
-  border: 1px solid #c7d2fe;
+  background-color: #e6ebff;
+  color: #294393;
+  border: 1px solid #c7d4ff;
 }
 
 .badge-verified {
-  background-color: var(--color-success-light);
-  color: var(--color-success);
-  border: 1px solid #86efac;
+  background-color: #f3f7f5;
+  color: #2b453a;
+  border: 1px solid #d5e3dc;
 }
 
 .badge-draft {
@@ -562,29 +614,39 @@
 
 .scheme-card-title {
   font-size: var(--font-size-xl);
-  color: var(--color-primary-dark);
-  margin-bottom: var(--space-1);
+  color: var(--color-text-main);
+  margin-bottom: 4px;
 }
 
 .scheme-dept-name {
   font-size: var(--font-size-xs);
   color: var(--color-text-muted);
   font-weight: 600;
-  margin-bottom: var(--space-3);
+  margin-bottom: 0;
 }
 
 .benefit-highlight-box {
   background-color: var(--color-primary-light);
-  border: 1px solid var(--color-primary-border);
+  border: 1px solid #c7e7d7;
   border-radius: var(--radius-md);
-  padding: var(--space-3);
+  padding: var(--space-3) var(--space-4);
   margin-bottom: var(--space-4);
+}
+
+.benefit-box-kicker {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-primary-dark);
+  margin-bottom: 4px;
 }
 
 .benefit-amount {
   font-size: var(--font-size-lg);
   font-weight: 800;
-  color: var(--color-primary-dark);
+  color: var(--color-text-main);
 }
 
 .card-summary {
@@ -594,13 +656,105 @@
   flex-grow: 1;
 }
 
+.card-verified-row {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-3);
+  font-variant-numeric: tabular-nums;
+}
+
 .card-footer {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr;
   gap: var(--space-2);
   margin-top: auto;
   padding-top: var(--space-3);
   border-top: 1px solid var(--color-border-subtle);
+}
+
+@media (min-width: 420px) {
+  .card-footer {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.card-action-btn {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--font-size-sm);
+}
+
+/* Rural Citizen Quick Services Band (Stitch Tinted Full-Bleed Band) */
+.services-band {
+  background-color: #edf2ef;
+  border-top: 1px solid #d7e2dd;
+  padding: clamp(2rem, 4vw, 3.5rem) 0;
+  margin-top: var(--space-10);
+}
+
+.service-feature-card {
+  background-color: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.service-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+
+.service-icon-box--green { background-color: #dff5ea; color: #0b6e4f; }
+.service-icon-box--amber { background-color: #ffedd5; color: #b45309; }
+.service-icon-box--indigo { background-color: #e6ebff; color: #294393; }
+
+/* Helplines Band for Centers Page */
+.helplines-band {
+  background-color: #edf2ef;
+  border-top: 1px solid #d7e2dd;
+  padding: clamp(2rem, 4vw, 3.5rem) 0;
+  margin-top: var(--space-8);
+}
+
+/* Scheme Detail Two-Column Desktop Layout */
+.detail-layout-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .detail-layout-grid {
+    grid-template-columns: minmax(0, 1.45fr) minmax(300px, 0.85fr);
+  }
+  .detail-sidebar {
+    position: sticky;
+    top: 96px;
+  }
+}
+
+/* Profile Desktop Dashboard Two-Column Grid */
+.profile-dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+@media (min-width: 900px) {
+  .profile-dashboard-grid {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 /* Button System */
@@ -834,12 +988,12 @@
   }
 }
 
-/* Footer */
+/* Footer — Clean Light Civic Surface matching Stitch Preview */
 .site-footer {
-  background-color: #0f172a;
-  color: #cbd5e1;
+  background-color: #edf2ef;
+  color: var(--color-text-muted);
   padding: var(--space-10) 0 var(--space-6) 0;
-  border-top: 4px solid var(--color-primary);
+  border-top: 1px solid #d5e0db;
   font-size: var(--font-size-sm);
 }
 
@@ -852,15 +1006,26 @@
 
 @media (min-width: 768px) {
   .footer-grid {
-    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-columns: 1.8fr 1fr 1fr;
   }
 }
 
 .footer-heading {
-  color: #ffffff;
+  color: var(--color-text-main);
   font-size: var(--font-size-base);
   margin-bottom: var(--space-3);
-  font-weight: 700;
+  font-weight: 800;
+}
+
+.footer-privacy-card {
+  margin-top: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  background-color: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  line-height: 1.5;
 }
 
 .footer-links {
@@ -872,18 +1037,20 @@
 }
 
 .footer-links a {
-  color: #94a3b8;
+  color: var(--color-text-muted);
   text-decoration: none;
+  font-weight: 600;
 }
 .footer-links a:hover {
-  color: #ffffff;
+  color: var(--color-primary-dark);
+  text-decoration: underline;
 }
 
 .footer-bottom {
-  border-top: 1px solid #334155;
+  border-top: 1px solid #d5e0db;
   padding-top: var(--space-6);
   text-align: center;
-  color: #94a3b8;
+  color: var(--color-text-muted);
   font-size: var(--font-size-xs);
 }
 

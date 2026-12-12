@@ -327,9 +327,9 @@ class SchemeCatalog {
       return `
         <article class="scheme-card" data-slug="${scheme.slug}">
           <div class="card-header">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-2);">
+            <div class="card-top-meta">
               <div class="badges-row">
-                <span class="badge ${govtBadgeClass}">🏛️ ${govtBadgeText}</span>
+                <span class="badge ${govtBadgeClass}">${govtBadgeText}</span>
                 <span class="badge ${statusBadgeClass}">✓ ${statusBadgeText}</span>
               </div>
               <button
@@ -347,23 +347,23 @@ class SchemeCatalog {
           </div>
 
           <div class="benefit-highlight-box">
-            <span class="form-label" style="display:block; margin-bottom: 4px;">${window.i18n ? window.i18n.t('card.benefit_label') : 'Benefit:'}</span>
+            <span class="benefit-box-kicker">${window.i18n ? window.i18n.t('card.benefit_label') : 'Benefit:'}</span>
             <div class="benefit-amount">${benefitDesc}</div>
           </div>
 
           <p class="card-summary">${summary}</p>
 
-          <div style="font-size: var(--font-size-xs); color: var(--color-text-muted); margin-bottom: 1rem;">
-            📅 ${verificationPrefix} <strong>${verificationDate}</strong>
+          <div class="card-verified-row">
+            <span>📅 ${verificationPrefix} <strong>${verificationDate}</strong></span>
           </div>
 
           <div class="card-footer">
-            <a href="/scheme-detail.html?slug=${scheme.slug}" class="btn btn-primary btn-full">
-              ${viewDetailText} →
+            <a href="/scheme-detail.html?slug=${scheme.slug}" class="btn btn-outline card-action-btn">
+              ${viewDetailText}
             </a>
             ${officialPortalUrl ? `
-              <a href="${officialPortalUrl}" class="btn btn-secondary btn-full official-link" data-external-portal="${officialPortalUrl}">
-                🌐 ${applyPortalText}
+              <a href="${officialPortalUrl}" class="btn btn-primary card-action-btn official-link" data-external-portal="${officialPortalUrl}">
+                ${applyPortalText} ↗
               </a>
             ` : ''}
           </div>

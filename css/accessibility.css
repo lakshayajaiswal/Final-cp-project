@@ -29,16 +29,36 @@ body.theme-high-contrast .top-disclaimer {
 }
 
 body.theme-high-contrast .site-header,
-body.theme-high-contrast .site-nav {
+body.theme-high-contrast .site-nav,
+body.theme-high-contrast .page-hero-band,
+body.theme-high-contrast .services-band,
+body.theme-high-contrast .helplines-band,
+body.theme-high-contrast .site-footer {
+  background: #000000;
   background-color: #000000;
+  color: #ffffff;
   border-color: #ffffff;
 }
 
+body.theme-high-contrast .nav-link,
+body.theme-high-contrast .footer-links a {
+  color: #ffffff;
+}
+
+body.theme-high-contrast .nav-link.active {
+  color: #facc15;
+  border-bottom-color: #facc15;
+}
+
 body.theme-high-contrast .scheme-card,
+body.theme-high-contrast .service-feature-card,
+body.theme-high-contrast .footer-privacy-card,
 body.theme-high-contrast .detail-section,
 body.theme-high-contrast .detail-header-card,
 body.theme-high-contrast .search-bar,
 body.theme-high-contrast .chip-btn,
+body.theme-high-contrast .a11y-btn,
+body.theme-high-contrast .lang-toggle-btn,
 body.theme-high-contrast .btn-secondary {
   background-color: #0a0a0a;
   border: 2px solid #ffffff;

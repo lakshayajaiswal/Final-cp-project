@@ -147,126 +147,132 @@ class SchemeDetailEngine {
         </div>
       </header>
 
-      <!-- Key Benefits Section -->
-      <section class="detail-section">
-        <h2 class="section-heading-with-icon">
-          💰 ${currentLang === 'kn' ? 'ದೊರೆಯುವ ಆರ್ಥಿಕ & ಇತರೆ ಸೌಲಭ್ಯಗಳು' : 'Entitled Welfare Benefits'}
-        </h2>
-        <div class="benefit-highlight-box" style="margin-bottom: var(--space-4);">
-          <div class="benefit-amount">${benefitDesc}</div>
-        </div>
-        <p style="font-size: var(--font-size-base);">${summary}</p>
-      </section>
+      <div class="detail-layout-grid">
+        <div class="detail-main">
+          <!-- Key Benefits Section -->
+          <section class="detail-section">
+            <h2 class="section-heading-with-icon">
+              💰 ${currentLang === 'kn' ? 'ದೊರೆಯುವ ಆರ್ಥಿಕ & ಇತರೆ ಸೌಲಭ್ಯಗಳು' : 'Entitled Welfare Benefits'}
+            </h2>
+            <div class="benefit-highlight-box" style="margin-bottom: var(--space-4);">
+              <div class="benefit-amount">${benefitDesc}</div>
+            </div>
+            <p style="font-size: var(--font-size-base);">${summary}</p>
+          </section>
 
-      <!-- Eligibility Criteria Section -->
-      <section class="detail-section">
-        <h2 class="section-heading-with-icon">
-          📋 ${currentLang === 'kn' ? 'ಯಾರು ಅರ್ಹರು? (ಅರ್ಹತಾ ಮಾನದಂಡಗಳು)' : 'Eligibility Criteria'}
-        </h2>
+          <!-- Eligibility Criteria Section -->
+          <section class="detail-section">
+            <h2 class="section-heading-with-icon">
+              📋 ${currentLang === 'kn' ? 'ಯಾರು ಅರ್ಹರು? (ಅರ್ಹತಾ ಮಾನದಂಡಗಳು)' : 'Eligibility Criteria'}
+            </h2>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-3); margin-bottom: var(--space-5);">
-          <div style="background: var(--color-surface-raised); padding: var(--space-3); border-radius: var(--radius-md); border-left: 4px solid var(--color-primary);">
-            <strong>${currentLang === 'kn' ? 'ಕನಿಷ್ಠ ವಯಸ್ಸು:' : 'Min Age:'}</strong>
-            <div>${s.eligibility?.min_age ? s.eligibility.min_age + (currentLang === 'kn' ? ' ವರ್ಷ' : ' years') : (currentLang === 'kn' ? 'ನಿರ್ದಿಷ್ಟ ಮಿತಿ ಇಲ್ಲ' : 'No specific limit')}</div>
-          </div>
-          <div style="background: var(--color-surface-raised); padding: var(--space-3); border-radius: var(--radius-md); border-left: 4px solid var(--color-primary);">
-            <strong>${currentLang === 'kn' ? 'ಲಿಂಗ:' : 'Gender:'}</strong>
-            <div>${s.eligibility?.gender === 'female' ? (currentLang === 'kn' ? 'ಮಹಿಳೆಯರು ಮಾತ್ರ' : 'Female only') : (currentLang === 'kn' ? 'ಎಲ್ಲರಿಗೂ ಅನ್ವಯ' : 'All Genders')}</div>
-          </div>
-          <div style="background: var(--color-surface-raised); padding: var(--space-3); border-radius: var(--radius-md); border-left: 4px solid var(--color-primary);">
-            <strong>${currentLang === 'kn' ? 'ಪಡಿತರ ಚೀಟಿ:' : 'Ration Card:'}</strong>
-            <div>${s.eligibility?.ration_card_types?.join(', ') || 'Any'}</div>
-          </div>
-          <div style="background: var(--color-surface-raised); padding: var(--space-3); border-radius: var(--radius-md); border-left: 4px solid var(--color-primary);">
-            <strong>${currentLang === 'kn' ? 'ಗರಿಷ್ಠ ಆದಾಯ:' : 'Max Annual Income:'}</strong>
-            <div>${s.eligibility?.max_annual_income_inr ? '₹' + s.eligibility.max_annual_income_inr.toLocaleString('en-IN') : (currentLang === 'kn' ? 'ಆದಾಯ ಮಿತಿ ನಿಗದಿಪಡಿಸಿಲ್ಲ' : 'No specified ceiling')}</div>
-          </div>
-        </div>
-
-        <h3 style="margin-top: var(--space-4);">${currentLang === 'kn' ? 'ಕಡ್ಡಾಯ ಷರತ್ತುಗಳು:' : 'Mandatory Conditions:'}</h3>
-        <ul style="padding-left: 1.5rem; margin-bottom: var(--space-4);">
-          ${(currentLang === 'kn' ? s.eligibility?.required_conditions_kn : s.eligibility?.required_conditions_en)?.map(c => `<li style="margin-bottom: 6px;">${c}</li>`).join('') || ''}
-        </ul>
-
-        <h3 style="color: var(--color-danger); margin-top: var(--space-4);">${currentLang === 'kn' ? 'ಯಾರು ಅರ್ಹರಲ್ಲ (ಹೊರತುಪಡಿಸುವಿಕೆ):' : 'Exclusions (Who is NOT eligible):'}</h3>
-        <ul style="padding-left: 1.5rem; color: #7f1d1d;">
-          ${(currentLang === 'kn' ? s.eligibility?.exclusions_kn : s.eligibility?.exclusions_en)?.map(e => `<li style="margin-bottom: 6px;">${e}</li>`).join('') || ''}
-        </ul>
-      </section>
-
-      <!-- Document Checklist with LocalStorage Persistence -->
-      <section class="detail-section">
-        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-4);">
-          <h2 class="section-heading-with-icon" style="margin-bottom: 0; border: none;">
-            📄 ${currentLang === 'kn' ? 'ಅಗತ್ಯ ದಾಖಲೆಗಳ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ' : 'Required Document Checklist'}
-          </h2>
-          <div style="background: var(--color-primary-light); padding: var(--space-2) var(--space-4); border-radius: var(--radius-full); font-weight: 700; color: var(--color-primary-dark);">
-            ${currentLang === 'kn' ? 'ಸಿದ್ಧತೆ:' : 'Readiness:'} <span id="readinessScore">${readinessPercent}%</span>
-          </div>
-        </div>
-
-        <p style="font-size: var(--font-size-sm); color: var(--color-text-muted); margin-bottom: var(--space-4);">
-          ${currentLang === 'kn'
-            ? 'ನಿಮ್ಮಲ್ಲಿರುವ ದಾಖಲೆಗಳನ್ನು ಗುರುತು ಮಾಡಿ. ಇದು ನಿಮ್ಮ ಮೊಬೈಲ್‌ನಲ್ಲೇ ಸುರಕ್ಷಿತವಾಗಿ ಉಳಿಯುತ್ತದೆ.'
-            : 'Check the documents you have ready. State is saved on your device.'}
-        </p>
-
-        <div id="mandatoryAlertContainer" style="margin-bottom: var(--space-4);"></div>
-
-        <div id="checklistItemsList">
-          ${docs.map(doc => {
-            const docName = currentLang === 'kn' ? doc.name_kn : doc.name_en;
-            const authority = currentLang === 'kn' ? doc.issuing_authority_kn : doc.issuing_authority_en;
-            const isChecked = this.checklistManager ? this.checklistManager.isChecked(doc.code) : false;
-
-            return `
-              <div class="checklist-item">
-                <input type="checkbox" id="doc_${doc.code}" class="checklist-checkbox" data-doc-code="${doc.code}" ${isChecked ? 'checked' : ''} />
-                <div class="checklist-details">
-                  <label for="doc_${doc.code}" class="doc-name" style="cursor: pointer;">
-                    ${docName}
-                    ${doc.is_mandatory ? `<span class="badge badge-state" style="margin-left: 8px;">${currentLang === 'kn' ? 'ಕಡ್ಡಾಯ' : 'Mandatory'}</span>` : ''}
-                  </label>
-                  <div class="doc-authority">🏛️ ${authority}</div>
-                </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-3); margin-bottom: var(--space-5);">
+              <div style="background: var(--color-surface-raised); padding: var(--space-3); border-radius: var(--radius-md); border-left: 4px solid var(--color-primary);">
+                <strong>${currentLang === 'kn' ? 'ಕನಿಷ್ಠ ವಯಸ್ಸು:' : 'Min Age:'}</strong>
+                <div>${s.eligibility?.min_age ? s.eligibility.min_age + (currentLang === 'kn' ? ' ವರ್ಷ' : ' years') : (currentLang === 'kn' ? 'ನಿರ್ದಿಷ್ಟ ಮಿತಿ ಇಲ್ಲ' : 'No specific limit')}</div>
               </div>
-            `;
-          }).join('')}
-        </div>
-      </section>
-
-      <!-- Step-by-Step Application Process Roadmap -->
-      <section class="detail-section">
-        <h2 class="section-heading-with-icon">
-          🚶 ${currentLang === 'kn' ? 'ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಹಂತ-ಹಂತದ ವಿಧಾನ' : 'Step-by-Step Application Roadmap'}
-        </h2>
-        <div style="margin-top: var(--space-4);">
-          ${(currentLang === 'kn' ? s.application_process?.steps_kn : s.application_process?.steps_en)?.map((step, idx) => `
-            <div class="timeline-step">
-              <div class="step-num-badge">${idx + 1}</div>
-              <div style="padding-top: 4px; font-size: var(--font-size-base);">
-                ${step}
+              <div style="background: var(--color-surface-raised); padding: var(--space-3); border-radius: var(--radius-md); border-left: 4px solid var(--color-primary);">
+                <strong>${currentLang === 'kn' ? 'ಲಿಂಗ:' : 'Gender:'}</strong>
+                <div>${s.eligibility?.gender === 'female' ? (currentLang === 'kn' ? 'ಮಹಿಳೆಯರು ಮಾತ್ರ' : 'Female only') : (currentLang === 'kn' ? 'ಎಲ್ಲರಿಗೂ ಅನ್ವಯ' : 'All Genders')}</div>
+              </div>
+              <div style="background: var(--color-surface-raised); padding: var(--space-3); border-radius: var(--radius-md); border-left: 4px solid var(--color-primary);">
+                <strong>${currentLang === 'kn' ? 'ಪಡಿತರ ಚೀಟಿ:' : 'Ration Card:'}</strong>
+                <div>${s.eligibility?.ration_card_types?.join(', ') || 'Any'}</div>
+              </div>
+              <div style="background: var(--color-surface-raised); padding: var(--space-3); border-radius: var(--radius-md); border-left: 4px solid var(--color-primary);">
+                <strong>${currentLang === 'kn' ? 'ಗರಿಷ್ಠ ಆದಾಯ:' : 'Max Annual Income:'}</strong>
+                <div>${s.eligibility?.max_annual_income_inr ? '₹' + s.eligibility.max_annual_income_inr.toLocaleString('en-IN') : (currentLang === 'kn' ? 'ಆದಾಯ ಮಿತಿ ನಿಗದಿಪಡಿಸಿಲ್ಲ' : 'No specified ceiling')}</div>
               </div>
             </div>
-          `).join('') || ''}
-        </div>
-      </section>
 
-      <!-- Scam Prevention & Anti-Bribery Safety Box -->
-      <aside class="safety-box">
-        <div class="safety-box-title">
-          🛡️ ${currentLang === 'kn' ? 'ಶುಲ್ಕ ವಿವರ ಮತ್ತು ವಂಚನೆ ತಡೆ ಜಾಗೃತಿ' : 'Statutory Fee & Scam Prevention Advisory'}
+            <h3 style="margin-top: var(--space-4);">${currentLang === 'kn' ? 'ಕಡ್ಡಾಯ ಷರತ್ತುಗಳು:' : 'Mandatory Conditions:'}</h3>
+            <ul style="padding-left: 1.5rem; margin-bottom: var(--space-4);">
+              ${(currentLang === 'kn' ? s.eligibility?.required_conditions_kn : s.eligibility?.required_conditions_en)?.map(c => `<li style="margin-bottom: 6px;">${c}</li>`).join('') || ''}
+            </ul>
+
+            <h3 style="color: var(--color-danger); margin-top: var(--space-4);">${currentLang === 'kn' ? 'ಯಾರು ಅರ್ಹರಲ್ಲ (ಹೊರತುಪಡಿಸುವಿಕೆ):' : 'Exclusions (Who is NOT eligible):'}</h3>
+            <ul style="padding-left: 1.5rem; color: #7f1d1d;">
+              ${(currentLang === 'kn' ? s.eligibility?.exclusions_kn : s.eligibility?.exclusions_en)?.map(e => `<li style="margin-bottom: 6px;">${e}</li>`).join('') || ''}
+            </ul>
+          </section>
+
+          <!-- Step-by-Step Application Process Roadmap -->
+          <section class="detail-section">
+            <h2 class="section-heading-with-icon">
+              🚶 ${currentLang === 'kn' ? 'ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಹಂತ-ಹಂತದ ವಿಧಾನ' : 'Step-by-Step Application Roadmap'}
+            </h2>
+            <div style="margin-top: var(--space-4);">
+              ${(currentLang === 'kn' ? s.application_process?.steps_kn : s.application_process?.steps_en)?.map((step, idx) => `
+                <div class="timeline-step">
+                  <div class="step-num-badge">${idx + 1}</div>
+                  <div style="padding-top: 4px; font-size: var(--font-size-base);">
+                    ${step}
+                  </div>
+                </div>
+              `).join('') || ''}
+            </div>
+          </section>
         </div>
-        <p style="margin-bottom: var(--space-3);">
-          <strong>${currentLang === 'kn' ? 'ಅಧಿಕೃತ ಶುಲ್ಕ:' : 'Statutory Fee:'}</strong> ${feeText}
-        </p>
-        <p style="margin-bottom: var(--space-3); color: #92400e;">
-          ⚠️ <strong>${currentLang === 'kn' ? 'ಎಚ್ಚರಿಕೆ:' : 'Warning:'}</strong>
-          ${currentLang === 'kn'
-            ? 'ಯಾವುದೇ ಮಧ್ಯವರ್ತಿಗಳಿಗೆ (ಬ್ರೋಕರ್) ಲಂಚ ಅಥವಾ ಹೆಚ್ಚುವರಿ ಹಣ ನೀಡಬೇಡಿ. ಸೇವಾ ಸಿಂಧು ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರಗಳಲ್ಲಿ ಕಂಪ್ಯೂಟರ್ ರಸೀದಿ ಮಾತ್ರ ಸ್ವೀಕರಿಸಿ. ಬ್ಯಾಂಕ್ ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ ಒಟಿಪಿ ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ!'
-            : 'Never pay bribes or unauthorized commission to intermediaries. Pay fees only against computer-generated receipts at official counters. Never share bank passwords or OTPs!'}
-        </p>
-      </aside>
+
+        <aside class="detail-sidebar">
+          <!-- Document Checklist with LocalStorage Persistence -->
+          <section class="detail-section">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-4);">
+              <h2 class="section-heading-with-icon" style="margin-bottom: 0; border: none; font-size: var(--font-size-lg);">
+                📄 ${currentLang === 'kn' ? 'ದಾಖಲೆಗಳ ಪಟ್ಟಿ' : 'Document Checklist'}
+              </h2>
+              <div style="background: var(--color-primary-light); padding: var(--space-1) var(--space-3); border-radius: var(--radius-full); font-weight: 700; font-size: var(--font-size-sm); color: var(--color-primary-dark);">
+                ${currentLang === 'kn' ? 'ಸಿದ್ಧತೆ:' : 'Readiness:'} <span id="readinessScore">${readinessPercent}%</span>
+              </div>
+            </div>
+
+            <p style="font-size: var(--font-size-xs); color: var(--color-text-muted); margin-bottom: var(--space-4);">
+              ${currentLang === 'kn'
+                ? 'ನಿಮ್ಮಲ್ಲಿರುವ ದಾಖಲೆಗಳನ್ನು ಗುರುತು ಮಾಡಿ. ಇದು ನಿಮ್ಮ ಮೊಬೈಲ್‌ನಲ್ಲೇ ಉಳಿಯುತ್ತದೆ.'
+                : 'Check the documents you have ready. Saved on your device.'}
+            </p>
+
+            <div id="mandatoryAlertContainer" style="margin-bottom: var(--space-4);"></div>
+
+            <div id="checklistItemsList">
+              ${docs.map(doc => {
+                const docName = currentLang === 'kn' ? doc.name_kn : doc.name_en;
+                const authority = currentLang === 'kn' ? doc.issuing_authority_kn : doc.issuing_authority_en;
+                const isChecked = this.checklistManager ? this.checklistManager.isChecked(doc.code) : false;
+
+                return `
+                  <div class="checklist-item">
+                    <input type="checkbox" id="doc_${doc.code}" class="checklist-checkbox" data-doc-code="${doc.code}" ${isChecked ? 'checked' : ''} />
+                    <div class="checklist-details">
+                      <label for="doc_${doc.code}" class="doc-name" style="cursor: pointer;">
+                        ${docName}
+                        ${doc.is_mandatory ? `<span class="badge badge-state" style="margin-left: 8px;">${currentLang === 'kn' ? 'ಕಡ್ಡಾಯ' : 'Mandatory'}</span>` : ''}
+                      </label>
+                      <div class="doc-authority">🏛️ ${authority}</div>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </section>
+
+          <!-- Scam Prevention & Anti-Bribery Safety Box -->
+          <aside class="safety-box">
+            <div class="safety-box-title">
+              🛡️ ${currentLang === 'kn' ? 'ಶುಲ್ಕ ವಿವರ ಮತ್ತು ವಂಚನೆ ತಡೆ ಜಾಗೃತಿ' : 'Statutory Fee & Scam Prevention Advisory'}
+            </div>
+            <p style="margin-bottom: var(--space-3);">
+              <strong>${currentLang === 'kn' ? 'ಅಧಿಕೃತ ಶುಲ್ಕ:' : 'Statutory Fee:'}</strong> ${feeText}
+            </p>
+            <p style="margin-bottom: 0; color: #92400e; font-size: var(--font-size-sm);">
+              ⚠️ <strong>${currentLang === 'kn' ? 'ಎಚ್ಚರಿಕೆ:' : 'Warning:'}</strong>
+              ${currentLang === 'kn'
+                ? 'ಯಾವುದೇ ಮಧ್ಯವರ್ತಿಗಳಿಗೆ (ಬ್ರೋಕರ್) ಲಂಚ ಅಥವಾ ಹೆಚ್ಚುವರಿ ಹಣ ನೀಡಬೇಡಿ. ಸೇವಾ ಸಿಂಧು ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರಗಳಲ್ಲಿ ಕಂಪ್ಯೂಟರ್ ರಸೀದಿ ಮಾತ್ರ ಸ್ವೀಕರಿಸಿ. ಬ್ಯಾಂಕ್ ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ ಒಟಿಪಿ ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ!'
+                : 'Never pay bribes or unauthorized commission to intermediaries. Pay fees only against computer-generated receipts at official counters. Never share bank passwords or OTPs!'}
+            </p>
+          </aside>
+        </aside>
+      </div>
     `;
 
     this.attachDetailListeners();
