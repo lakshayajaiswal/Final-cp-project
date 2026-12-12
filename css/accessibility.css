@@ -57,12 +57,19 @@ body.theme-high-contrast .detail-section,
 body.theme-high-contrast .detail-header-card,
 body.theme-high-contrast .search-bar,
 body.theme-high-contrast .chip-btn,
+body.theme-high-contrast .govt-toggle-group,
+body.theme-high-contrast .govt-filter-btn,
 body.theme-high-contrast .a11y-btn,
 body.theme-high-contrast .lang-toggle-btn,
 body.theme-high-contrast .btn-secondary {
   background-color: #0a0a0a;
   border: 2px solid #ffffff;
   color: #ffffff;
+}
+
+body.theme-high-contrast .govt-filter-btn.active {
+  background-color: #facc15;
+  color: #000000;
 }
 
 body.theme-high-contrast .btn-primary {

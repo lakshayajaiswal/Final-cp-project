@@ -9,6 +9,7 @@ class SchemeCatalog {
     this.schemes = [];
     this.filteredSchemes = [];
     this.savedSlugs = new Set();
+    this.activeGovt = 'all';
     this.activeSector = 'all';
     this.activeDepartment = 'all';
     this.searchQuery = '';
@@ -59,6 +60,8 @@ class SchemeCatalog {
       if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
       this.schemes = await response.json();
       this.filteredSchemes = [...this.schemes];
+      const countEl = document.getElementById('heroSchemeCount');
+      if (countEl) countEl.textContent = String(this.schemes.length);
       this.populateDepartmentFilter();
     } catch (err) {
       console.error('[GramKalyan Catalog] Failed to load schemes:', err);
@@ -124,6 +127,21 @@ class SchemeCatalog {
         }
       });
     }
+
+    // Government toggle listener (All / Central Govt / Karnataka State)
+    const govtBtns = document.querySelectorAll('.govt-filter-btn[data-govt]');
+    govtBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        govtBtns.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
+        this.activeGovt = btn.getAttribute('data-govt') || 'all';
+        this.applyFilters();
+      });
+    });
 
     // Sector chips listener
     const chipBtns = document.querySelectorAll('.chip-btn[data-sector]');
@@ -217,19 +235,37 @@ class SchemeCatalog {
 
   applyFilters() {
     this.filteredSchemes = this.schemes.filter(scheme => {
+      // 0. Government sponsor match
+      let matchesGovt = true;
+      if (this.activeGovt === 'central_govt') {
+        matchesGovt = scheme.sponsoring_government === 'central_govt' || scheme.sponsoring_government === 'centrally_sponsored';
+      } else if (this.activeGovt === 'karnataka_state') {
+        matchesGovt = scheme.sponsoring_government === 'karnataka_state' || scheme.sponsoring_government === 'centrally_sponsored';
+      }
+
       // 1. Sector match
       let matchesSector = true;
       if (this.activeSector !== 'all') {
         const dept = (scheme.department && scheme.department.code) || '';
+        const benefitType = (scheme.benefits && scheme.benefits.type) || '';
         switch (this.activeSector) {
           case 'agri':
             matchesSector = dept === 'AGRI';
             break;
           case 'pension':
-            matchesSector = dept === 'REV' || scheme.benefits.type === 'pension';
+            matchesSector = dept === 'REV' || benefitType === 'pension';
             break;
           case 'women':
-            matchesSector = dept === 'WCD' || scheme.slug === 'shakti-scheme';
+            matchesSector = dept === 'WCD' || scheme.slug === 'shakti-scheme' || scheme.slug === 'udyogini-karnataka';
+            break;
+          case 'housing':
+            matchesSector = dept === 'HOUSING';
+            break;
+          case 'employment':
+            matchesSector = dept === 'MSME' || dept === 'RDPR';
+            break;
+          case 'social':
+            matchesSector = dept === 'SWD' || scheme.slug === 'karnataka-disability-pension' || scheme.slug === 'nsap-pension';
             break;
           case 'energy':
             matchesSector = dept === 'ENERGY';
@@ -238,7 +274,7 @@ class SchemeCatalog {
             matchesSector = dept === 'FCS';
             break;
           case 'youth':
-            matchesSector = dept === 'SKILL' || dept === 'SWD';
+            matchesSector = dept === 'SKILL' || dept === 'EDU' || scheme.slug === 'post-matric-scholarship';
             break;
           case 'transport':
             matchesSector = dept === 'TRANS';
@@ -271,7 +307,7 @@ class SchemeCatalog {
         matchesSearch = fullSearchString.includes(this.searchQuery);
       }
 
-      return matchesSector && matchesDept && matchesSearch;
+      return matchesGovt && matchesSector && matchesDept && matchesSearch;
     });
 
     this.render();
@@ -301,10 +337,13 @@ class SchemeCatalog {
 
       // Government Badge
       const isKarnataka = scheme.sponsoring_government === 'karnataka_state';
+      const isJoint = scheme.sponsoring_government === 'centrally_sponsored';
       const govtBadgeClass = isKarnataka ? 'badge-state' : 'badge-central';
       const govtBadgeText = window.i18n
-        ? (isKarnataka ? window.i18n.t('badge.karnataka') : window.i18n.t('badge.central'))
-        : (isKarnataka ? 'Karnataka State' : 'Central Govt');
+        ? (isKarnataka
+            ? window.i18n.t('badge.karnataka')
+            : (isJoint ? window.i18n.t('badge.centrally_sponsored') : window.i18n.t('badge.central')))
+        : (isKarnataka ? 'Karnataka State' : (isJoint ? 'Centrally Sponsored' : 'Central Govt'));
 
       // Status Badge
       const isVerified = scheme.status === 'published' || scheme.governance?.verification_date;

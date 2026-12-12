@@ -105,23 +105,33 @@
       <section class="filter-section" aria-label="Filters">
         <div class="filter-bar-header">
           <h2 class="filter-title" data-i18n="filter.category_heading">ವರ್ಗ ಮತ್ತು ಇಲಾಖೆಯ ಪ್ರಕಾರ ಹುಡುಕಿ</h2>
-          <div class="select-wrapper">
-            <label for="deptSelect" class="form-label" data-i18n="filter.dept_short">ಇಲಾಖೆ:</label>
-            <select id="deptSelect" class="form-select">
-              <option value="all" data-i18n="filter.dept_all">ಎಲ್ಲಾ ಇಲಾಖೆಗಳು</option>
-            </select>
+          <div class="filter-controls-right">
+            <div class="govt-toggle-group" role="group" aria-label="Filter by Government">
+              <button type="button" class="govt-filter-btn active" data-govt="all" aria-pressed="true" data-i18n="filter.govt_all">ಎಲ್ಲಾ ಸರ್ಕಾರಗಳು</button>
+              <button type="button" class="govt-filter-btn" data-govt="central_govt" aria-pressed="false" data-i18n="filter.govt_central">ಕೇಂದ್ರ ಸರ್ಕಾರ</button>
+              <button type="button" class="govt-filter-btn" data-govt="karnataka_state" aria-pressed="false" data-i18n="filter.govt_state">ಕರ್ನಾಟಕ ರಾಜ್ಯ</button>
+            </div>
+            <div class="select-wrapper">
+              <label for="deptSelect" class="form-label" data-i18n="filter.dept_short">ಇಲಾಖೆ:</label>
+              <select id="deptSelect" class="form-select">
+                <option value="all" data-i18n="filter.dept_all">ಎಲ್ಲಾ ಇಲಾಖೆಗಳು</option>
+              </select>
+            </div>
           </div>
         </div>
         <div class="chips-wrapper">
           <button class="chip-btn active" data-sector="all" data-i18n="filter.all">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</button>
           <button class="chip-btn" data-sector="agri" data-i18n="filter.agri">ಕೃಷಿ & ರೈತರು</button>
           <button class="chip-btn" data-sector="pension" data-i18n="filter.pension">ಪಿಂಚಣಿ & ವೃದ್ಧಾಪ್ಯ</button>
-          <button class="chip-btn" data-sector="women" data-i18n="filter.women">ಮಹಿಳಾ ಕಲ್ಯಾಣ</button>
-          <button class="chip-btn" data-sector="energy" data-i18n="filter.energy">ವಿದ್ಯುತ್ & ಇಂಧನ</button>
+          <button class="chip-btn" data-sector="women" data-i18n="filter.women">ಮಹಿಳಾ & ಮಕ್ಕಳ ಕಲ್ಯಾಣ</button>
+          <button class="chip-btn" data-sector="housing" data-i18n="filter.housing">ವಸತಿ & ನೈರ್ಮಲ್ಯ</button>
+          <button class="chip-btn" data-sector="employment" data-i18n="filter.employment">ಉದ್ಯೋಗ, ಕುಶಲಕರ್ಮಿ & ಸಾಲ</button>
+          <button class="chip-btn" data-sector="social" data-i18n="filter.social">ಸಮಾಜ ಕಲ್ಯಾಣ & ದಿವ್ಯಾಂಗ</button>
+          <button class="chip-btn" data-sector="energy" data-i18n="filter.energy">ವಿದ್ಯುತ್ & ಅನಿಲ</button>
           <button class="chip-btn" data-sector="food" data-i18n="filter.food">ಆಹಾರ & ಪಡಿತರ</button>
           <button class="chip-btn" data-sector="youth" data-i18n="filter.youth">ಯುವಜನ & ಶಿಕ್ಷಣ</button>
           <button class="chip-btn" data-sector="transport" data-i18n="filter.transport">ಸಾರಿಗೆ</button>
-          <button class="chip-btn" data-sector="health" data-i18n="filter.health">ಆರೋಗ್ಯ</button>
+          <button class="chip-btn" data-sector="health" data-i18n="filter.health">ಆರೋಗ್ಯ & ವಿಮೆ</button>
         </div>
       </section>
 

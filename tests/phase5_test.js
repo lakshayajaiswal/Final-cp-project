@@ -195,7 +195,7 @@ const engine = new Engine();
 engine.schemes = schemesData;
 engine.evaluate();
 
-assert(engine.lastBuckets && (engine.lastBuckets.eligible.length + engine.lastBuckets.conditional.length + engine.lastBuckets.unverified.length) === schemesData.length, `FacilitatorEngine evaluated all ${schemesData.length} schemes deterministically`);
+assert(engine.lastBuckets && engine.lastBuckets.eligible.length > 0 && engine.lastBuckets.ineligible.length > 0 && (engine.lastBuckets.eligible.length + engine.lastBuckets.conditional.length + engine.lastBuckets.ineligible.length + engine.lastBuckets.unverified.length) === schemesData.length, `FacilitatorEngine evaluated all ${schemesData.length} schemes deterministically across all 4 buckets`);
 
 // Combined docs deduplication test across up to 3 schemes
 const firstThreeSlugs = schemesData.slice(0, 3).map(s => s.slug);
@@ -226,7 +226,7 @@ assert(chatWidgetSrc.includes("e.key === 'Escape'"), 'chat-assistant.js supports
 // -----------------------------------------------------------------
 console.log('\n5. Checking Service Worker v8, CSS, i18n, config.toml & HTML pages...');
 const swSrc = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
-assert(swSrc.includes("gramkalyan-shell-v8") || swSrc.includes("gramkalyan-shell-v9") || swSrc.includes("gramkalyan-shell-v10") || swSrc.includes("gramkalyan-shell-v11"), 'Service Worker bumped to gramkalyan-shell-v8 or higher');
+assert(swSrc.includes("gramkalyan-shell-v8") || swSrc.includes("gramkalyan-shell-v9") || swSrc.includes("gramkalyan-shell-v10") || swSrc.includes("gramkalyan-shell-v11") || swSrc.includes("gramkalyan-shell-v12"), 'Service Worker bumped to gramkalyan-shell-v8 or higher');
 assert(swSrc.includes("'/facilitator.html'") && swSrc.includes("'/js/facilitator.js'") && swSrc.includes("'/js/chat-assistant.js'"), 'Service Worker caches facilitator.html, js/facilitator.js, and js/chat-assistant.js');
 
 const configTomlSrc = fs.readFileSync(path.join(ROOT, 'supabase', 'config.toml'), 'utf8');
@@ -259,6 +259,14 @@ const htmlPages = ['index.html', 'schemes.html', 'scheme-detail.html', 'eligibil
 htmlPages.forEach(page => {
   const html = fs.readFileSync(path.join(ROOT, page), 'utf8');
   assert(html.includes('href="/facilitator.html"') && html.includes('src="/js/chat-assistant.js"'), `${page} includes Facilitator Mode nav link and chat-assistant.js`);
+});
+
+// Multi-Government & Multi-Sector Catalog Expansion Coverage
+const centralSchemes = schemesData.filter(s => s.sponsoring_government === 'central_govt');
+const stateSchemes = schemesData.filter(s => s.sponsoring_government === 'karnataka_state');
+assert(schemesData.length >= 30 && centralSchemes.length >= 15 && stateSchemes.length >= 15, `Expanded catalog has ${schemesData.length} schemes (${centralSchemes.length} central, ${stateSchemes.length} state)`);
+['AGRI', 'WCD', 'HOUSING', 'MSME', 'RDPR', 'EDU', 'SWD', 'HEALTH', 'ENERGY'].forEach(dept => {
+  assert(schemesData.some(s => s.department?.code === dept), `Catalog covers department/sector ${dept}`);
 });
 
 console.log('\n====================================================');

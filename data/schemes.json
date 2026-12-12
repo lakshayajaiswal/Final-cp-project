@@ -32,10 +32,22 @@
       "max_age": null,
       "gender": "female",
       "max_annual_income_inr": null,
-      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
-      "occupation_types": ["all"],
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
       "land_holding_max_acres": null,
-      "ration_card_types": ["BPL", "AAY", "APL"],
+      "ration_card_types": [
+        "BPL",
+        "AAY",
+        "APL"
+      ],
       "required_conditions_en": [
         "Must be a permanent resident of Karnataka.",
         "Must be listed as the female head of the family in the Ration Card (AAY/BPL/APL).",
@@ -175,10 +187,21 @@
       "max_age": null,
       "gender": "all",
       "max_annual_income_inr": 20000,
-      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
-      "occupation_types": ["all"],
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
       "land_holding_max_acres": null,
-      "ration_card_types": ["BPL", "AAY"],
+      "ration_card_types": [
+        "BPL",
+        "AAY"
+      ],
       "required_conditions_en": [
         "Applicant must be 65 years of age or older.",
         "Combined annual income of applicant and spouse must not exceed ₹20,000.",
@@ -316,10 +339,22 @@
       "max_age": null,
       "gender": "all",
       "max_annual_income_inr": null,
-      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
-      "occupation_types": ["farmer"],
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "farmer"
+      ],
       "land_holding_max_acres": null,
-      "ration_card_types": ["BPL", "AAY", "APL"],
+      "ration_card_types": [
+        "BPL",
+        "AAY",
+        "APL"
+      ],
       "required_conditions_en": [
         "Farmer must own agricultural land in Karnataka.",
         "Must be cultivating notified millets (Siridhanya: Ragi, Foxtail, Little, Kodo, Barnyard, Proso millet).",
@@ -457,10 +492,22 @@
       "max_age": null,
       "gender": "all",
       "max_annual_income_inr": null,
-      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
-      "occupation_types": ["all"],
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
       "land_holding_max_acres": null,
-      "ration_card_types": ["BPL", "AAY", "APL"],
+      "ration_card_types": [
+        "BPL",
+        "AAY",
+        "APL"
+      ],
       "required_conditions_en": [
         "Residential electricity connection located in Karnataka.",
         "Applicable to owners or tenants residing in domestic household.",
@@ -578,10 +625,21 @@
       "max_age": null,
       "gender": "all",
       "max_annual_income_inr": null,
-      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
-      "occupation_types": ["all"],
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
       "land_holding_max_acres": null,
-      "ration_card_types": ["BPL", "AAY"],
+      "ration_card_types": [
+        "BPL",
+        "AAY"
+      ],
       "required_conditions_en": [
         "Must possess valid Antyodaya Anna Yojana (AAY) or Priority Household (BPL) ration card in Karnataka.",
         "Family members must have active Aadhaar authentication in the PDS database."
@@ -695,10 +753,22 @@
       "max_age": 35,
       "gender": "all",
       "max_annual_income_inr": null,
-      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
-      "occupation_types": ["unemployed_youth"],
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "unemployed_youth"
+      ],
       "land_holding_max_acres": null,
-      "ration_card_types": ["BPL", "AAY", "APL"],
+      "ration_card_types": [
+        "BPL",
+        "AAY",
+        "APL"
+      ],
       "required_conditions_en": [
         "Must be a domicile of Karnataka for at least 6 years.",
         "Graduated with a recognized degree or diploma during eligible academic years.",
@@ -840,10 +910,22 @@
       "max_age": null,
       "gender": "female",
       "max_annual_income_inr": null,
-      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
-      "occupation_types": ["all"],
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
       "land_holding_max_acres": null,
-      "ration_card_types": ["BPL", "AAY", "APL"],
+      "ration_card_types": [
+        "BPL",
+        "AAY",
+        "APL"
+      ],
       "required_conditions_en": [
         "Must be a woman, girl student, or transgender person residing in Karnataka.",
         "Must carry a valid government-issued photo ID card with Karnataka residential address."
@@ -947,10 +1029,22 @@
       "max_age": null,
       "gender": "all",
       "max_annual_income_inr": null,
-      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
-      "occupation_types": ["farmer"],
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "farmer"
+      ],
       "land_holding_max_acres": null,
-      "ration_card_types": ["BPL", "AAY", "APL"],
+      "ration_card_types": [
+        "BPL",
+        "AAY",
+        "APL"
+      ],
       "required_conditions_en": [
         "Farmer owning dryland / rainfed agricultural land in notified rain-deficient taluks.",
         "Registered FRUITS Farmer ID."
@@ -1076,10 +1170,21 @@
       "max_age": null,
       "gender": "all",
       "max_annual_income_inr": 250000,
-      "caste_categories": ["SC", "ST", "OBC", "Minority"],
-      "occupation_types": ["student"],
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "Minority"
+      ],
+      "occupation_types": [
+        "student"
+      ],
       "land_holding_max_acres": null,
-      "ration_card_types": ["BPL", "AAY", "APL"],
+      "ration_card_types": [
+        "BPL",
+        "AAY",
+        "APL"
+      ],
       "required_conditions_en": [
         "Student must be admitted to a recognized post-matric course in Karnataka.",
         "Belong to eligible SC/ST/OBC/EWS/Minority community.",
@@ -1207,10 +1312,22 @@
       "max_age": null,
       "gender": "all",
       "max_annual_income_inr": null,
-      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
-      "occupation_types": ["all"],
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
       "land_holding_max_acres": null,
-      "ration_card_types": ["BPL", "AAY", "APL"],
+      "ration_card_types": [
+        "BPL",
+        "AAY",
+        "APL"
+      ],
       "required_conditions_en": [
         "Resident of Karnataka with valid BPL/AAY card (for 100% free care) or APL card (for co-payment care).",
         "Valid Aadhaar card for patient authentication."
@@ -1334,10 +1451,22 @@
       "max_age": 90,
       "gender": "all",
       "max_annual_income_inr": 200000,
-      "caste_categories": ["SC", "ST", "OBC", "General", "Minority"],
-      "occupation_types": ["all"],
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
       "land_holding_max_acres": 10,
-      "ration_card_types": ["BPL", "AAY", "APL"],
+      "ration_card_types": [
+        "BPL",
+        "AAY",
+        "APL"
+      ],
       "required_conditions_en": [
         "Must be a resident of Karnataka.",
         "Annual household income must be within ₹2,00,000.",
@@ -1417,6 +1546,3099 @@
       "monitored_selector": null,
       "last_hash": "sha256-benchmark-test-ok",
       "last_checked_at": "2026-10-26T10:00:00Z",
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b001",
+    "slug": "pm-kisan",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "AGRI",
+      "name_en": "Ministry of Agriculture and Farmers Welfare (Govt of India)",
+      "name_kn": "ಕೃಷಿ ಮತ್ತು ರೈತರ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://pmkisan.gov.in"
+    },
+    "title": {
+      "en": "PM-KISAN Samman Nidhi",
+      "kn": "ಪಿಎಂ ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ"
+    },
+    "summary": {
+      "en": "Income support of ₹6,000 per year to all eligible landholding farmer families across India in three equal ₹2,000 installments.",
+      "kn": "ದೇಶದ ಅರ್ಹ ಭೂಮಾಲೀಕ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ವಾರ್ಷಿಕ ₹೬,೦೦೦ ಆರ್ಥಿಕ ನೆರವನ್ನು ₹೨,೦೦೦ ರ ಮೂರು ಸಮಾನ ಕಂತುಗಳಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ."
+    },
+    "benefits": {
+      "type": "direct_cash_transfer",
+      "amount_inr": 6000,
+      "frequency": "annual",
+      "description_en": "₹6,000 per year (3 installments of ₹2,000 every 4 months via DBT).",
+      "description_kn": "ವಾರ್ಷಿಕ ₹೬,೦೦೦ (ಪ್ರತಿ ೪ ತಿಂಗಳಿಗೊಮ್ಮೆ ₹೨,೦೦೦ ರಂತೆ ನೇರ ನಗದು ವರ್ಗಾವಣೆ).",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "farmer"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Farmer family must own cultivable agricultural land as per state land records.",
+        "Mandatory Aadhaar e-KYC and Aadhaar-seeded bank account required."
+      ],
+      "required_conditions_kn": [
+        "ರಾಜ್ಯ ಭೂ ದಾಖಲೆಗಳ ಪ್ರಕಾರ ರೈತ ಕುಟುಂಬವು ಕೃಷಿ ಯೋಗ್ಯ ಭೂಮಿಯನ್ನು ಹೊಂದಿರಬೇಕು.",
+        "ಆಧಾರ್ ಇ-ಕೆವೈಸಿ ಮತ್ತು ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಖಾತೆ ಕಡ್ಡಾಯವಾಗಿದೆ."
+      ],
+      "exclusions_en": [
+        "Income tax payers in the last assessment year are excluded.",
+        "Institutional landholders and government pensioners drawing ₹10,000+ monthly (except Class IV) are excluded."
+      ],
+      "exclusions_kn": [
+        "ಹಿಂದಿನ ಮೌಲ್ಯಮಾಪನ ವರ್ಷದಲ್ಲಿ ಆದಾಯ ತೆರಿಗೆ ಪಾವತಿಸಿದವರು ಅರ್ಹರಲ್ಲ.",
+        "ಸಂಸ್ಥಾತ್ಮಕ ಭೂಮಾಲೀಕರು ಮತ್ತು ₹೧೦,೦೦೦+ ಪಿಂಚಣಿ ಪಡೆಯುವ ಸರ್ಕಾರಿ ನಿವೃತ್ತ ನೌಕರರು ಅರ್ಹರಲ್ಲ."
+      ],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "LAND_RTC",
+        "name_en": "Land Record (RTC / Pahani)",
+        "name_kn": "ಭೂ ದಾಖಲೆ (ಆರ್‌ಟಿಸಿ / ಪಹಣಿ)",
+        "issuing_authority_en": "Revenue Dept (Bhoomi)",
+        "issuing_authority_kn": "ಕಂದಾಯ ಇಲಾಖೆ (ಭೂಮಿ)",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://pmkisan.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Registration on PM-KISAN portal is free; e-KYC is self-service or via CSC.",
+      "statutory_fee_notes_kn": "ಪಿಎಂ-ಕಿಸಾನ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಣಿ ಉಚಿತವಾಗಿದೆ; ಸಿಎಸ್‌ಸಿ ಅಥವಾ ಆನ್‌ಲೈನ್ ಮೂಲಕ ಇ-ಕೆವೈಸಿ ಮಾಡಬಹುದು.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Ensure land details are updated in Karnataka Bhoomi / FRUITS portal.",
+        "Apply online at pmkisan.gov.in (New Farmer Registration) or visit nearest Grama One / CSC.",
+        "Complete Aadhaar e-KYC and bank NPCI seeding to receive installments."
+      ],
+      "steps_kn": [
+        "ಕರ್ನಾಟಕ ಭೂಮಿ ಅಥವಾ ಫ್ರೂಟ್ಸ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಭೂ ವಿವರಗಳು ನವೀಕೃತವಾಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+        "pmkisan.gov.in ನಲ್ಲಿ ಆನ್‌ಲೈನ್ ಮೂಲಕ ಅಥವಾ ಹತ್ತಿರದ ಗ್ರಾಮ ಒನ್ / ಸಿಎಸ್‌ಸಿ ಕೇಂದ್ರದಲ್ಲಿ ನೋಂದಾಯಿಸಿ.",
+        "ಕಂತುಗಳನ್ನು ಪಡೆಯಲು ಆಧಾರ್ ಇ-ಕೆವೈಸಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಎನ್‌ಪಿಸಿಐ ಲಿಂಕ್ ಪೂರ್ಣಗೊಳಿಸಿ."
+      ],
+      "escalation_helpline": "155261",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/PMKISAN/2019",
+      "order_date": "2019-02-24",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://pmkisan.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://pmkisan.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b002",
+    "slug": "pmfby",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "AGRI",
+      "name_en": "Ministry of Agriculture and Farmers Welfare (Govt of India)",
+      "name_kn": "ಕೃಷಿ ಮತ್ತು ರೈತರ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://pmfby.gov.in"
+    },
+    "title": {
+      "en": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Comprehensive crop insurance protecting farmers against natural calamities, pests, and crop failure at heavily subsidized premiums.",
+      "kn": "ನೈಸರ್ಗಿಕ ವಿಕೋಪ, ಕೀಟಬಾಧೆ ಮತ್ತು ಬೆಳೆ ನಷ್ಟದಿಂದ ರೈತರನ್ನು ರಕ್ಷಿಸಲು ಕಡಿಮೆ ಪ್ರೀಮಿಯಂ ದರದ ಸಮಗ್ರ ಬೆಳೆ ವಿಮಾ ಯೋಜನೆ."
+    },
+    "benefits": {
+      "type": "insurance_cover",
+      "amount_inr": null,
+      "frequency": "seasonal",
+      "description_en": "Full crop loss claim coverage with farmer premium capped at 2% (Kharif), 1.5% (Rabi), and 5% (Commercial/Horticulture).",
+      "description_kn": "ಖಾರಿಫ್ ಬೆಳೆಗಳಿಗೆ ೨%, ರಬಿ ಬೆಳೆಗಳಿಗೆ ೧.೫% ಮತ್ತು ವಾಣಿಜ್ಯ ಬೆಳೆಗಳಿಗೆ ೫% ಪ್ರೀಮಿಯಂನಲ್ಲಿ ಸಂಪೂರ್ಣ ಬೆಳೆ ನಷ್ಟ ಪರಿಹಾರ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "farmer"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "All farmers including sharecroppers and tenant farmers growing notified crops in notified areas."
+      ],
+      "required_conditions_kn": [
+        "ಅಧಿಸೂಚಿತ ಪ್ರದೇಶಗಳಲ್ಲಿ ಅಧಿಸೂಚಿತ ಬೆಳೆಗಳನ್ನು ಬೆಳೆಯುವ ಎಲ್ಲಾ ರೈತರು ಹಾಗೂ ಗೇಣಿ ರೈತರು ಅರ್ಹರು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "LAND_RTC",
+        "name_en": "Land Record (RTC / Pahani)",
+        "name_kn": "ಭೂ ದಾಖಲೆ (ಆರ್‌ಟಿಸಿ / ಪಹಣಿ)",
+        "issuing_authority_en": "Revenue Dept (Bhoomi)",
+        "issuing_authority_kn": "ಕಂದಾಯ ಇಲಾಖೆ (ಭೂಮಿ)",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://pmfby.gov.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Only statutory seasonal crop premium applies; claim payouts are credited directly to bank accounts.",
+      "statutory_fee_notes_kn": "ನಿಗದಿತ ಋತುಮಾನದ ಬೆಳೆ ವಿಮಾ ಪ್ರೀಮಿಯಂ ಮಾತ್ರ ಅನ್ವಯಿಸುತ್ತದೆ; ಪರಿಹಾರ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Check notified crop deadlines for your taluk on pmfby.gov.in or Karnataka Samrakshane portal.",
+        "Apply through your crop-loan bank branch, Grama One, or CSC before cut-off date.",
+        "Report localized crop loss within 72 hours via the Krishi Rakshak portal or helpline 14447."
+      ],
+      "steps_kn": [
+        "pmfby.gov.in ಅಥವಾ ಕರ್ನಾಟಕ ಸಂರಕ್ಷಣೆ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ತಾಲೂಕಿನ ಬೆಳೆ ವಿಮೆ ಕೊನೆಯ ದಿನಾಂಕ ಪರಿಶೀಲಿಸಿ.",
+        "ಕೊನೆಯ ದಿನಾಂಕದೊಳಗೆ ಬ್ಯಾಂಕ್ ಶಾಖೆ, ಗ್ರಾಮ ಒನ್ ಅಥವಾ ಸಿಎಸ್‌ಸಿ ಮೂಲಕ ವಿಮೆ ಪಾವತಿಸಿ.",
+        "ಬೆಳೆ ನಷ್ಟವಾದ ೭೨ ಗಂಟೆಗಳೊಳಗೆ ೧೪೪೪೭ ಸಹಾಯವಾಣಿ ಮೂಲಕ ವರದಿ ಮಾಡಿ."
+      ],
+      "escalation_helpline": "14447",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/PMFBY/2016",
+      "order_date": "2016-01-13",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://pmfby.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://pmfby.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b003",
+    "slug": "pm-jay",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "HEALTH",
+      "name_en": "National Health Authority (Ministry of Health & Family Welfare)",
+      "name_kn": "ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ಪ್ರಾಧಿಕಾರ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://www.pmjay.gov.in"
+    },
+    "title": {
+      "en": "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+      "kn": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ — ಪ್ರಧಾನ ಮಂತ್ರಿ ಜನ ಆರೋಗ್ಯ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Cashless health coverage up to ₹5 lakh per family per year for hospitalization across empanelled hospitals, including universal cover for seniors aged 70+.",
+      "kn": "ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ವಾರ್ಷಿಕ ₹೫ ಲಕ್ಷದವರೆಗೆ ನಗದು ರಹಿತ ಚಿಕಿತ್ಸೆ; ೭೦+ ವಯಸ್ಸಿನ ಎಲ್ಲಾ ಹಿರಿಯ ನಾಗರಿಕರಿಗೂ ಅನ್ವಯ."
+    },
+    "benefits": {
+      "type": "insurance_cover",
+      "amount_inr": 500000,
+      "frequency": "annual",
+      "description_en": "Up to ₹5,00,000 cashless secondary & tertiary hospitalization cover per family per year.",
+      "description_kn": "ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ವಾರ್ಷಿಕ ₹೫,೦೦,೦೦೦ ವರೆಗೆ ನಗದು ರಹಿತ ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸಾ ವೆಚ್ಚ ಸೌಲಭ್ಯ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": null,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Families listed in SECC 2011 / state ration databases, plus ALL senior citizens aged 70 years and above regardless of income."
+      ],
+      "required_conditions_kn": [
+        "ಎಸ್‌ಇಸಿಸಿ / ಪಡಿತರ ಚೀಟಿ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಕುಟುಂಬಗಳು ಹಾಗೂ ಆದಾಯ ಮಿತಿಯಿಲ್ಲದೆ ೭೦ ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಎಲ್ಲಾ ಹಿರಿಯ ನಾಗರಿಕರು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "RATION_CARD",
+        "name_en": "Ration Card (BPL / AAY / APL)",
+        "name_kn": "ಪಡಿತರ ಚೀಟಿ (ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯ / ಎಪಿಎಲ್)",
+        "issuing_authority_en": "Food & Civil Supplies Dept",
+        "issuing_authority_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://www.pmjay.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Ayushman card e-KYC and cashless hospital admission at empanelled hospitals are free.",
+      "statutory_fee_notes_kn": "ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್ ನೋಂದಣಿ ಮತ್ತು ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ಚಿಕಿತ್ಸೆ ಸಂಪೂರ್ಣ ನಗದು ರಹಿತವಾಗಿದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Check eligibility at beneficiary.nha.gov.in or Grama One.",
+        "Complete Aadhaar e-KYC to download your Ayushman Card.",
+        "Present Ayushman Card at any empanelled public or private hospital for cashless care."
+      ],
+      "steps_kn": [
+        "beneficiary.nha.gov.in ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರದಲ್ಲಿ ನಿಮ್ಮ ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಆಧಾರ್ ಇ-ಕೆವೈಸಿ ಪೂರ್ಣಗೊಳಿಸಿ ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+        "ನೋಂದಾಯಿತ ಸರ್ಕಾರಿ ಅಥವಾ ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ನಗದು ರಹಿತ ಚಿಕಿತ್ಸೆ ಪಡೆಯಿರಿ."
+      ],
+      "escalation_helpline": "14555",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/AB-PMJAY/2018",
+      "order_date": "2018-09-23",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://beneficiary.nha.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://www.pmjay.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b004",
+    "slug": "pmay-g",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "HOUSING",
+      "name_en": "Ministry of Rural Development (Govt of India)",
+      "name_kn": "ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://pmayg.nic.in"
+    },
+    "title": {
+      "en": "Pradhan Mantri Awaas Yojana – Gramin (PMAY-G)",
+      "kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಆವಾಸ್ ಯೋಜನೆ — ಗ್ರಾಮೀಣ"
+    },
+    "summary": {
+      "en": "Financial grant for rural houseless families and residents of kutcha/dilapidated houses to build a permanent pucca home with toilet and LPG convergence.",
+      "kn": "ಗ್ರಾಮೀಣ ವಸತಿ ರಹಿತ ಮತ್ತು ಕಚ್ಚಾ ಮನೆಗಳಲ್ಲಿ ವಾಸಿಸುವ ಕುಟುಂಬಗಳಿಗೆ ಪಕ್ಕಾ ಮನೆ ನಿರ್ಮಾಣಕ್ಕೆ ಸರ್ಕಾರದ ಆರ್ಥಿಕ ಸಹಾಯಧನ."
+    },
+    "benefits": {
+      "type": "subsidy_grant",
+      "amount_inr": 120000,
+      "frequency": "one_time",
+      "description_en": "₹1,20,000 unit assistance in plains (₹1,30,000 in hilly areas) + 95 MGNREGA wage-days convergence.",
+      "description_kn": "ಸಮತಟ್ಟಾದ ಪ್ರದೇಶಗಳಲ್ಲಿ ₹೧,೨೦,೦೦೦ (ಗುಡ್ಡಗಾಡು ಪ್ರದೇಶದಲ್ಲಿ ₹೧,೩೦,೦೦೦) ಸಹಾಯಧನ ಮತ್ತು ನರೇಗಾ ಕೂಲಿ ನೆರವು.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": null,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL"
+      ],
+      "required_conditions_en": [
+        "Rural households without a pucca house identified via SECC / Awaas+ survey verified by Gram Sabha."
+      ],
+      "required_conditions_kn": [
+        "ಗ್ರಾಮ ಸಭೆಯಿಂದ ಅನುಮೋದಿತವಾದ ಎಸ್‌ಇಸಿಸಿ / ಆವಾಸ್+ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಪಕ್ಕಾ ಮನೆ ಇಲ್ಲದ ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "RATION_CARD",
+        "name_en": "Ration Card (BPL / AAY / APL)",
+        "name_kn": "ಪಡಿತರ ಚೀಟಿ (ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯ / ಎಪಿಎಲ್)",
+        "issuing_authority_en": "Food & Civil Supplies Dept",
+        "issuing_authority_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://pmayg.nic.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Zero application fee; installments are released in tranches via DBT linked to geo-tagged progress.",
+      "statutory_fee_notes_kn": "ಯಾವುದೇ ಶುಲ್ಕವಿಲ್ಲ; ಮನೆ ನಿರ್ಮಾಣದ ಹಂತಗಳ ಜಿಯೋ-ಟ್ಯಾಗ್ ಫೋಟೋ ಆಧಾರದ ಮೇಲೆ ಹಣ ಜಮೆಯಾಗುತ್ತದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Check Gram Sabha beneficiary list at your Gram Panchayat or pmayg.nic.in.",
+        "Submit Aadhaar, bank passbook, and MGNREGA job card at Gram Panchayat.",
+        "Receive direct bank installments at foundation, lintel, and completion stages."
+      ],
+      "steps_kn": [
+        "ನಿಮ್ಮ ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಅಥವಾ pmayg.nic.in ನಲ್ಲಿ ಫಲಾನುಭವಿಗಳ ಪಟ್ಟಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "ಗ್ರಾಮ ಪಂಚಾಯಿತಿಯಲ್ಲಿ ಆಧಾರ್, ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಮತ್ತು ಜಾಬ್ ಕಾರ್ಡ್ ಸಲ್ಲಿಸಿ.",
+        "ನಿರ್ಮಾಣ ಹಂತಗಳ ಆಧಾರದಲ್ಲಿ ನೇರ ಬ್ಯಾಂಕ್ ಕಂತುಗಳನ್ನು ಪಡೆಯಿರಿ."
+      ],
+      "escalation_helpline": "1800116446",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/PMAYG/2016",
+      "order_date": "2016-11-20",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://pmayg.nic.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://pmayg.nic.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b005",
+    "slug": "sbm-gramin",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "HOUSING",
+      "name_en": "Department of Drinking Water and Sanitation (Govt of India)",
+      "name_kn": "ಕುಡಿಯುವ ನೀರು ಮತ್ತು ನೈರ್ಮಲ್ಯ ಇಲಾಖೆ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://swachhbharatmission.ddws.gov.in"
+    },
+    "title": {
+      "en": "Swachh Bharat Mission — Gramin (Household Toilet Incentive)",
+      "kn": "ಸ್ವಚ್ಛ ಭಾರತ ಮಿಷನ್ — ಗ್ರಾಮೀಣ (ಶೌಚಾಲಯ ಸಹಾಯಧನ)"
+    },
+    "summary": {
+      "en": "₹12,000 financial incentive for rural households lacking an individual household toilet (IHHL) to construct safe sanitation.",
+      "kn": "ವೈಯಕ್ತಿಕ ಶೌಚಾಲಯ ಹೊಂದಿರದ ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳಿಗೆ ಶೌಚಾಲಯ ನಿರ್ಮಾಣಕ್ಕಾಗಿ ₹೧೨,೦೦೦ ಪ್ರೋತ್ಸಾಹಧನ."
+    },
+    "benefits": {
+      "type": "subsidy_grant",
+      "amount_inr": 12000,
+      "frequency": "one_time",
+      "description_en": "₹12,000 incentive for constructing an Individual Household Latrine (IHHL).",
+      "description_kn": "ವೈಯಕ್ತಿಕ ಶೌಚಾಲಯ ನಿರ್ಮಾಣಕ್ಕಾಗಿ ₹೧೨,೦೦೦ ಆರ್ಥಿಕ ಪ್ರೋತ್ಸಾಹಧನ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": null,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL"
+      ],
+      "required_conditions_en": [
+        "Rural households without an existing individual toilet, prioritized for BPL, SC/ST, small farmers, and women-headed homes."
+      ],
+      "required_conditions_kn": [
+        "ಸ್ವಂತ ಶೌಚಾಲಯವಿಲ್ಲದ ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳು (ಬಿಪಿಎಲ್, ಎಸ್‌ಸಿ/ಎಸ್‌ಟಿ, ಸಣ್ಣ ರೈತರು ಮತ್ತು ಮಹಿಳಾ ಕುಟುಂಬಗಳಿಗೆ ಆದ್ಯತೆ)."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "RATION_CARD",
+        "name_en": "Ration Card (BPL / AAY / APL)",
+        "name_kn": "ಪಡಿತರ ಚೀಟಿ (ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯ / ಎಪಿಎಲ್)",
+        "issuing_authority_en": "Food & Civil Supplies Dept",
+        "issuing_authority_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://swachhbharatmission.ddws.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Free online/Gram Panchayat application; verify via SBM portal or Gram Panchayat.",
+      "statutory_fee_notes_kn": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಅಥವಾ ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ಉಚಿತವಾಗಿದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Register online at swachhbharatmission.ddws.gov.in or apply at your Gram Panchayat.",
+        "Await Panchayat verification and construct the twin-pit toilet unit.",
+        "Upload geo-tagged photo with Panchayat officer to receive ₹12,000 DBT."
+      ],
+      "steps_kn": [
+        "swachhbharatmission.ddws.gov.in ಪೋರ್ಟಲ್ ಅಥವಾ ಗ್ರಾಮ ಪಂಚಾಯಿತಿಯಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಪಂಚಾಯಿತಿ ಪರಿಶೀಲನೆಯ ನಂತರ ಶೌಚಾಲಯ ನಿರ್ಮಾಣ ಪೂರ್ಣಗೊಳಿಸಿ.",
+        "ಜಿಯೋ-ಟ್ಯಾಗ್ ಪರಿಶೀಲನೆಯ ನಂತರ ₹೧೨,೦೦೦ ನೇರವಾಗಿ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "18001800404",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/SBMG/2014",
+      "order_date": "2014-10-02",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://swachhbharatmission.ddws.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://swachhbharatmission.ddws.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b006",
+    "slug": "pm-ujjwala",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "ENERGY",
+      "name_en": "Ministry of Petroleum and Natural Gas (Govt of India)",
+      "name_kn": "ಪೆಟ್ರೋಲಿಯಂ ಮತ್ತು ನೈಸರ್ಗಿಕ ಅನಿಲ ಸಚಿವಾಲಯ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://www.pmuy.gov.in"
+    },
+    "title": {
+      "en": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+      "kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಉಜ್ವಲ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Deposit-free LPG cooking gas connection and financial support for adult women belonging to BPL, AAY, and poor rural households.",
+      "kn": "ಬಿಪಿಎಲ್, ಅಂತ್ಯೋದಯ ಮತ್ತು ಬಡ ಕುಟುಂಬಗಳ ವಯಸ್ಕ ಮಹಿಳೆಯರಿಗೆ ಠೇವಣಿ ರಹಿತ ಉಚಿತ ಎಲ್‌ಪಿಜಿ ಅಡುಗೆ ಅನಿಲ ಸಂಪರ್ಕ."
+    },
+    "benefits": {
+      "type": "subsidy_grant",
+      "amount_inr": 1600,
+      "frequency": "one_time",
+      "description_en": "Deposit-free LPG connection + security & regulator support for eligible women households.",
+      "description_kn": "ಠೇವಣಿ ರಹಿತ ಎಲ್‌ಪಿಜಿ ಸಿಲಿಂಡರ್ ಸಂಪರ್ಕ ಮತ್ತು ಸ್ಟೌ/ರೆಗ್ಯುಲೇಟರ್ ನೆರವು.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "female",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL"
+      ],
+      "required_conditions_en": [
+        "Adult woman (18+) belonging to AAY/BPL/SC/ST/PMAY-G/forest dweller household with no existing LPG connection at home."
+      ],
+      "required_conditions_kn": [
+        "೧೮+ ವಯಸ್ಸಿನ ಮಹಿಳೆ ಆಗಿರಬೇಕು ಮತ್ತು ಕುಟುಂಬದಲ್ಲಿ ಈಗಾಗಲೇ ಯಾವುದೇ ಎಲ್‌ಪಿಜಿ ಸಂಪರ್ಕ ಇರಬಾರದು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "RATION_CARD",
+        "name_en": "Ration Card (BPL / AAY / APL)",
+        "name_kn": "ಪಡಿತರ ಚೀಟಿ (ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯ / ಎಪಿಎಲ್)",
+        "issuing_authority_en": "Food & Civil Supplies Dept",
+        "issuing_authority_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://www.pmuy.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "No security deposit charged for the cylinder/regulator under PMUY.",
+      "statutory_fee_notes_kn": "ಯೋಜನೆಯಡಿ ಸಿಲಿಂಡರ್ ಅಥವಾ ರೆಗ್ಯುಲೇಟರ್‌ಗೆ ಯಾವುದೇ ಠೇವಣಿ ಶುಲ್ಕವಿರುವುದಿಲ್ಲ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Apply online at pmuy.gov.in or visit your nearest Indane / HP / Bharat Gas distributor.",
+        "Submit Aadhaar e-KYC, BPL/AAY ration card, and bank passbook.",
+        "Receive connection approval and cylinder delivery after home address verification."
+      ],
+      "steps_kn": [
+        "pmuy.gov.in ಮೂಲಕ ಅಥವಾ ಹತ್ತಿರದ ಗ್ಯಾಸ್ ವಿತರಕರಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಆಧಾರ್ ಇ-ಕೆವೈಸಿ, ಬಿಪಿಎಲ್/ಅಂತ್ಯೋದಯ ಪಡಿತರ ಚೀಟಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಸಲ್ಲಿಸಿ.",
+        "ವಿಳಾಸ ಪರಿಶೀಲನೆಯ ನಂತರ ಉಚಿತ ಅನಿಲ ಸಂಪರ್ಕ ಪಡೆಯಿರಿ."
+      ],
+      "escalation_helpline": "1906",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/PMUY/2016",
+      "order_date": "2016-05-01",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://www.pmuy.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://www.pmuy.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b007",
+    "slug": "pmmvy",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "WCD",
+      "name_en": "Ministry of Women and Child Development (Govt of India)",
+      "name_kn": "ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://pmmvy.wcd.gov.in"
+    },
+    "title": {
+      "en": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಮಾತೃ ವಂದನಾ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Maternity cash benefit of ₹5,000 for the first child and ₹6,000 for a second girl child to support maternal nutrition and wage loss.",
+      "kn": "ಗರ್ಭಿಣಿ ಮತ್ತು ಬಾಣಂತಿ ಮಹಿಳೆಯರ ಪೌಷ್ಟಿಕಾಂಶಕ್ಕಾಗಿ ಮೊದಲ ಮಗುವಿಗೆ ₹೫,೦೦೦ ಮತ್ತು ಎರಡನೇ ಹೆಣ್ಣು ಮಗುವಿಗೆ ₹೬,೦೦೦ ನೇರ ಆರ್ಥಿಕ ನೆರವು."
+    },
+    "benefits": {
+      "type": "direct_cash_transfer",
+      "amount_inr": 5000,
+      "frequency": "one_time",
+      "description_en": "₹5,000 for 1st child (installments) and ₹6,000 for 2nd child if the child is a girl.",
+      "description_kn": "ಮೊದಲ ಮಗುವಿಗೆ ₹೫,೦೦೦ ಮತ್ತು ಎರಡನೇ ಮಗು ಹೆಣ್ಣು ಮಗುವಾಗಿದ್ದರೆ ₹೬,೦೦೦ ನೇರ ನಗದು ನೆರವು.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 19,
+      "max_age": null,
+      "gender": "female",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Pregnant women and lactating mothers aged 19+ from socially/economically disadvantaged categories (excluding regular govt/PSU employees)."
+      ],
+      "required_conditions_kn": [
+        "೧೯ ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಅರ್ಹ ಗರ್ಭಿಣಿ ಮತ್ತು ಬಾಣಂತಿ ಮಹಿಳೆಯರು (ಸರ್ಕಾರಿ ಖಾಯಂ ನೌಕರರು ಹೊರತುಪಡಿಸಿ)."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "MCP_CARD",
+        "name_en": "Mother & Child Protection (MCP) Card",
+        "name_kn": "ತಾಯಿ ಮತ್ತು ಮಗು ರಕ್ಷಣಾ (ಎಂಸಿಪಿ) ಕಾರ್ಡ್",
+        "issuing_authority_en": "Anganwadi / Govt Health Center",
+        "issuing_authority_kn": "ಅಂಗನವಾಡಿ / ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://pmmvy.wcd.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Free registration through your local Anganwadi / ASHA worker or PMMVY portal.",
+      "statutory_fee_notes_kn": "ಸ್ಥಳೀಯ ಅಂಗನವಾಡಿ / ಆಶಾ ಕಾರ್ಯಕರ್ತೆಯರ ಮೂಲಕ ಉಚಿತ ನೋಂದಣಿ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Register pregnancy early at your local Anganwadi center or Health Sub-Center to receive MCP card.",
+        "Submit Aadhaar, bank passbook, and MCP card details at Anganwadi or pmmvy.wcd.gov.in.",
+        "Installments are credited via DBT after antenatal checkup and birth immunization."
+      ],
+      "steps_kn": [
+        "ಸ್ಥಳೀಯ ಅಂಗನವಾಡಿ ಕೇಂದ್ರ ಅಥವಾ ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರದಲ್ಲಿ ಗರ್ಭಧಾರಣೆ ನೋಂದಾಯಿಸಿ ಎಂಸಿಪಿ ಕಾರ್ಡ್ ಪಡೆಯಿರಿ.",
+        "ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತೆ ಅಥವಾ pmmvy.wcd.gov.in ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ದಾಖಲೆ ಸಲ್ಲಿಸಿ.",
+        "ಆರೋಗ್ಯ ತಪಾಸಣೆ ಮತ್ತು ಲಸಿಕಾ ಹಂತಗಳ ನಂತರ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಹಣ ಜಮೆಯಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "104",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/MWCD/PMMVY/2017",
+      "order_date": "2017-01-01",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://pmmvy.wcd.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://pmmvy.wcd.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b008",
+    "slug": "sukanya-samriddhi",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "WCD",
+      "name_en": "Ministry of Finance / India Post (Govt of India)",
+      "name_kn": "ಹಣಕಾಸು ಸಚಿವಾಲಯ / ಭಾರತೀಯ ಅಂಚೆ ಇಲಾಖೆ",
+      "official_portal": "https://www.nsiindia.gov.in"
+    },
+    "title": {
+      "en": "Sukanya Samriddhi Yojana (Girl Child Savings)",
+      "kn": "ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಯೋಜನೆ (ಹೆಣ್ಣು ಮಕ್ಕಳ ಉಳಿತಾಯ)"
+    },
+    "summary": {
+      "en": "Government-backed high-interest savings account for girl children below age 10 supporting higher education and future financial security.",
+      "kn": "೧೦ ವರ್ಷದೊಳಗಿನ ಹೆಣ್ಣು ಮಕ್ಕಳ ಉನ್ನತ ಶಿಕ್ಷಣ ಮತ್ತು ಭವಿಷ್ಯದ ಭದ್ರತೆಗಾಗಿ ಸರ್ಕಾರದ ಹೆಚ್ಚಿನ ಬಡ್ಡಿದರದ ಉಳಿತಾಯ ಖಾತೆ ಯೋಜನೆ."
+    },
+    "benefits": {
+      "type": "savings_interest",
+      "amount_inr": null,
+      "frequency": "annual",
+      "description_en": "Government-notified high compounding interest (min deposit ₹250/yr, max ₹1,50,000/yr) with tax-free maturity.",
+      "description_kn": "ವಾರ್ಷಿಕ ಕನಿಷ್ಠ ₹೨೫೦ ರಿಂದ ₹೧,೫೦,೦೦೦ ವರೆಗೆ ಉಳಿತಾಯ; ಸರ್ಕಾರದ ಹೆಚ್ಚಿನ ಚಕ್ರಬಡ್ಡಿ ಮತ್ತು ತೆರಿಗೆ ರಹಿತ ಮೆಚ್ಯೂರಿಟಿ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": null,
+      "max_age": 10,
+      "gender": "female",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Account must be opened by a parent/guardian for a resident girl child aged below 10 years (max 2 girl children per family)."
+      ],
+      "required_conditions_kn": [
+        "೧೦ ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಿನ ಹೆಣ್ಣು ಮಗುವಿನ ಹೆಸರಿನಲ್ಲಿ ಪೋಷಕರು ಖಾತೆ ತೆರೆಯಬಹುದು (ಒಂದು ಕುಟುಂಬದಲ್ಲಿ ಗರಿಷ್ಠ ೨ ಮಕ್ಕಳಿಗೆ)."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BIRTH_CERT",
+        "name_en": "Birth Certificate of Girl Child",
+        "name_kn": "ಹೆಣ್ಣು ಮಗುವಿನ ಜನನ ಪ್ರಮಾಣಪತ್ರ",
+        "issuing_authority_en": "Municipal / Gram Panchayat Registrar",
+        "issuing_authority_kn": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ / ನಗರಸಭೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://www.nsiindia.gov.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Minimum initial deposit starts at ₹250 at any Post Office or authorized bank.",
+      "statutory_fee_notes_kn": "ಯಾವುದೇ ಅಂಚೆ ಕಚೇರಿ ಅಥವಾ ರಾಷ್ಟ್ರೀಕೃತ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಕನಿಷ್ಠ ₹೨೫೦ ಠೇವಣಿಯೊಂದಿಗೆ ಖಾತೆ ತೆರೆಯಬಹುದು.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Collect the Sukanya Samriddhi application form at your nearest Post Office or authorized bank branch.",
+        "Submit girl child birth certificate, parent Aadhaar/PAN, and initial deposit (₹250+).",
+        "Deposit annually and withdraw up to 50% for higher education after age 18."
+      ],
+      "steps_kn": [
+        "ಹತ್ತಿರದ ಅಂಚೆ ಕಚೇರಿ ಅಥವಾ ಬ್ಯಾಂಕ್ ಶಾಖೆಯಲ್ಲಿ ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಅರ್ಜಿ ನಮೂನೆ ಪಡೆಯಿರಿ.",
+        "ಮಗುವಿನ ಜನನ ಪ್ರಮಾಣಪತ್ರ, ಪೋಷಕರ ಆಧಾರ್ ಮತ್ತು ಕನಿಷ್ಠ ₹೨೫೦ ಠೇವಣಿ ಸಲ್ಲಿಸಿ.",
+        "ವಾರ್ಷಿಕವಾಗಿ ಹೂಡಿಕೆ ಮಾಡಿ, ಮಗಳಿಗೆ ೧೮ ವರ್ಷ ತುಂಬಿದ ನಂತರ ಶಿಕ್ಷಣಕ್ಕೆ ಶೇ.೫೦ರಷ್ಟು ಹಣ ಪಡೆಯಬಹುದು."
+      ],
+      "escalation_helpline": "18002666868",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/MOF/SSY/2015",
+      "order_date": "2015-01-22",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://www.nsiindia.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://www.nsiindia.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b009",
+    "slug": "atal-pension",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "REV",
+      "name_en": "Pension Fund Regulatory & Development Authority (Govt of India)",
+      "name_kn": "ಪಿಂಚಣಿ ನಿಧಿ ನಿಯಂತ್ರಣ ಪ್ರಾಧಿಕಾರ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://www.jansuraksha.in"
+    },
+    "title": {
+      "en": "Atal Pension Yojana (APY)",
+      "kn": "ಅಟಲ್ ಪಿಂಚಣಿ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Guaranteed monthly pension of ₹1,000 to ₹5,000 starting at age 60 for unorganized sector workers aged 18–40.",
+      "kn": "ಅಸಂಘಟಿತ ವಲಯದ ೧೮–೪೦ ವರ್ಷ ವಯಸ್ಸಿನ ನಾಗರಿಕರಿಗೆ ೬೦ ವರ್ಷದ ನಂತರ ಮಾಸಿಕ ₹೧,೦೦೦ ದಿಂದ ₹೫,೦೦೦ ವರೆಗೆ ಖಚಿತ ಪಿಂಚಣಿ."
+    },
+    "benefits": {
+      "type": "pension",
+      "amount_inr": 5000,
+      "frequency": "monthly",
+      "description_en": "Guaranteed monthly pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000 from age 60.",
+      "description_kn": "೬೦ ವರ್ಷದ ನಂತರ ತಿಂಗಳಿಗೆ ₹೧,೦೦೦ ದಿಂದ ₹೫,೦೦೦ ವರೆಗೆ ಜೀವನಪರ್ಯಂತ ಖಚಿತ ಪಿಂಚಣಿ (ನಂತರ ಸಂಗಾತಿಗೆ ಪಿಂಚಣಿ).",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 40,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Indian citizen aged 18–40 years with a savings bank or Post Office account linked to Aadhaar."
+      ],
+      "required_conditions_kn": [
+        "೧೮ ರಿಂದ ೪೦ ವರ್ಷ ವಯಸ್ಸಿನ ಭಾರತೀಯ ನಾಗರಿಕರಾಗಿರಬೇಕು ಮತ್ತು ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್/ಅಂಚೆ ಖಾತೆ ಹೊಂದಿರಬೇಕು."
+      ],
+      "exclusions_en": [
+        "Income tax payers are not eligible to join Atal Pension Yojana (effective Oct 2022)."
+      ],
+      "exclusions_kn": [
+        "ಆದಾಯ ತೆರಿಗೆ ಪಾವತಿದಾರರು ಅಟಲ್ ಪಿಂಚಣಿ ಯೋಜನೆಗೆ ಸೇರಲು ಅರ್ಹರಲ್ಲ."
+      ],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://www.jansuraksha.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Monthly/quarterly auto-debit contribution depends on entry age and chosen pension slab.",
+      "statutory_fee_notes_kn": "ಆಯ್ಕೆ ಮಾಡಿದ ಪಿಂಚಣಿ ಮೊತ್ತ ಮತ್ತು ವಯಸ್ಸಿನ ಆಧಾರದಲ್ಲಿ ಮಾಸಿಕ ವಂತಿಗೆ ನಿಗದಿಯಾಗುತ್ತದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Visit the bank branch or Post Office where you hold your savings account.",
+        "Fill out the APY consent form selecting your ₹1,000–₹5,000 pension slab and nominee.",
+        "Track PRAN statements via your bank or enps.nsdl.com."
+      ],
+      "steps_kn": [
+        "ನಿಮ್ಮ ಉಳಿತಾಯ ಖಾತೆ ಇರುವ ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿಗೆ ಭೇಟಿ ನೀಡಿ.",
+        "₹೧,೦೦೦ ದಿಂದ ₹೫,೦೦೦ ರ ಪಿಂಚಣಿ ಆಯ್ಕೆ ಮಾಡಿ ನಾಮಿನಿ ವಿವರಗಳೊಂದಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ನಿಮ್ಮ ಪ್ರಾನ್ (PRAN) ಸಂಖ್ಯೆಯ ಮೂಲಕ ಪಿಂಚಣಿ ಖಾತೆ ವಿವರ ಪರಿಶೀಲಿಸಿ."
+      ],
+      "escalation_helpline": "1800110001",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/DFS/APY/2015",
+      "order_date": "2015-05-09",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://www.jansuraksha.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://www.jansuraksha.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b010",
+    "slug": "pmsby",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "HEALTH",
+      "name_en": "Department of Financial Services (Govt of India)",
+      "name_kn": "ಹಣಕಾಸು ಸೇವೆಗಳ ಇಲಾಖೆ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://www.jansuraksha.in"
+    },
+    "title": {
+      "en": "Pradhan Mantri Suraksha Bima Yojana (Accident Insurance)",
+      "kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಸುರಕ್ಷಾ ಬಿಮಾ ಯೋಜನೆ (ಅಪಘಾತ ವಿಮೆ)"
+    },
+    "summary": {
+      "en": "Affordable accidental death and disability insurance cover of ₹2 lakh at just ₹20 per year for bank account holders aged 18–70.",
+      "kn": "ವಾರ್ಷಿಕ ಕೇವಲ ₹೨೦ ಪ್ರೀಮಿಯಂನಲ್ಲಿ ₹೨ ಲಕ್ಷದವರೆಗೆ ಅಪಘಾತ ಮರಣ ಮತ್ತು ಶಾಶ್ವತ ಅಂಗವೈಕಲ್ಯ ವಿಮಾ ರಕ್ಷಣೆ."
+    },
+    "benefits": {
+      "type": "insurance_cover",
+      "amount_inr": 200000,
+      "frequency": "one_time",
+      "description_en": "₹2,00,000 cover for accidental death or permanent total disability; ₹1,00,000 for partial disability (₹20/yr premium).",
+      "description_kn": "ಅಪಘಾತ ಮರಣ ಅಥವಾ ಶಾಶ್ವತ ಅಂಗವೈಕಲ್ಯಕ್ಕೆ ₹೨,೦೦,೦೦೦ ಪರಿಹಾರ; ಭಾಗಶಃ ಅಂಗವೈಕಲ್ಯಕ್ಕೆ ₹೧,೦೦,೦೦೦ (ವಾರ್ಷಿಕ ₹೨೦ ಪ್ರೀಮಿಯಂ).",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 70,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Citizen aged 18–70 years having an individual bank or Post Office savings account with auto-debit consent."
+      ],
+      "required_conditions_kn": [
+        "೧೮ ರಿಂದ ೭೦ ವರ್ಷ ವಯಸ್ಸಿನ ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಉಳಿತಾಯ ಖಾತೆದಾರರು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://www.jansuraksha.in",
+      "statutory_fee_inr": 20,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Annual premium of ₹20 is auto-debited between May and June each policy year.",
+      "statutory_fee_notes_kn": "ವಾರ್ಷಿಕ ₹೨೦ ಪ್ರೀಮಿಯಂ ಬ್ಯಾಂಕ್ ಖಾತೆಯಿಂದ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಕಡಿತಗೊಳ್ಳುತ್ತದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Enroll at your bank branch, Business Correspondent (BC), or net banking.",
+        "Provide Aadhaar, nominee details, and ₹20/year auto-debit consent.",
+        "Keep your acknowledgment certificate safe for nominee claims."
+      ],
+      "steps_kn": [
+        "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ ಅಥವಾ ಬ್ಯಾಂಕ್ ಮಿತ್ರ ಕೇಂದ್ರದಲ್ಲಿ ನೋಂದಾಯಿಸಿ.",
+        "ಆಧಾರ್, ನಾಮಿನಿ ವಿವರ ಮತ್ತು ವಾರ್ಷಿಕ ₹೨೦ ಆಟೋ-ಡೆಬಿಟ್ ಒಪ್ಪಿಗೆ ನೀಡಿ.",
+        "ವಿಮಾ ಪಾಲಿಸಿ ರಸೀದಿಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಇಟ್ಟುಕೊಳ್ಳಿ."
+      ],
+      "escalation_helpline": "18001801111",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/DFS/PMSBY/2015",
+      "order_date": "2015-05-09",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://www.jansuraksha.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://www.jansuraksha.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b011",
+    "slug": "pmjjby",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "HEALTH",
+      "name_en": "Department of Financial Services (Govt of India)",
+      "name_kn": "ಹಣಕಾಸು ಸೇವೆಗಳ ಇಲಾಖೆ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://www.jansuraksha.in"
+    },
+    "title": {
+      "en": "Pradhan Mantri Jeevan Jyoti Bima Yojana (Life Insurance)",
+      "kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಜೀವನ ಜ್ಯೋತಿ ಬಿಮಾ ಯೋಜನೆ (ಜೀವ ವಿಮೆ)"
+    },
+    "summary": {
+      "en": "Renewable one-year term life insurance offering ₹2 lakh death cover due to any cause at ₹436 per year for ages 18–50.",
+      "kn": "೧೮ ರಿಂದ ೫೦ ವರ್ಷದೊಳಗಿನ ಖಾತೆದಾರರಿಗೆ ವಾರ್ಷಿಕ ₹೪೩೬ ಪ್ರೀಮಿಯಂನಲ್ಲಿ ₹೨ ಲಕ್ಷ ಜೀವ ವಿಮಾ ಸುರಕ್ಷತೆ."
+    },
+    "benefits": {
+      "type": "insurance_cover",
+      "amount_inr": 200000,
+      "frequency": "one_time",
+      "description_en": "₹2,00,000 life insurance payout to nominee on death due to any cause (₹436/year premium).",
+      "description_kn": "ಯಾವುದೇ ಕಾರಣದಿಂದ ಮರಣ ಸಂಭವಿಸಿದಲ್ಲಿ ನಾಮಿನಿಗೆ ₹೨,೦೦,೦೦೦ ಜೀವ ವಿಮಾ ಪರಿಹಾರ (ವಾರ್ಷಿಕ ₹೪೩೬ ಪ್ರೀಮಿಯಂ).",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 50,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Account holder aged 18–50 years (cover renewable up to age 55) with savings bank or Post Office account."
+      ],
+      "required_conditions_kn": [
+        "೧೮ ರಿಂದ ೫೦ ವರ್ಷದೊಳಗಿನ ಉಳಿತಾಯ ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಖಾತೆದಾರರು (೫೫ ವರ್ಷದವರೆಗೆ ನವೀಕರಣ ಲಭ್ಯ)."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://www.jansuraksha.in",
+      "statutory_fee_inr": 436,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Annual premium of ₹436 is auto-debited via your linked savings account.",
+      "statutory_fee_notes_kn": "ವಾರ್ಷಿಕ ₹೪೩೬ ಪ್ರೀಮಿಯಂ ಬ್ಯಾಂಕ್ ಖಾತೆಯಿಂದ ಕಡಿತಗೊಳ್ಳುತ್ತದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Request PMJJBY enrollment at your bank branch, Bank Mitra, or mobile banking.",
+        "Submit consent form with nominee details and Aadhaar link.",
+        "Keep sufficient balance before May 31 each year for auto-renewal."
+      ],
+      "steps_kn": [
+        "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ ಅಥವಾ ಬ್ಯಾಂಕ್ ಮಿತ್ರ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ನಾಮಿನಿ ವಿವರ ಮತ್ತು ಆಧಾರ್ ಲಿಂಕ್‌ನೊಂದಿಗೆ ಆಟೋ-ಡೆಬಿಟ್ ಒಪ್ಪಿಗೆ ನೀಡಿ.",
+        "ಪ್ರತಿ ವರ್ಷ ನವೀಕರಣಕ್ಕಾಗಿ ಖಾತೆಯಲ್ಲಿ ಕನಿಷ್ಠ ಬ್ಯಾಲೆನ್ಸ್ ಕಾಯ್ದುಕೊಳ್ಳಿ."
+      ],
+      "escalation_helpline": "18001801111",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/DFS/PMJJBY/2015",
+      "order_date": "2015-05-09",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://www.jansuraksha.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://www.jansuraksha.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b012",
+    "slug": "pm-vishwakarma",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "MSME",
+      "name_en": "Ministry of Micro, Small and Medium Enterprises (Govt of India)",
+      "name_kn": "ಸೂಕ್ಷ್ಮ, ಸಣ್ಣ ಮತ್ತು ಮಧ್ಯಮ ಉದ್ಯಮಗಳ ಸಚಿವಾಲಯ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://pmvishwakarma.gov.in"
+    },
+    "title": {
+      "en": "PM Vishwakarma Yojana (Traditional Artisans Support)",
+      "kn": "ಪಿಎಂ ವಿಶ್ವಕರ್ಮ ಯೋಜನೆ (ಕುಶಲಕರ್ಮಿಗಳ ನೆರವು)"
+    },
+    "summary": {
+      "en": "End-to-end support across 18 traditional trades including ₹500/day training stipend, ₹15,000 toolkit e-voucher, and collateral-free credit up to ₹3 lakh at 5% interest.",
+      "kn": "೧೮ ಸಾಂಪ್ರದಾಯಿಕ ಕುಶಲಕರ್ಮಿ ವೃತ್ತಿಗಳಿಗೆ ₹೧೫,೦೦೦ ಟೂಲ್‌ಕಿಟ್ ವೋಚರ್, ದಿನಕ್ಕೆ ₹೫೦೦ ತರಬೇತಿ ಭತ್ಯೆ ಹಾಗೂ ಶೇ.೫ ಬಡ್ಡಿಯಲ್ಲಿ ₹೩ ಲಕ್ಷದವರೆಗೆ ಸಾಲ."
+    },
+    "benefits": {
+      "type": "credit_and_toolkit",
+      "amount_inr": 15000,
+      "frequency": "one_time",
+      "description_en": "₹15,000 toolkit e-voucher + ₹500/day skill training stipend + ₹1L + ₹2L collateral-free credit at 5% interest.",
+      "description_kn": "₹೧೫,೦೦೦ ಉಚಿತ ಉಪಕರಣ ವೋಚರ್, ತರಬೇತಿಯಲ್ಲಿ ದಿನಕ್ಕೆ ₹೫೦೦ ಭತ್ಯೆ ಮತ್ತು ಶೇ.೫ ರ ಬಡ್ಡಿಯಲ್ಲಿ ₹೩ ಲಕ್ಷದವರೆಗೆ ಸಾಲ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "artisan"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Self-employed artisan/craftsperson aged 18+ working with hands & tools in any of the 18 notified traditional trades (carpenter, potter, tailor, barber, blacksmith, mason, etc.).",
+        "Only one member per family can register."
+      ],
+      "required_conditions_kn": [
+        "೧೮ ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಅಧಿಸೂಚಿತ ೧೮ ಸಾಂಪ್ರದಾಯಿಕ ಕುಶಲಕರ್ಮಿ ವೃತ್ತಿಗಳಲ್ಲಿ (ಬಡಗಿ, ಕುಂಬಾರ, ದರ್ಜಿ, ಕಮ್ಮಾರ ಇತ್ಯಾದಿ) ತೊಡಗಿರುವವರು.",
+        "ಒಂದು ಕುಟುಂಬದಲ್ಲಿ ಒಬ್ಬರಿಗೆ ಮಾತ್ರ ನೋಂದಣಿ ಅವಕಾಶ."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "RATION_CARD",
+        "name_en": "Ration Card (BPL / AAY / APL)",
+        "name_kn": "ಪಡಿತರ ಚೀಟಿ (ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯ / ಎಪಿಎಲ್)",
+        "issuing_authority_en": "Food & Civil Supplies Dept",
+        "issuing_authority_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://pmvishwakarma.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Biometric Aadhaar registration via CSC / Grama One is free to beneficiaries.",
+      "statutory_fee_notes_kn": "ಸಿಎಸ್‌ಸಿ / ಗ್ರಾಮ ಒನ್ ಮೂಲಕ ಬಯೋಮೆಟ್ರಿಕ್ ನೋಂದಣಿ ಉಚಿತವಾಗಿದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Visit nearest CSC or Grama One center with Aadhaar, ration card, and bank account.",
+        "Complete biometric verification and await 3-stage verification (Gram Panchayat, District & Screening).",
+        "Receive PM Vishwakarma ID, attend skill training, and claim ₹15,000 toolkit voucher & credit."
+      ],
+      "steps_kn": [
+        "ಆಧಾರ್, ಪಡಿತರ ಚೀಟಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರಗಳೊಂದಿಗೆ ಸಿಎಸ್‌ಸಿ / ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ.",
+        "ಬಯೋಮೆಟ್ರಿಕ್ ನೋಂದಣಿ ಮತ್ತು ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಪರಿಶೀಲನೆ ಪೂರ್ಣಗೊಳಿಸಿ.",
+        "ತರಬೇತಿ ಮುಗಿಸಿ ₹೧೫,೦೦೦ ಟೂಲ್‌ಕಿಟ್ ವೋಚರ್ ಹಾಗೂ ರಿಯಾಯಿತಿ ಸಾಲ ಪಡೆಯಿರಿ."
+      ],
+      "escalation_helpline": "18002677777",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/MSME/PMV/2023",
+      "order_date": "2023-09-17",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://pmvishwakarma.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://pmvishwakarma.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b013",
+    "slug": "pm-mudra",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "MSME",
+      "name_en": "Department of Financial Services / MUDRA (Govt of India)",
+      "name_kn": "ಹಣಕಾಸು ಸೇವೆಗಳ ಇಲಾಖೆ / ಮುದ್ರಾ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://www.jansamarth.in"
+    },
+    "title": {
+      "en": "Pradhan Mantri MUDRA Yojana (PMMY Micro-Business Loans)",
+      "kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಮುದ್ರಾ ಯೋಜನೆ (ಸಣ್ಣ ಉದ್ಯಮ ಸಾಲ)"
+    },
+    "summary": {
+      "en": "Collateral-free institutional credit up to ₹20 lakh (Shishu, Kishore, Tarun & Tarun Plus) for non-farm small businesses, shops, and rural micro-enterprises.",
+      "kn": "ಸಣ್ಣ ವ್ಯಾಪಾರ, ಅಂಗಡಿ ಮತ್ತು ಗ್ರಾಮೀಣ ಉದ್ಯಮಗಳಿಗೆ ಭದ್ರತೆ ರಹಿತ ₹೨೦ ಲಕ್ಷದವರೆಗೆ ಸಾಲ (ಶಿಶು, ಕಿಶೋರ್, ತರುಣ್ ಮತ್ತು ತರುಣ್ ಪ್ಲಸ್)."
+    },
+    "benefits": {
+      "type": "credit_loan",
+      "amount_inr": 50000,
+      "frequency": "one_time",
+      "description_en": "Collateral-free loans: Shishu (up to ₹50k), Kishore (₹50k–₹5L), Tarun (₹5L–₹10L), Tarun Plus (up to ₹20L).",
+      "description_kn": "ಭದ್ರತೆ ಇಲ್ಲದೆ ಸಾಲ: ಶಿಶು (₹೫೦ ಸಾವಿರದವರೆಗೆ), ಕಿಶೋರ್ (₹೫ ಲಕ್ಷ), ತರುಣ್ (₹೧೦ ಲಕ್ಷ) ಹಾಗೂ ತರುಣ್ ಪ್ಲಸ್ (₹೨೦ ಲಕ್ಷ).",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Any Indian citizen with a viable non-farm income-generating business plan in manufacturing, trading, services, or agri-allied sectors."
+      ],
+      "required_conditions_kn": [
+        "ಸಣ್ಣ ವ್ಯಾಪಾರ, ತಯಾರಿಕೆ ಅಥವಾ ಸೇವಾ ಉದ್ಯಮ ಯೋಜನೆ ಹೊಂದಿರುವ ೧೮+ ವಯಸ್ಸಿನ ಭಾರತೀಯ ನಾಗರಿಕರು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BUSINESS_PLAN",
+        "name_en": "Business Activity / Quotation Details",
+        "name_kn": "ವ್ಯಾಪಾರ / ಉದ್ಯಮದ ವಿವರ ಮತ್ತು ಕೋಟೇಷನ್",
+        "issuing_authority_en": "Self-declared / Local Body",
+        "issuing_authority_kn": "ಸ್ವಯಂ ಘೋಷಿತ / ಸ್ಥಳೀಯ ಸಂಸ್ಥೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://www.jansamarth.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Banks do not require third-party collateral security for MUDRA loans.",
+      "statutory_fee_notes_kn": "ಮುದ್ರಾ ಸಾಲಗಳಿಗೆ ಯಾವುದೇ ಆಸ್ತಿ ಅಡಮಾನ ಅಥವಾ ಮೂರನೇ ವ್ಯಕ್ತಿಯ ಭದ್ರತೆ ಅಗತ್ಯವಿರುವುದಿಲ್ಲ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Apply online through the JanSamarth portal (jansamarth.in) or visit your local commercial/Gramin bank.",
+        "Submit identity proof, business activity details, and bank passbook.",
+        "Bank appraises viability and disburses working capital / MUDRA card."
+      ],
+      "steps_kn": [
+        "ಜನಸಮರ್ಥ ಪೋರ್ಟಲ್ (jansamarth.in) ಮೂಲಕ ಅಥವಾ ಹತ್ತಿರದ ಗ್ರಾಮೀಣ/ರಾಷ್ಟ್ರೀಕೃತ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಗುರುತಿನ ಚೀಟಿ, ವ್ಯಾಪಾರ ಯೋಜನೆ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಸಲ್ಲಿಸಿ.",
+        "ಬ್ಯಾಂಕ್ ಪರಿಶೀಲನೆಯ ನಂತರ ಸಾಲದ ಮೊತ್ತ ಬಿಡುಗಡೆಯಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "18001801111",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/DFS/PMMY/2015",
+      "order_date": "2015-04-08",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://www.jansamarth.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://www.jansamarth.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b014",
+    "slug": "pm-svanidhi",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "MSME",
+      "name_en": "Ministry of Housing and Urban Affairs (Govt of India)",
+      "name_kn": "ವಸತಿ ಮತ್ತು ನಗರ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಭಾರತ ಸರ್ಕಾರ)",
+      "official_portal": "https://pmsvanidhi.mohua.gov.in"
+    },
+    "title": {
+      "en": "PM SVANidhi (Street Vendors Working Capital Loan)",
+      "kn": "ಪಿಎಂ ಸ್ವನಿಧಿ ಯೋಜನೆ (ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿಗಳ ಸಾಲ)"
+    },
+    "summary": {
+      "en": "Collateral-free micro-credit in tranches (₹10,000 → ₹20,000 → ₹50,000) with 7% interest subsidy for urban/semi-urban street vendors.",
+      "kn": "ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಭದ್ರತೆ ರಹಿತ ₹೧೦,೦೦೦ ದಿಂದ ₹೫೦,೦೦೦ ವರೆಗೆ ದುಡಿಮೆ ಬಂಡವಾಳ ಸಾಲ ಮತ್ತು ಶೇ.೭ ಬಡ್ಡಿ ಸಹಾಯಧನ."
+    },
+    "benefits": {
+      "type": "credit_loan",
+      "amount_inr": 10000,
+      "frequency": "one_time",
+      "description_en": "Collateral-free working capital ₹10,000 (1st), ₹20,000 (2nd), ₹50,000 (3rd) + 7% interest subsidy.",
+      "description_kn": "ಹಂತ-ಹಂತವಾಗಿ ₹೧೦,೦೦೦, ₹೨೦,೦೦೦, ₹೫೦,೦೦೦ ವರೆಗೆ ಭದ್ರತೆ ರಹಿತ ಸಾಲ ಮತ್ತು ವಾರ್ಷಿಕ ಶೇ.೭ ಬಡ್ಡಿ ಸಬ್ಸಿಡಿ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Street vendor possessing a Certificate of Vending (CoV), Vending ID Card, or Town Vending Committee Letter of Recommendation (LoR)."
+      ],
+      "required_conditions_kn": [
+        "ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಗಳಿಂದ ವ್ಯಾಪಾರ ಪ್ರಮಾಣಪತ್ರ ಅಥವಾ ಶಿಫಾರಸು ಪತ್ರ ಹೊಂದಿರುವ ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿಗಳು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "VENDING_ID",
+        "name_en": "Certificate of Vending / ULB Letter of Recommendation",
+        "name_kn": "ವ್ಯಾಪಾರ ಪ್ರಮಾಣಪತ್ರ / ಪುರಸಭೆ ಶಿಫಾರಸು ಪತ್ರ",
+        "issuing_authority_en": "Urban Local Body / Town Vending Committee",
+        "issuing_authority_kn": "ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆ / ಪುರಸಭೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://pmsvanidhi.mohua.gov.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Zero collateral required; 7% interest subsidy credited quarterly on timely repayment.",
+      "statutory_fee_notes_kn": "ಯಾವುದೇ ಆಸ್ತಿ ಭದ್ರತೆ ಇಲ್ಲ; ಸಕಾಲಿಕ ಮರುಪಾವತಿಗೆ ಶೇ.೭ ಬಡ್ಡಿ ಸಹಾಯಧನ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Obtain Letter of Recommendation / Certificate of Vending from your local Municipality / ULB.",
+        "Apply online on pmsvanidhi.mohua.gov.in or via nearest CSC.",
+        "Receive loan disbursement from your chosen bank and enable digital UPI payments for cashback."
+      ],
+      "steps_kn": [
+        "ನಿಮ್ಮ ಸ್ಥಳೀಯ ಪುರಸಭೆ / ನಗರಸಭೆಯಿಂದ ವ್ಯಾಪಾರ ಪ್ರಮಾಣಪತ್ರ ಅಥವಾ ಶಿಫಾರಸು ಪತ್ರ ಪಡೆಯಿರಿ.",
+        "pmsvanidhi.mohua.gov.in ಪೋರ್ಟಲ್ ಅಥವಾ ಸಿಎಸ್‌ಸಿ ಕೇಂದ್ರದಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಬ್ಯಾಂಕ್ ಮೂಲಕ ಸಾಲ ಪಡೆದು ಯುಪಿಐ ಡಿಜಿಟಲ್ ಪಾವತಿಗೆ ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಸೌಲಭ್ಯ ಪಡೆಯಿರಿ."
+      ],
+      "escalation_helpline": "1800111979",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/MOHUA/SVANIDHI/2020",
+      "order_date": "2020-06-01",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://pmsvanidhi.mohua.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://pmsvanidhi.mohua.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b015",
+    "slug": "mgnrega",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "RDPR",
+      "name_en": "Ministry of Rural Development & Karnataka RDPR",
+      "name_kn": "ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ (ಭಾರತ ಮತ್ತು ಕರ್ನಾಟಕ ಸರ್ಕಾರ)",
+      "official_portal": "https://nrega.nic.in"
+    },
+    "title": {
+      "en": "Mahatma Gandhi NREGA (100 Days Rural Employment Guarantee)",
+      "kn": "ಮಹಾತ್ಮ ಗಾಂಧಿ ನರೇಗಾ (೧೦೦ ದಿನಗಳ ಗ್ರಾಮೀಣ ಉದ್ಯೋಗ ಖಾತ್ರಿ)"
+    },
+    "summary": {
+      "en": "Legal guarantee of at least 100 days of wage employment per financial year to every rural household whose adult members demand unskilled manual work.",
+      "kn": "ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳ ವಯಸ್ಕ ಸದಸ್ಯರಿಗೆ ಪ್ರತಿ ಆರ್ಥಿಕ ವರ್ಷದಲ್ಲಿ ಕನಿಷ್ಠ ೧೦೦ ದಿನಗಳ ಖಚಿತ ಉದ್ಯೋಗ ಮತ್ತು ನೇರ ಕೂಲಿ ಪಾವತಿ."
+    },
+    "benefits": {
+      "type": "wage_employment",
+      "amount_inr": null,
+      "frequency": "daily",
+      "description_en": "100 guaranteed days of rural wage employment per household per year (paid directly to bank/Post Office account).",
+      "description_kn": "ಪ್ರತಿ ಗ್ರಾಮೀಣ ಕುಟುಂಬಕ್ಕೆ ವರ್ಷಕ್ಕೆ ಕನಿಷ್ಠ ೧೦೦ ದಿನಗಳ ಉದ್ಯೋಗ ಖಾತ್ರಿ ಮತ್ತು ನೇರ ಬ್ಯಾಂಕ್ ಕೂಲಿ ಪಾವತಿ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Adult members (18+) of any rural household registered with their Gram Panchayat holding a Job Card."
+      ],
+      "required_conditions_kn": [
+        "ಗ್ರಾಮ ಪಂಚಾಯಿತಿಯಲ್ಲಿ ಜಾಬ್ ಕಾರ್ಡ್ ನೋಂದಾಯಿಸಿರುವ ೧೮ ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಗ್ರಾಮೀಣ ಕುಟುಂಬದ ವಯಸ್ಕರು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "JOB_CARD",
+        "name_en": "MGNREGA Job Card",
+        "name_kn": "ನರೇಗಾ ಉದ್ಯೋಗ ಚೀಟಿ (ಜಾಬ್ ಕಾರ್ಡ್)",
+        "issuing_authority_en": "Gram Panchayat",
+        "issuing_authority_kn": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://nrega.nic.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Job Card issuance and work registration at Gram Panchayat are completely free.",
+      "statutory_fee_notes_kn": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿಯಲ್ಲಿ ಜಾಬ್ ಕಾರ್ಡ್ ಪಡೆಯುವುದು ಸಂಪೂರ್ಣ ಉಚಿತವಾಗಿದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Apply for a household Job Card at your local Gram Panchayat office.",
+        "Submit written work demand notice at Gram Panchayat (must receive work within 15 days).",
+        "Wages are transferred within 15 days of muster-roll closure to your Aadhaar-seeded account."
+      ],
+      "steps_kn": [
+        "ನಿಮ್ಮ ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಕಚೇರಿಯಲ್ಲಿ ಕುಟುಂಬದ ಜಾಬ್ ಕಾರ್ಡ್‌ಗಾಗಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಕೆಲಸ ಕೋರಿ ಗ್ರಾಮ ಪಂಚಾಯಿತಿಯಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ (೧೫ ದಿನದೊಳಗೆ ಕೆಲಸ ನೀಡಬೇಕು).",
+        "ಕೆಲಸದ ಹಾಜರಾತಿ ಆಧಾರದಲ್ಲಿ ೧೫ ದಿನದೊಳಗೆ ಕೂಲಿ ಹಣ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "18004258666",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/MGNREGA/2005",
+      "order_date": "2005-09-07",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://nrega.nic.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://nrega.nic.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b016",
+    "slug": "nsap-pension",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "SWD",
+      "name_en": "Ministry of Rural Development (NSAP — Govt of India)",
+      "name_kn": "ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ (ರಾಷ್ಟ್ರೀಯ ಸಾಮಾಜಿಕ ನೆರವು ಯೋಜನೆ)",
+      "official_portal": "https://nsap.nic.in"
+    },
+    "title": {
+      "en": "NSAP National Social Assistance (Old Age, Widow & Family Benefit)",
+      "kn": "ರಾಷ್ಟ್ರೀಯ ಸಾಮಾಜಿಕ ನೆರವು ಪಿಂಚಣಿ (ವೃದ್ಧಾಪ್ಯ, ವಿಧವಾ ಮತ್ತು ಕುಟುಂಬ ನೆರವು)"
+    },
+    "summary": {
+      "en": "Central BPL pensions for elderly (IGNOAPS 60+), widows (IGNWPS 40–59), persons with severe disabilities, plus ₹20,000 National Family Benefit on breadwinner loss.",
+      "kn": "ಬಿಪಿಎಲ್ ಹಿರಿಯ ನಾಗರಿಕರು (೬೦+), ವಿಧವೆಯರು (೪೦–೫೯), ದಿವ್ಯಾಂಗರಿಗೆ ಮಾಸಿಕ ಪಿಂಚಣಿ ಹಾಗೂ ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥರ ಮರಣಕ್ಕೆ ₹೨೦,೦೦೦ ನೆರವು."
+    },
+    "benefits": {
+      "type": "pension",
+      "amount_inr": 20000,
+      "frequency": "monthly",
+      "description_en": "Central BPL monthly pension top-up (paired with Karnataka pension) + ₹20,000 NFBS grant on primary earner death.",
+      "description_kn": "ಬಿಪಿಎಲ್ ಹಿರಿಯರು, ವಿಧವೆಯರು, ದಿವ್ಯಾಂಗರಿಗೆ ಮಾಸಿಕ ಪಿಂಚಣಿ ಮತ್ತು ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥರ ಮರಣಕ್ಕೆ ₹೨೦,೦೦೦ ಒಮ್ಮೆ ಸಹಾಯಧನ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 60,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL"
+      ],
+      "required_conditions_en": [
+        "Household must belong to BPL category (IGNOAPS for 60+ seniors; IGNWPS for widows aged 40–59; NFBS ₹20,000 for BPL family on breadwinner death)."
+      ],
+      "required_conditions_kn": [
+        "ಕುಟುಂಬವು ಬಿಪಿಎಲ್ ಪಡಿತರ ಚೀಟಿ ಹೊಂದಿರಬೇಕು (೬೦+ ಹಿರಿಯರಿಗೆ ವೃದ್ಧಾಪ್ಯ ಪಿಂಚಣಿ; ವಿಧವಾ ಮತ್ತು ಕುಟುಂಬ ನೆರವು ನಿಯಮಗಳ ಅನ್ವಯ)."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "RATION_CARD",
+        "name_en": "Ration Card (BPL / AAY / APL)",
+        "name_kn": "ಪಡಿತರ ಚೀಟಿ (ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯ / ಎಪಿಎಲ್)",
+        "issuing_authority_en": "Food & Civil Supplies Dept",
+        "issuing_authority_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://nsap.nic.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Zero application fee at Nadakacheri / Gram Panchayat.",
+      "statutory_fee_notes_kn": "ನಾದಕಚೇರಿ ಅಥವಾ ಗ್ರಾಮ ಪಂಚಾಯಿತಿಯಲ್ಲಿ ಅರ್ಜಿ ಶುಲ್ಕವಿರುವುದಿಲ್ಲ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Visit nearest Nadakacheri / Grama One center with BPL ration card, age proof, and bank passbook.",
+        "Submit application for the relevant NSAP/State integrated social security pension.",
+        "Receive monthly DBT pension directly after Tahsildar verification."
+      ],
+      "steps_kn": [
+        "ಬಿಪಿಎಲ್ ಕಾರ್ಡ್, ವಯಸ್ಸಿನ ದಾಖಲೆ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್‌ನೊಂದಿಗೆ ನಾದಕಚೇರಿ / ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ.",
+        "ಸೂಕ್ತ ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಪಿಂಚಣಿ ಯೋಜನೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ತಹಶೀಲ್ದಾರ್ ಪರಿಶೀಲನೆಯ ನಂತರ ಮಾಸಿಕ ಪಿಂಚಣಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "1902",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/NSAP/1995",
+      "order_date": "1995-08-15",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://nsap.nic.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://nsap.nic.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b017",
+    "slug": "nsp-scholarship",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "central_govt",
+    "department": {
+      "code": "EDU",
+      "name_en": "Ministry of Electronics & IT / Central Ministries (Govt of India)",
+      "name_kn": "ಭಾರತ ಸರ್ಕಾರದ ಕೇಂದ್ರ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್",
+      "official_portal": "https://scholarships.gov.in"
+    },
+    "title": {
+      "en": "National Scholarship Portal (NSP Central Student Scholarships)",
+      "kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (ಕೇಂದ್ರ ವಿದ್ಯಾರ್ಥಿವೇತನ)"
+    },
+    "summary": {
+      "en": "Unified portal for Central Pre-Matric, Post-Matric, Merit-cum-Means, and AICTE/UGC scholarships across school, diploma, degree, and professional courses.",
+      "kn": "ಶಾಲಾ, ಪದವಿ, ಡಿಪ್ಲೊಮಾ ಮತ್ತು ವೃತ್ತಿಪರ ಕೋರ್ಸ್‌ಗಳ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರದ ಪ್ರೀ-ಮೆಟ್ರಿಕ್ ಮತ್ತು ಪೋಸ್ಟ್-ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ."
+    },
+    "benefits": {
+      "type": "scholarship",
+      "amount_inr": null,
+      "frequency": "annual",
+      "description_en": "Tuition & maintenance allowance scholarship credited directly via DBT (amounts depend on enrolled Central scheme & course).",
+      "description_kn": "ಬೋಧನಾ ಶುಲ್ಕ ಮತ್ತು ನಿರ್ವಹಣಾ ಭತ್ಯೆ ನೇರ ವಿದ್ಯಾರ್ಥಿಗಳ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮಾ (ಕೋರ್ಸ್ ಮತ್ತು ಯೋಜನೆಯ ಅನುಸಾರ).",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 6,
+      "max_age": 35,
+      "gender": "all",
+      "max_annual_income_inr": 250000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Bonafide student enrolled in recognized school/college meeting specific Central scholarship income and academic percentage criteria."
+      ],
+      "required_conditions_kn": [
+        "ಮಾನ್ಯತೆ ಪಡೆದ ಶಾಲೆ ಅಥವಾ ಕಾಲೇಜಿನಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು ಮತ್ತು ನಿಗದಿತ ಕುಟುಂಬ ಆದಾಯ ಮಿತಿಯೊಳಗಿರಬೇಕು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "INCOME_CERT",
+        "name_en": "Valid Income Certificate",
+        "name_kn": "ಮಾನ್ಯ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+        "issuing_authority_en": "Tahsildar / Nadakacheri",
+        "issuing_authority_kn": "ತಹಶೀಲ್ದಾರ್ / ನಾದಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "STUDY_CERT",
+        "name_en": "Bonafide Student Certificate & Previous Marksheet",
+        "name_kn": "ವ್ಯಾಸಂಗ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಹಿಂದಿನ ಅಂಕಪಟ್ಟಿ",
+        "issuing_authority_en": "School / College Principal",
+        "issuing_authority_kn": "ಶಾಲೆ / ಕಾಲೇಜು ಪ್ರಾಂಶುಪಾಲರು",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "online_or_csc",
+      "official_portal_url": "https://scholarships.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "OTR (One Time Registration) and NSP applications are completely free.",
+      "statutory_fee_notes_kn": "ಎನ್‌ಎಸ್‌ಪಿ ಒನ್-ಟೈಮ್ ನೋಂದಣಿ ಮತ್ತು ಅರ್ಜಿ ಸಲ್ಲಿಕೆ ಸಂಪೂರ್ಣ ಉಚಿತವಾಗಿದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Generate One-Time Registration (OTR) ID using Aadhaar face-auth on scholarships.gov.in.",
+        "Select your eligible Central scheme and upload marksheet, income/caste, and bank details.",
+        "Get your application verified by your institution nodal officer before the annual deadline."
+      ],
+      "steps_kn": [
+        "scholarships.gov.in ನಲ್ಲಿ ಆಧಾರ್ ಮೂಲಕ ಒನ್-ಟೈಮ್ ನೋಂದಣಿ (OTR) ಪಡೆಯಿರಿ.",
+        "ಅರ್ಹ ಕೇಂದ್ರ ವಿದ್ಯಾರ್ಥಿವೇತನ ಆಯ್ಕೆ ಮಾಡಿ ಅಂಕಪಟ್ಟಿ, ಆದಾಯ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರ ಸಲ್ಲಿಸಿ.",
+        "ನಿಮ್ಮ ಶಾಲೆ/ಕಾಲೇಜು ನೋಡಲ್ ಅಧಿಕಾರಿಗಳಿಂದ ಅರ್ಜಿ ದೃಢೀಕರಿಸಿಕೊಳ್ಳಿ."
+      ],
+      "escalation_helpline": "01206619540",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOI/NSP/DBT",
+      "order_date": "2015-07-01",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://scholarships.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://scholarships.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b018",
+    "slug": "bhagyalakshmi",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "WCD",
+      "name_en": "Department of Women and Child Development (Govt of Karnataka)",
+      "name_kn": "ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಇಲಾಖೆ (ಕರ್ನಾಟಕ ಸರ್ಕಾರ)",
+      "official_portal": "https://dwcd.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Bhagyalakshmi Scheme (Girl Child Welfare)",
+      "kn": "ಭಾಗ್ಯಲಕ್ಷ್ಮಿ ಯೋಜನೆ (ಹೆಣ್ಣು ಮಕ್ಕಳ ಸುರಕ್ಷತೆ)"
+    },
+    "summary": {
+      "en": "State financial protection bond issued in the name of BPL girl children in Karnataka, maturing at age 18 upon completing schooling and remaining unmarried.",
+      "kn": "ಕರ್ನಾಟಕದ ಬಿಪಿಎಲ್ ಕುಟುಂಬಗಳ ಹೆಣ್ಣು ಮಕ್ಕಳ ಶಿಕ್ಷಣ, ಆರೋಗ್ಯ ಮತ್ತು ೧೮ ವರ್ಷ ತುಂಬಿದ ನಂತರ ಆರ್ಥಿಕ ಭದ್ರತೆಗಾಗಿ ಸರ್ಕಾರದ ಬಾಂಡ್ ಯೋಜನೆ."
+    },
+    "benefits": {
+      "type": "savings_bond",
+      "amount_inr": null,
+      "frequency": "one_time",
+      "description_en": "Government maturity bond payable at age 18 upon completing 10th/prescribed schooling and remaining unmarried, plus annual scholarships.",
+      "description_kn": "ಹೆಣ್ಣು ಮಗುವಿಗೆ ೧೮ ವರ್ಷ ತುಂಬಿದ ನಂತರ (ವಿವಾಹವಾಗದೆ ಶಿಕ್ಷಣ ಪೂರ್ಣಗೊಳಿಸಿದರೆ) ಬಾಂಡ್ ಮೆಚ್ಯೂರಿಟಿ ಮೊತ್ತ ಮತ್ತು ವಾರ್ಷಿಕ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": null,
+      "max_age": 2,
+      "gender": "female",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL"
+      ],
+      "required_conditions_en": [
+        "Girl child born in a registered Karnataka BPL family (maximum 2 girl children per family), enrolled within 1 year of birth."
+      ],
+      "required_conditions_kn": [
+        "ಕರ್ನಾಟಕದ ಬಿಪಿಎಲ್ ಕುಟುಂಬದಲ್ಲಿ ಜನಿಸಿದ ಹೆಣ್ಣು ಮಗು (ಕುಟುಂಬದಲ್ಲಿ ಗರಿಷ್ಠ ೨ ಹೆಣ್ಣು ಮಕ್ಕಳಿಗೆ; ಜನನದ ೧ ವರ್ಷದೊಳಗೆ ನೋಂದಣಿ)."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "RATION_CARD",
+        "name_en": "Ration Card (BPL / AAY / APL)",
+        "name_kn": "ಪಡಿತರ ಚೀಟಿ (ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯ / ಎಪಿಎಲ್)",
+        "issuing_authority_en": "Food & Civil Supplies Dept",
+        "issuing_authority_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BIRTH_CERT",
+        "name_en": "Girl Child Birth Certificate & Immunization Record",
+        "name_kn": "ಹೆಣ್ಣು ಮಗುವಿನ ಜನನ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಲಸಿಕಾ ಕಾರ್ಡ್",
+        "issuing_authority_en": "Gram Panchayat / Health Center",
+        "issuing_authority_kn": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ / ಆರೋಗ್ಯ ಕೇಂದ್ರ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "grama_one_csc",
+      "official_portal_url": "https://dwcd.karnataka.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Free enrollment through local Anganwadi / Child Development Project Officer (CDPO).",
+      "statutory_fee_notes_kn": "ಸ್ಥಳೀಯ ಅಂಗನವಾಡಿ ಕೇಂದ್ರ ಮತ್ತು ಸಿಡಿಪಿಒ ಕಚೇರಿಯ ಮೂಲಕ ಉಚಿತ ನೋಂದಣಿ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Visit your nearest Anganwadi center within 1 year of the girl child birth.",
+        "Submit BPL ration card, birth certificate, and child immunization details.",
+        "Receive official Bhagyalakshmi bond certificate via CDPO office."
+      ],
+      "steps_kn": [
+        "ಮಗು ಜನಿಸಿದ ೧ ವರ್ಷದೊಳಗೆ ಹತ್ತಿರದ ಅಂಗನವಾಡಿ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ.",
+        "ಬಿಪಿಎಲ್ ಪಡಿತರ ಚೀಟಿ, ಜನನ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಲಸಿಕೆ ದಾಖಲೆಗಳನ್ನು ಸಲ್ಲಿಸಿ.",
+        "ಸಿಡಿಪಿಒ ಕಚೇರಿಯಿಂದ ಅಧಿಕೃತ ಭಾಗ್ಯಲಕ್ಷ್ಮಿ ಬಾಂಡ್ ಪ್ರಮಾಣಪತ್ರ ಪಡೆಯಿರಿ."
+      ],
+      "escalation_helpline": "1098",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOK/WCD/BL/2006",
+      "order_date": "2006-03-31",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://dwcd.karnataka.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://dwcd.karnataka.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b019",
+    "slug": "vidyasiri",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "EDU",
+      "name_en": "Backward Classes Welfare & Social Welfare Depts (Karnataka)",
+      "name_kn": "ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಮತ್ತು ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆ (ಕರ್ನಾಟಕ ಸರ್ಕಾರ)",
+      "official_portal": "https://ssp.postmatric.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Vidyasiri (Food & Accommodation Allowance)",
+      "kn": "ವಿದ್ಯಾಸಿರಿ ಯೋಜನೆ (ಊಟ ಮತ್ತು ವಸತಿ ಸಹಾಯಧನ)"
+    },
+    "summary": {
+      "en": "Monthly food and accommodation stipend for SC, ST, OBC, and Minority post-matric college students in Karnataka who do not receive government hostel seats.",
+      "kn": "ಸರ್ಕಾರಿ ವಸತಿ ನಿಲಯದಲ್ಲಿ ಪ್ರವೇಶ ಸಿಗದ ಕರ್ನಾಟಕದ ಎಸ್‌ಸಿ, ಎಸ್‌ಟಿ, ಒಬಿಸಿ ಮತ್ತು ಅಲ್ಪಸಂಖ್ಯಾತ ಕಾಲೇಜು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಊಟ-ವಸತಿ ಭತ್ಯೆ."
+    },
+    "benefits": {
+      "type": "scholarship",
+      "amount_inr": 1500,
+      "frequency": "monthly",
+      "description_en": "Monthly DBT stipend (10 academic months/year) toward food and accommodation expenses.",
+      "description_kn": "ಶೈಕ್ಷಣಿಕ ವರ್ಷದ ೧೦ ತಿಂಗಳುಗಳವರೆಗೆ ಮಾಸಿಕ ಊಟ ಮತ್ತು ವಸತಿ ಸಹಾಯಧನ ನೇರವಾಗಿ ವಿದ್ಯಾರ್ಥಿ ಖಾತೆಗೆ ಜಮಾ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 15,
+      "max_age": 30,
+      "gender": "all",
+      "max_annual_income_inr": 250000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Karnataka domicile student enrolled in post-matric course (PUC/Diploma/Degree/PG) living away from hometown without a government hostel seat."
+      ],
+      "required_conditions_kn": [
+        "ಕರ್ನಾಟಕದ ವಿದ್ಯಾರ್ಥಿಯಾಗಿದ್ದು, ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್‌ನಲ್ಲಿ ಓದುತ್ತಿದ್ದು ಸರ್ಕಾರಿ ಹಾಸ್ಟೆಲ್ ಸೀಟು ಸಿಗದವರು ಅರ್ಹರು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "INCOME_CERT",
+        "name_en": "Valid Income Certificate",
+        "name_kn": "ಮಾನ್ಯ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+        "issuing_authority_en": "Tahsildar / Nadakacheri",
+        "issuing_authority_kn": "ತಹಶೀಲ್ದಾರ್ / ನಾದಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "CASTE_CERT",
+        "name_en": "Caste Certificate (where applicable)",
+        "name_kn": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (ಅನ್ವಯವಾಗುವಲ್ಲಿ)",
+        "issuing_authority_en": "Tahsildar / Nadakacheri",
+        "issuing_authority_kn": "ತಹಶೀಲ್ದಾರ್ / ನಾದಕಚೇರಿ",
+        "is_mandatory": false,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "grama_one_csc",
+      "official_portal_url": "https://ssp.postmatric.karnataka.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Application on Karnataka State Scholarship Portal (SSP) is completely free.",
+      "statutory_fee_notes_kn": "ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (SSP) ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಕೆ ಉಚಿತವಾಗಿದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Register your Student ID on ssp.postmatric.karnataka.gov.in.",
+        "Select Vidyasiri / Food & Accommodation assistance and link college admission & RD numbers (caste/income).",
+        "Track verification and DBT status through your SSP student dashboard."
+      ],
+      "steps_kn": [
+        "ssp.postmatric.karnataka.gov.in ನಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿ ಖಾತೆ ರಚಿಸಿ.",
+        "ವಿದ್ಯಾಸಿರಿ ಆಯ್ಕೆ ಮಾಡಿ ಆರ್‌ಡಿ (RD) ಸಂಖ್ಯೆಯ ಜಾತಿ/ಆದಾಯ ಮತ್ತು ಕಾಲೇಜು ದಾಖಲೆ ಲಿಂಕ್ ಮಾಡಿ.",
+        "ಎಸ್‌ಎಸ್‌ಪಿ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ ಮಂಜೂರಾತಿ ಮತ್ತು ಹಣ ಜಮೆ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ."
+      ],
+      "escalation_helpline": "1902",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOK/BCWD/VIDYASIRI/2013",
+      "order_date": "2013-08-01",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://bcwd.karnataka.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://ssp.postmatric.karnataka.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b020",
+    "slug": "basava-vasati",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "HOUSING",
+      "name_en": "Rajiv Gandhi Housing Corporation Ltd. (Govt of Karnataka)",
+      "name_kn": "ರಾಜೀವ್ ಗಾಂಧಿ ವಸತಿ ನಿಗಮ ನಿಯಮಿತ (ಕರ್ನಾಟಕ ಸರ್ಕಾರ)",
+      "official_portal": "https://ashraya.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Basava Vasati Yojana (Karnataka Rural Housing)",
+      "kn": "ಬಸವ ವಸತಿ ಯೋಜನೆ (ಕರ್ನಾಟಕ ಗ್ರಾಮೀಣ ವಸತಿ)"
+    },
+    "summary": {
+      "en": "Karnataka state housing subsidy helping rural economically weaker families construct permanent pucca homes on their own or allotted residential sites.",
+      "kn": "ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ಬಡ ಮತ್ತು ವಸತಿ ರಹಿತ ಕುಟುಂಬಗಳಿಗೆ ಸ್ವಂತ ನಿವೇಶನದಲ್ಲಿ ಪಕ್ಕಾ ಮನೆ ನಿರ್ಮಿಸಲು ರಾಜ್ಯ ಸರ್ಕಾರದ ವಸತಿ ಸಹಾಯಧನ."
+    },
+    "benefits": {
+      "type": "subsidy_grant",
+      "amount_inr": null,
+      "frequency": "one_time",
+      "description_en": "State housing subsidy disbursed in construction-linked installments directly to beneficiaries selected by Gram Sabha.",
+      "description_kn": "ಗ್ರಾಮ ಸಭೆಯಿಂದ ಆಯ್ಕೆಯಾದ ಫಲಾನುಭವಿಗಳಿಗೆ ಮನೆ ನಿರ್ಮಾಣದ ಹಂತಗಳ ಅನುಸಾರ ರಾಜ್ಯ ಸರ್ಕಾರದ ವಸತಿ ಸಹಾಯಧನ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL"
+      ],
+      "required_conditions_en": [
+        "Permanent rural Karnataka resident without a pucca house, owning residential site/land and selected through Gram Panchayat / Gram Sabha."
+      ],
+      "required_conditions_kn": [
+        "ಪಕ್ಕಾ ಮನೆ ಹೊಂದಿರದ, ಸ್ವಂತ ನಿವೇಶನವಿರುವ ಮತ್ತು ಗ್ರಾಮ ಸಭೆಯಿಂದ ಆಯ್ಕೆಯಾದ ಕರ್ನಾಟಕದ ಬಿಪಿಎಲ್ ಕುಟುಂಬಗಳು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "RATION_CARD",
+        "name_en": "Ration Card (BPL / AAY / APL)",
+        "name_kn": "ಪಡಿತರ ಚೀಟಿ (ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯ / ಎಪಿಎಲ್)",
+        "issuing_authority_en": "Food & Civil Supplies Dept",
+        "issuing_authority_kn": "ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "INCOME_CERT",
+        "name_en": "Valid Income Certificate",
+        "name_kn": "ಮಾನ್ಯ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+        "issuing_authority_en": "Tahsildar / Nadakacheri",
+        "issuing_authority_kn": "ತಹಶೀಲ್ದಾರ್ / ನಾದಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "grama_one_csc",
+      "official_portal_url": "https://ashraya.karnataka.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Selection happens transparently in Gram Sabha; zero application fee.",
+      "statutory_fee_notes_kn": "ಗ್ರಾಮ ಸಭೆಯಲ್ಲಿ ಫಲಾನುಭವಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗುತ್ತದೆ; ಅರ್ಜಿ ಶುಲ್ಕವಿರುವುದಿಲ್ಲ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Apply during Gram Panchayat / Gram Sabha housing beneficiary call.",
+        "Submit Aadhaar, BPL ration card, site khata, and bank details to Panchayat PDO.",
+        "Track house sanction and installment release on ashraya.karnataka.gov.in."
+      ],
+      "steps_kn": [
+        "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ / ಗ್ರಾಮ ಸಭೆಯಲ್ಲಿ ವಸತಿ ಯೋಜನೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಆಧಾರ್, ಬಿಪಿಎಲ್ ಕಾರ್ಡ್, ನಿವೇಶನ ಖಾತಾ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರಗಳನ್ನು ಪಿಡಿಒಗೆ ನೀಡಿ.",
+        "ashraya.karnataka.gov.in ನಲ್ಲಿ ಮಂಜೂರಾತಿ ಮತ್ತು ಕಂತುಗಳ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ."
+      ],
+      "escalation_helpline": "08023118888",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOK/RGRHCL/BVY",
+      "order_date": "2010-06-01",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://ashraya.karnataka.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://ashraya.karnataka.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b021",
+    "slug": "ganga-kalyana",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "AGRI",
+      "name_en": "Karnataka Social / Backward / Minority Development Corporations",
+      "name_kn": "ಕರ್ನಾಟಕ ಅಭಿವೃದ್ಧಿ ನಿಗಮಗಳು (ಸಮಾಜ ಮತ್ತು ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ)",
+      "official_portal": "https://sevasindhuservices.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Ganga Kalyana Irrigation Scheme",
+      "kn": "ಗಂಗಾ ಕಲ್ಯಾಣ ನೀರಾವರಿ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Government subsidy for drilling borewells and supplying irrigation pump sets to SC, ST, OBC, and Minority small & marginal farmers in Karnataka.",
+      "kn": "ಕರ್ನಾಟಕದ ಎಸ್‌ಸಿ, ಎಸ್‌ಟಿ, ಒಬಿಸಿ ಮತ್ತು ಅಲ್ಪಸಂಖ್ಯಾತ ಸಣ್ಣ ಮತ್ತು ಅತಿ ಸಣ್ಣ ರೈತರ ಜಮೀನಿಗೆ ಬೋರ್‌ವೆಲ್ ಕೊರೆಸಲು ಮತ್ತು ಪಂಪ್‌ಸೆಟ್ ಅಳವಡಿಸಲು ಸಹಾಯಧನ."
+    },
+    "benefits": {
+      "type": "subsidy_grant",
+      "amount_inr": null,
+      "frequency": "one_time",
+      "description_en": "Subsidized borewell drilling, pump set, and energization support for eligible small & marginal farmers.",
+      "description_kn": "ಅರ್ಹ ಸಣ್ಣ ರೈತರ ಕೃಷಿ ಜಮೀನಿಗೆ ಕೊಳವೆಬಾವಿ ಕೊರೆಸುವಿಕೆ, ಪಂಪ್‌ಸೆಟ್ ಮತ್ತು ವಿದ್ಯುತ್ ಸಂಪರ್ಕ ಸಹಾಯಧನ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": null,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "Minority"
+      ],
+      "occupation_types": [
+        "farmer"
+      ],
+      "land_holding_max_acres": 5,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Small/marginal farmer belonging to SC/ST/OBC/Minority owning unirrigated agricultural land in Karnataka."
+      ],
+      "required_conditions_kn": [
+        "ನೀರಾವರಿ ಸೌಲಭ್ಯವಿಲ್ಲದ ಕೃಷಿ ಭೂಮಿ ಹೊಂದಿರುವ ಕರ್ನಾಟಕದ ಎಸ್‌ಸಿ/ಎಸ್‌ಟಿ/ಒಬಿಸಿ/ಅಲ್ಪಸಂಖ್ಯಾತ ಸಣ್ಣ ರೈತರು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "LAND_RTC",
+        "name_en": "Land Record (RTC / Pahani)",
+        "name_kn": "ಭೂ ದಾಖಲೆ (ಆರ್‌ಟಿಸಿ / ಪಹಣಿ)",
+        "issuing_authority_en": "Revenue Dept (Bhoomi)",
+        "issuing_authority_kn": "ಕಂದಾಯ ಇಲಾಖೆ (ಭೂಮಿ)",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "CASTE_CERT",
+        "name_en": "Caste Certificate (where applicable)",
+        "name_kn": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (ಅನ್ವಯವಾಗುವಲ್ಲಿ)",
+        "issuing_authority_en": "Tahsildar / Nadakacheri",
+        "issuing_authority_kn": "ತಹಶೀಲ್ದಾರ್ / ನಾದಕಚೇರಿ",
+        "is_mandatory": false,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "INCOME_CERT",
+        "name_en": "Valid Income Certificate",
+        "name_kn": "ಮಾನ್ಯ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+        "issuing_authority_en": "Tahsildar / Nadakacheri",
+        "issuing_authority_kn": "ತಹಶೀಲ್ದಾರ್ / ನಾದಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "grama_one_csc",
+      "official_portal_url": "https://sevasindhuservices.karnataka.gov.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Apply via Seva Sindhu under your respective state development corporation (KSCSTDC / DBCDC / KMDC).",
+      "statutory_fee_notes_kn": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸಂಬಂಧಿತ ಅಭಿವೃದ್ಧಿ ನಿಗಮದಡಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Gather RTC/Pahani, small farmer certificate, caste & income RD certificates, and bank passbook.",
+        "Apply online at sevasindhuservices.karnataka.gov.in or through Grama One.",
+        "Await groundwater survey and district committee approval for borewell work."
+      ],
+      "steps_kn": [
+        "ಆರ್‌ಟಿಸಿ/ಪಹಣಿ, ಸಣ್ಣ ರೈತ ಪ್ರಮಾಣಪತ್ರ, ಜಾತಿ/ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಸಿದ್ಧಪಡಿಸಿ.",
+        "sevasindhuservices.karnataka.gov.in ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರದಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಅಂತರ್ಜಲ ಸಮೀಕ್ಷೆ ಮತ್ತು ಜಿಲ್ಲಾ ಸಮಿತಿ ಅನುಮೋದನೆಯ ನಂತರ ಕೊಳವೆಬಾವಿ ಕಾಮಗಾರಿ ಆರಂಭವಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "1902",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOK/SWD/GANGAKALYANA",
+      "order_date": "1997-01-01",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://sevasindhuservices.karnataka.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://sevasindhuservices.karnataka.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b022",
+    "slug": "udyogini-karnataka",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "MSME",
+      "name_en": "Karnataka State Women’s Development Corporation (KSWDC)",
+      "name_kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ಮಹಿಳಾ ಅಭಿವೃದ್ಧಿ ನಿಗಮ (ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಕಲ್ಯಾಣ ಇಲಾಖೆ)",
+      "official_portal": "https://sevasindhuservices.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Udyogini Women Entrepreneurship Scheme",
+      "kn": "ಉದ್ಯೋಗಿನಿ ಮಹಿಳಾ ಸ್ವ-ಉದ್ಯೋಗ ಯೋಜನೆ"
+    },
+    "summary": {
+      "en": "Bank-linked loans up to ₹3 lakh with 30% to 50% government subsidy helping Karnataka women start tailoring, dairy, retail, and micro-service ventures.",
+      "kn": "ಕರ್ನಾಟಕದ ಮಹಿಳೆಯರು ಸ್ವ-ಉದ್ಯೋಗ (ಹೈನುಗಾರಿಕೆ, ಟೈಲರಿಂಗ್, ವ್ಯಾಪಾರ ಇತ್ಯಾದಿ) ಆರಂಭಿಸಲು ₹೩ ಲಕ್ಷದವರೆಗೆ ಬ್ಯಾಂಕ್ ಸಾಲ ಮತ್ತು ಶೇ.೩೦–೫೦ ರಷ್ಟು ಸಹಾಯಧನ."
+    },
+    "benefits": {
+      "type": "subsidy_loan",
+      "amount_inr": 300000,
+      "frequency": "one_time",
+      "description_en": "Loans up to ₹3,00,000 with 30%–50% state government subsidy (higher 50% subsidy for SC/ST women).",
+      "description_kn": "₹೩,೦೦,೦೦೦ ವರೆಗೆ ಬ್ಯಾಂಕ್ ಸಾಲ ಹಾಗೂ ಶೇ.೩೦ ರಿಂದ ಶೇ.೫೦ ರವರೆಗೆ ಸರ್ಕಾರಿ ಸಹಾಯಧನ (ಎಸ್‌ಸಿ/ಎಸ್‌ಟಿ ಮಹಿಳೆಯರಿಗೆ ಹೆಚ್ಚಿನ ಸಹಾಯಧನ).",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 55,
+      "gender": "female",
+      "max_annual_income_inr": 200000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Permanent resident women of Karnataka aged 18–55 years; priority for widows, destitute women, and SC/ST/OBC entrepreneurs."
+      ],
+      "required_conditions_kn": [
+        "೧೮ ರಿಂದ ೫೫ ವರ್ಷದೊಳಗಿನ ಕರ್ನಾಟಕದ ಮಹಿಳೆಯರು; ವಿಧವೆಯರು, ನಿರ್ಗತಿಕರು ಮತ್ತು ಎಸ್‌ಸಿ/ಎಸ್‌ಟಿ ಮಹಿಳೆಯರಿಗೆ ಆದ್ಯತೆ."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "INCOME_CERT",
+        "name_en": "Valid Income Certificate",
+        "name_kn": "ಮಾನ್ಯ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+        "issuing_authority_en": "Tahsildar / Nadakacheri",
+        "issuing_authority_kn": "ತಹಶೀಲ್ದಾರ್ / ನಾದಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "CASTE_CERT",
+        "name_en": "Caste Certificate (where applicable)",
+        "name_kn": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (ಅನ್ವಯವಾಗುವಲ್ಲಿ)",
+        "issuing_authority_en": "Tahsildar / Nadakacheri",
+        "issuing_authority_kn": "ತಹಶೀಲ್ದಾರ್ / ನಾದಕಚೇರಿ",
+        "is_mandatory": false,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "grama_one_csc",
+      "official_portal_url": "https://sevasindhuservices.karnataka.gov.in",
+      "statutory_fee_inr": null,
+      "statutory_fee_status": "unknown",
+      "statutory_fee_notes_en": "Submit via Seva Sindhu / KSWDC; bank appraisal applies for project loan.",
+      "statutory_fee_notes_kn": "ಸೇವಾ ಸಿಂಧು / ಕೆಎಸ್‌ಡಬ್ಲ್ಯುಡಿಸಿ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ; ಬ್ಯಾಂಕ್ ಪರಿಶೀಲನೆ ಅನ್ವಯಿಸುತ್ತದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Prepare a simple business quotation (e.g., tailoring machines, dairy unit, retail shop).",
+        "Apply on sevasindhuservices.karnataka.gov.in under KSWDC Udyogini or visit Grama One.",
+        "Attend district selection interaction and complete bank loan sanction."
+      ],
+      "steps_kn": [
+        "ನಿಮ್ಮ ಉದ್ಯಮ ಯೋಜನೆ ಮತ್ತು ಕೋಟೇಷನ್ (ಉದಾ: ಹೈನುಗಾರಿಕೆ, ಟೈಲರಿಂಗ್, ಅಂಗಡಿ) ಸಿದ್ಧಪಡಿಸಿ.",
+        "sevasindhuservices.karnataka.gov.in ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರದ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಜಿಲ್ಲಾ ಸಮಿತಿ ಆಯ್ಕೆಯ ನಂತರ ಬ್ಯಾಂಕ್ ಸಾಲ ಮತ್ತು ಸಬ್ಸಿಡಿ ಬಿಡುಗಡೆಯಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "181",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOK/KSWDC/UDYOGINI",
+      "order_date": "1997-04-01",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://sevasindhuservices.karnataka.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://sevasindhuservices.karnataka.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
+      "is_active": true
+    }
+  },
+  {
+    "id": "e4a1f630-9b8e-4a6c-b3a1-7c9802f1b023",
+    "slug": "karnataka-disability-pension",
+    "version": "1.0.0",
+    "status": "published",
+    "sponsoring_government": "karnataka_state",
+    "department": {
+      "code": "SWD",
+      "name_en": "Department for Empowerment of Differently Abled (Karnataka)",
+      "name_kn": "ವಿಕಲಚೇತನರ ಮತ್ತು ಹಿರಿಯ ನಾಗರಿಕರ ಸಬಲೀಕರಣ ಇಲಾಖೆ (ಕರ್ನಾಟಕ ಸರ್ಕಾರ)",
+      "official_portal": "https://nadakacheri.karnataka.gov.in"
+    },
+    "title": {
+      "en": "Karnataka Disability Pension (Adharita Masashana)",
+      "kn": "ಕರ್ನಾಟಕ ವಿಕಲಚೇತನರ ಮಾಸಾಶನ (ಪಿಂಚಣಿ ಯೋಜನೆ)"
+    },
+    "summary": {
+      "en": "Monthly social security pension up to ₹2,000 via DBT for Karnataka citizens holding a UDID card with certified disability (40%+ / 75%+ severe tiers).",
+      "kn": "ಯುಡಿಐಡಿ ಕಾರ್ಡ್ ಹೊಂದಿರುವ ಕರ್ನಾಟಕದ ಶೇ.೪೦+ ಮತ್ತು ಶೇ.೭೫+ ತೀವ್ರ ವಿಕಲಚೇತನ ನಾಗರಿಕರಿಗೆ ಮಾಸಿಕ ₹೨,೦೦೦ ವರೆಗೆ ನೇರ ಪಿಂಚಣಿ."
+    },
+    "benefits": {
+      "type": "pension",
+      "amount_inr": 2000,
+      "frequency": "monthly",
+      "description_en": "Monthly DBT maintenance allowance (up to ₹2,000/month for severe disability 75%+ and tiered support for 40%+ disability).",
+      "description_kn": "ತೀವ್ರ ವಿಕಲಚೇತನರಿಗೆ (ಶೇ.೭೫+) ಮಾಸಿಕ ₹೨,೦೦೦ ವರೆಗೆ ಮತ್ತು ಶೇ.೪೦+ ವಿಕಲಚೇತನರಿಗೆ ನಿಗದಿತ ಮಾಸಿಕ ಪಿಂಚಣಿ.",
+      "verification_status": "verified"
+    },
+    "eligibility": {
+      "min_age": null,
+      "max_age": null,
+      "gender": "all",
+      "max_annual_income_inr": 120000,
+      "caste_categories": [
+        "SC",
+        "ST",
+        "OBC",
+        "General",
+        "Minority"
+      ],
+      "occupation_types": [
+        "all"
+      ],
+      "land_holding_max_acres": null,
+      "ration_card_types": [
+        "AAY",
+        "BPL",
+        "APL",
+        "none"
+      ],
+      "required_conditions_en": [
+        "Permanent resident of Karnataka possessing a valid UDID card certifying 40% or higher disability."
+      ],
+      "required_conditions_kn": [
+        "ಕರ್ನಾಟಕದ ಖಾಯಂ ನಿವಾಸಿಯಾಗಿದ್ದು ಶೇ.೪೦ ಅಥವಾ ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ವಿಕಲತೆ ದೃಢೀಕರಿಸುವ ಮಾನ್ಯ ಯುಡಿಐಡಿ (UDID) ಕಾರ್ಡ್ ಹೊಂದಿರಬೇಕು."
+      ],
+      "exclusions_en": [],
+      "exclusions_kn": [],
+      "verification_status": "verified"
+    },
+    "documents": [
+      {
+        "code": "AADHAAR",
+        "name_en": "Aadhaar Card",
+        "name_kn": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_kn": "ಯುಐಡಿಎಐ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "BANK_PASSBOOK",
+        "name_en": "Aadhaar-Seeded Bank Account Passbook",
+        "name_kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "issuing_authority_en": "Commercial / Gramin Bank / Post Office",
+        "issuing_authority_kn": "ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "INCOME_CERT",
+        "name_en": "Valid Income Certificate",
+        "name_kn": "ಮಾನ್ಯ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+        "issuing_authority_en": "Tahsildar / Nadakacheri",
+        "issuing_authority_kn": "ತಹಶೀಲ್ದಾರ್ / ನಾದಕಚೇರಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      },
+      {
+        "code": "UDID_CARD",
+        "name_en": "Unique Disability ID (UDID) Card / Medical Certificate",
+        "name_kn": "ಯುಡಿಐಡಿ (UDID) ಕಾರ್ಡ್ / ವೈದ್ಯಕೀಯ ಪ್ರಮಾಣಪತ್ರ",
+        "issuing_authority_en": "District Medical Board / SWavlamban Portal",
+        "issuing_authority_kn": "ಜಿಲ್ಲಾ ವೈದ್ಯಕೀಯ ಮಂಡಳಿ",
+        "is_mandatory": true,
+        "alternatives": [],
+        "verification_status": "verified"
+      }
+    ],
+    "application_process": {
+      "mode": "grama_one_csc",
+      "official_portal_url": "https://nadakacheri.karnataka.gov.in",
+      "statutory_fee_inr": 0,
+      "statutory_fee_status": "verified",
+      "statutory_fee_notes_en": "Free pension enrollment at Nadakacheri / Grama One / Village Revenue Office.",
+      "statutory_fee_notes_kn": "ನಾದಕಚೇರಿ ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರದಲ್ಲಿ ಪಿಂಚಣಿ ನೋಂದಣಿ ಉಚಿತವಾಗಿದೆ.",
+      "processing_sla_days": 30,
+      "steps_en": [
+        "Obtain your UDID card via swavlambancard.gov.in / District Government Hospital.",
+        "Submit Aadhaar, UDID card, income certificate, and bank passbook at Nadakacheri or Grama One.",
+        "Monthly pension begins via DBT after Tahsildar / Revenue Inspector sanction."
+      ],
+      "steps_kn": [
+        "ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ ಅಥವಾ ಸ್ವಾವಲಂಬನ್ ಪೋರ್ಟಲ್ ಮೂಲಕ ಯುಡಿಐಡಿ ಕಾರ್ಡ್ ಪಡೆಯಿರಿ.",
+        "ಆಧಾರ್, ಯುಡಿಐಡಿ, ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಅನ್ನು ನಾದಕಚೇರಿ ಅಥವಾ ಗ್ರಾಮ ಒನ್‌ನಲ್ಲಿ ಸಲ್ಲಿಸಿ.",
+        "ತಹಶೀಲ್ದಾರ್ ಮಂಜೂರಾತಿಯ ನಂತರ ಪ್ರತಿ ತಿಂಗಳು ಖಾತೆಗೆ ಪಿಂಚಣಿ ಜಮೆಯಾಗುತ್ತದೆ."
+      ],
+      "escalation_helpline": "1902",
+      "verification_status": "verified"
+    },
+    "governance": {
+      "gazette_notification_no": "GOK/REV/SS/UDID",
+      "order_date": "2018-04-01",
+      "verification_date": "2026-12-12",
+      "created_by_officer_id": null,
+      "approved_by_reviewer_id": null,
+      "source_citation_url": "https://nadakacheri.karnataka.gov.in",
+      "next_review_due": "2027-03-31",
+      "approved_at": "2026-12-12T00:00:00Z",
+      "content_revision": 1,
+      "approved_revision": 1
+    },
+    "source_monitoring": {
+      "monitoring_url": "https://nadakacheri.karnataka.gov.in",
+      "check_interval_hours": 24,
+      "monitored_selector": null,
+      "last_hash": null,
+      "last_checked_at": null,
       "is_active": true
     }
   }
