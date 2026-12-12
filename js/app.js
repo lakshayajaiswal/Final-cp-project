@@ -12,8 +12,9 @@ document.addEventListener('DOMContentLoaded', () => {
   // 2. Initialize Service Worker for Offline PWA
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('/sw.js')
+      navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' })
         .then((reg) => {
+          reg.update();
           console.log('[GramKalyan SW] Registered successfully, scope:', reg.scope);
         })
         .catch((err) => {

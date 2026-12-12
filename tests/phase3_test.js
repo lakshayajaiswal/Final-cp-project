@@ -156,7 +156,7 @@ console.log('\n5. Checking Service Worker Manifest (sw.js)...');
 const swContent = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
 
 assert(
-  swContent.includes('gramkalyan-shell-v3') || swContent.includes('gramkalyan-shell-v4') || swContent.includes('gramkalyan-shell-v5') || swContent.includes('gramkalyan-shell-v6') || swContent.includes('gramkalyan-shell-v7') || swContent.includes('gramkalyan-shell-v8') || swContent.includes('gramkalyan-shell-v9') || swContent.includes('gramkalyan-shell-v10') || swContent.includes('gramkalyan-shell-v11') || swContent.includes('gramkalyan-shell-v12'),
+  swContent.includes('gramkalyan-shell-v3') || swContent.includes('gramkalyan-shell-v4') || swContent.includes('gramkalyan-shell-v5') || swContent.includes('gramkalyan-shell-v6') || swContent.includes('gramkalyan-shell-v7') || swContent.includes('gramkalyan-shell-v8') || swContent.includes('gramkalyan-shell-v9') || swContent.includes('gramkalyan-shell-v10') || swContent.includes('gramkalyan-shell-v11') || swContent.includes('gramkalyan-shell-v12') || swContent.includes('gramkalyan-shell-v13'),
   'Service Worker bumped to gramkalyan-shell-v3 or higher'
 );
 assert(swContent.includes("'/centers.html'"), 'sw.js caches /centers.html');

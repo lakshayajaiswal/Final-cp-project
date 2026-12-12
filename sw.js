@@ -4,7 +4,7 @@
  * Guarantees zero-network offline functionality for rural low-connectivity areas.
  */
 
-const CACHE_NAME = 'gramkalyan-shell-v12';
+const CACHE_NAME = 'gramkalyan-shell-v13';
 
 const APP_SHELL_FILES = [
   '/',
@@ -41,12 +41,39 @@ const APP_SHELL_FILES = [
   '/assets/icons/favicon.svg'
 ];
 
-// 1. Installation: Pre-cache App Shell
+/**
+ * Clones any redirected Response into a clean non-redirected Response
+ * so Chromium/Brave navigation requests (redirect: 'manual') never abort with ERR_FAILED
+ * when Cloudflare Pages issues 308 clean-URL redirects.
+ */
+async function toCleanResponse(response) {
+  if (!response || !response.redirected) return response;
+  const body = await response.arrayBuffer();
+  return new Response(body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers: new Headers(response.headers)
+  });
+}
+
+// 1. Installation: Pre-cache App Shell safely (stripping redirect flags)
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
+    caches.open(CACHE_NAME).then(async (cache) => {
       console.log('[GramKalyan SW] Precaching app shell...');
-      return cache.addAll(APP_SHELL_FILES);
+      await Promise.allSettled(
+        APP_SHELL_FILES.map(async (url) => {
+          try {
+            const res = await fetch(url, { redirect: 'follow', cache: 'no-cache' });
+            if (res && res.ok) {
+              const clean = await toCleanResponse(res);
+              await cache.put(url, clean);
+            }
+          } catch (err) {
+            console.warn('[GramKalyan SW] Precache skipped:', url, err);
+          }
+        })
+      );
     }).then(() => self.skipWaiting())
   );
 });
@@ -68,13 +95,46 @@ self.addEventListener('activate', (event) => {
 });
 
 // 3. Fetch Strategy:
-// For /data/*.json -> Stale-While-Revalidate
-// For app shell assets -> Cache-First with Network fallback
+// - Navigation requests -> Network-First (with follow + cleanResponse) + Cache fallback
+// - /data/*.json -> Stale-While-Revalidate
+// - Static assets -> Cache-First with Network fallback
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
 
-  // Ignore non-GET requests
-  if (event.request.method !== 'GET') return;
+  // Ignore non-GET requests or external origins
+  if (event.request.method !== 'GET' || url.origin !== self.location.origin) return;
+
+  // Navigation requests (prevents ERR_FAILED on Cloudflare Pages 308 .html -> clean URL redirects)
+  if (event.request.mode === 'navigate') {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE_NAME);
+      try {
+        const netRes = await fetch(event.request.url, { redirect: 'follow' });
+        if (netRes && netRes.ok) {
+          const clean = await toCleanResponse(netRes);
+          await cache.put(url.pathname, clean.clone());
+          return clean;
+        }
+      } catch (_err) {
+        // Offline or network unreachable — fall through to cache
+      }
+
+      const cached =
+        (await cache.match(url.pathname, { ignoreSearch: true })) ||
+        (await cache.match(url.pathname + '.html', { ignoreSearch: true })) ||
+        (await cache.match('/index.html')) ||
+        (await cache.match('/'));
+
+      if (cached) {
+        return toCleanResponse(cached);
+      }
+      return new Response('<h1>Offline</h1><p>Please check your internet connection.</p>', {
+        status: 503,
+        headers: { 'Content-Type': 'text/html; charset=utf-8' }
+      });
+    })());
+    return;
+  }
 
   // Stale-While-Revalidate for catalog, centers, and helplines data
   if (url.pathname.endsWith('.json') && url.pathname.includes('/data/')) {
@@ -82,9 +142,10 @@ self.addEventListener('fetch', (event) => {
       caches.open(CACHE_NAME).then(async (cache) => {
         const cachedResponse = await cache.match(event.request);
         const fetchPromise = fetch(event.request)
-          .then((networkResponse) => {
+          .then(async (networkResponse) => {
             if (networkResponse && networkResponse.status === 200) {
-              cache.put(event.request, networkResponse.clone());
+              const clean = await toCleanResponse(networkResponse.clone());
+              await cache.put(event.request, clean);
             }
             return networkResponse;
           })
@@ -98,25 +159,22 @@ self.addEventListener('fetch', (event) => {
 
   // Cache-First for all static app assets
   event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
+    caches.match(event.request).then(async (cachedResponse) => {
       if (cachedResponse) {
-        return cachedResponse;
+        return toCleanResponse(cachedResponse);
       }
-      return fetch(event.request).then((networkResponse) => {
+      try {
+        const networkResponse = await fetch(event.request);
         if (!networkResponse || networkResponse.status !== 200 || networkResponse.type !== 'basic') {
           return networkResponse;
         }
-        const responseToCache = networkResponse.clone();
-        caches.open(CACHE_NAME).then((cache) => {
-          cache.put(event.request, responseToCache);
-        });
-        return networkResponse;
-      }).catch(() => {
-        // Fallback for HTML navigation requests when completely offline
-        if (event.request.headers.get('accept')?.includes('text/html')) {
-          return caches.match('/index.html');
-        }
-      });
+        const clean = await toCleanResponse(networkResponse);
+        const cache = await caches.open(CACHE_NAME);
+        await cache.put(event.request, clean.clone());
+        return clean;
+      } catch (_err) {
+        return new Response('', { status: 504, statusText: 'Offline' });
+      }
     })
   );
 });
