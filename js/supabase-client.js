@@ -101,7 +101,18 @@ class GramKalyanAuthManager {
 
   async configureLiveCredentials(url, anonKey, vapidKey = '') {
     if (url && anonKey) {
-      this.supabaseUrl = url.trim().replace(/\/+$/, '');
+      const cleanedUrl = url.trim().replace(/\/+$/, '');
+      let parsed;
+      try {
+        parsed = new URL(cleanedUrl);
+      } catch (_) {
+        throw new Error('Invalid Supabase Project URL.');
+      }
+      if (parsed.protocol !== 'https:' || !parsed.hostname.endsWith('.supabase.co')) {
+        throw new Error('Supabase URL must use HTTPS and end with .supabase.co.');
+      }
+
+      this.supabaseUrl = cleanedUrl;
       this.supabaseAnonKey = anonKey.trim();
       localStorage.setItem('gk_supabase_url', this.supabaseUrl);
       localStorage.setItem('gk_supabase_anon_key', this.supabaseAnonKey);

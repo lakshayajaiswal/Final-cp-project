@@ -38,7 +38,12 @@ class SchemeDetailEngine {
       const response = await fetch('/data/schemes.json');
       if (!response.ok) throw new Error(`HTTP error ${response.status}`);
       const schemes = await response.json();
-      this.scheme = schemes.find(s => s.slug === this.slug) || schemes[0];
+      if (this.slug) {
+        this.scheme = schemes.find(s => s.slug === this.slug) || null;
+        if (!this.scheme) throw new Error('Requested scheme slug not found');
+      } else {
+        this.scheme = schemes[0];
+      }
       this.render();
     } catch (err) {
       console.error('[GramKalyan Detail] Failed to load scheme:', err);
@@ -62,19 +67,37 @@ class SchemeDetailEngine {
     const currentLang = window.i18n ? window.i18n.getLang() : 'kn';
     const s = this.scheme;
 
-    const title = currentLang === 'kn' ? s.title.kn : s.title.en;
-    const summary = currentLang === 'kn' ? s.summary.kn : s.summary.en;
-    const deptName = currentLang === 'kn' ? s.department.name_kn : s.department.name_en;
-    const benefitDesc = currentLang === 'kn' ? s.benefits.description_kn : s.benefits.description_en;
-    const isKarnataka = s.sponsoring_government === 'karnataka_state';
-    const govtBadgeText = isKarnataka
-      ? (currentLang === 'kn' ? 'ಕರ್ನಾಟಕ ರಾಜ್ಯ ಸರ್ಕಾರಿ ಯೋಜನೆ' : 'Karnataka State Welfare Scheme')
-      : (currentLang === 'kn' ? 'ಕೇಂದ್ರ ಸರ್ಕಾರಿ ಯೋಜನೆ' : 'Central Government Scheme');
+    const esc = (v) => String(v ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+    const safeUrl = (u) => {
+      if (!u || typeof u !== 'string') return '';
+      try {
+        const parsed = new URL(u);
+        return parsed.protocol === 'https:' ? parsed.href : '';
+      } catch (_) {
+        return '';
+      }
+    };
 
-    const verificationDate = s.governance?.verification_date || '2026-10-26';
-    const gazetteNo = s.governance?.gazette_notification_no || 'N/A';
-    const portalUrl = s.application_process?.official_portal_url || s.department?.official_portal;
-    const helpline = s.application_process?.escalation_helpline || '1902';
+    const title = esc(currentLang === 'kn' ? s.title.kn : s.title.en);
+    const summary = esc(currentLang === 'kn' ? s.summary.kn : s.summary.en);
+    const deptName = esc(currentLang === 'kn' ? s.department.name_kn : s.department.name_en);
+    const benefitDesc = esc(currentLang === 'kn' ? s.benefits.description_kn : s.benefits.description_en);
+    const isKarnataka = s.sponsoring_government === 'karnataka_state';
+    const govtBadgeText = esc(isKarnataka
+      ? (currentLang === 'kn' ? 'ಕರ್ನಾಟಕ ರಾಜ್ಯ ಸರ್ಕಾರಿ ಯೋಜನೆ' : 'Karnataka State Welfare Scheme')
+      : (s.sponsoring_government === 'centrally_sponsored'
+          ? (currentLang === 'kn' ? 'ಕೇಂದ್ರ ಪ್ರಾಯೋಜಿತ ಯೋಜನೆ' : 'Centrally Sponsored Scheme')
+          : (currentLang === 'kn' ? 'ಕೇಂದ್ರ ಸರ್ಕಾರಿ ಯೋಜನೆ' : 'Central Government Scheme')));
+
+    const verificationDate = esc(s.governance?.verification_date || '2026-12-13');
+    const gazetteNo = esc(s.governance?.gazette_notification_no || 'N/A');
+    const portalUrl = safeUrl(s.application_process?.official_portal_url || s.department?.official_portal);
+    const helpline = esc(String(s.application_process?.escalation_helpline || '1902').replace(/[^0-9+\-\s]/g, ''));
 
     // Initialize checklist manager
     this.checklistManager = window.ChecklistManager
@@ -188,12 +211,12 @@ class SchemeDetailEngine {
 
             <h3 style="margin-top: var(--space-4);">${currentLang === 'kn' ? 'ಕಡ್ಡಾಯ ಷರತ್ತುಗಳು:' : 'Mandatory Conditions:'}</h3>
             <ul style="padding-left: 1.5rem; margin-bottom: var(--space-4);">
-              ${(currentLang === 'kn' ? s.eligibility?.required_conditions_kn : s.eligibility?.required_conditions_en)?.map(c => `<li style="margin-bottom: 6px;">${c}</li>`).join('') || ''}
+              ${(currentLang === 'kn' ? s.eligibility?.required_conditions_kn : s.eligibility?.required_conditions_en)?.map(c => `<li style="margin-bottom: 6px;">${esc(c)}</li>`).join('') || ''}
             </ul>
 
             <h3 style="color: var(--color-danger); margin-top: var(--space-4);">${currentLang === 'kn' ? 'ಯಾರು ಅರ್ಹರಲ್ಲ (ಹೊರತುಪಡಿಸುವಿಕೆ):' : 'Exclusions (Who is NOT eligible):'}</h3>
             <ul style="padding-left: 1.5rem; color: #7f1d1d;">
-              ${(currentLang === 'kn' ? s.eligibility?.exclusions_kn : s.eligibility?.exclusions_en)?.map(e => `<li style="margin-bottom: 6px;">${e}</li>`).join('') || ''}
+              ${(currentLang === 'kn' ? s.eligibility?.exclusions_kn : s.eligibility?.exclusions_en)?.map(e => `<li style="margin-bottom: 6px;">${esc(e)}</li>`).join('') || ''}
             </ul>
           </section>
 
@@ -207,7 +230,7 @@ class SchemeDetailEngine {
                 <div class="timeline-step">
                   <div class="step-num-badge">${idx + 1}</div>
                   <div style="padding-top: 4px; font-size: var(--font-size-base);">
-                    ${step}
+                    ${esc(step)}
                   </div>
                 </div>
               `).join('') || ''}
@@ -237,15 +260,16 @@ class SchemeDetailEngine {
 
             <div id="checklistItemsList">
               ${docs.map(doc => {
-                const docName = currentLang === 'kn' ? doc.name_kn : doc.name_en;
-                const authority = currentLang === 'kn' ? doc.issuing_authority_kn : doc.issuing_authority_en;
+                const docName = esc(currentLang === 'kn' ? doc.name_kn : doc.name_en);
+                const authority = esc(currentLang === 'kn' ? doc.issuing_authority_kn : doc.issuing_authority_en);
+                const safeCode = esc(doc.code);
                 const isChecked = this.checklistManager ? this.checklistManager.isChecked(doc.code) : false;
 
                 return `
                   <div class="checklist-item">
-                    <input type="checkbox" id="doc_${doc.code}" class="checklist-checkbox" data-doc-code="${doc.code}" ${isChecked ? 'checked' : ''} />
+                    <input type="checkbox" id="doc_${safeCode}" class="checklist-checkbox" data-doc-code="${safeCode}" ${isChecked ? 'checked' : ''} />
                     <div class="checklist-details">
-                      <label for="doc_${doc.code}" class="doc-name" style="cursor: pointer;">
+                      <label for="doc_${safeCode}" class="doc-name" style="cursor: pointer;">
                         ${docName}
                         ${doc.is_mandatory ? `<span class="badge badge-state" style="margin-left: 8px;">${currentLang === 'kn' ? 'ಕಡ್ಡಾಯ' : 'Mandatory'}</span>` : ''}
                       </label>
@@ -318,7 +342,7 @@ class SchemeDetailEngine {
           : `*GramKalyan Civic Info*\n\n📌 *Scheme:* ${title}\n💰 *Benefit:* ${benefitDesc}\n📞 *Helpline:* ${helpline}\n\nCheck official details at Grama One or GramKalyan.`;
 
         const encoded = encodeURIComponent(text);
-        window.open(`https://api.whatsapp.com/send?text=${encoded}`, '_blank');
+        window.open(`https://api.whatsapp.com/send?text=${encoded}`, '_blank', 'noopener,noreferrer');
       });
     }
 

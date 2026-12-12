@@ -226,7 +226,7 @@ assert(chatWidgetSrc.includes("e.key === 'Escape'"), 'chat-assistant.js supports
 // -----------------------------------------------------------------
 console.log('\n5. Checking Service Worker v8, CSS, i18n, config.toml & HTML pages...');
 const swSrc = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
-assert(swSrc.includes("gramkalyan-shell-v8") || swSrc.includes("gramkalyan-shell-v9") || swSrc.includes("gramkalyan-shell-v10") || swSrc.includes("gramkalyan-shell-v11") || swSrc.includes("gramkalyan-shell-v12") || swSrc.includes("gramkalyan-shell-v13") || swSrc.includes("gramkalyan-shell-v14") || swSrc.includes("gramkalyan-shell-v15"), 'Service Worker bumped to gramkalyan-shell-v8 or higher');
+assert(swSrc.includes("gramkalyan-shell-v8") || swSrc.includes("gramkalyan-shell-v9") || swSrc.includes("gramkalyan-shell-v10") || swSrc.includes("gramkalyan-shell-v11") || swSrc.includes("gramkalyan-shell-v12") || swSrc.includes("gramkalyan-shell-v13") || swSrc.includes("gramkalyan-shell-v14") || swSrc.includes("gramkalyan-shell-v15") || swSrc.includes("gramkalyan-shell-v16"), 'Service Worker bumped to gramkalyan-shell-v8 or higher');
 assert(swSrc.includes('toCleanResponse') && swSrc.includes("event.request.mode === 'navigate'"), 'Service Worker strips redirected flags and handles navigate mode safely');
 assert(swSrc.includes("'/facilitator.html'") && swSrc.includes("'/js/facilitator.js'") && swSrc.includes("'/js/chat-assistant.js'"), 'Service Worker caches facilitator.html, js/facilitator.js, and js/chat-assistant.js');
 

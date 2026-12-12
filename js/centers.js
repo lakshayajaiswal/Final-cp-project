@@ -495,8 +495,11 @@ class CenterDirectoryEngine {
       ).join('');
 
       // WhatsApp / SMS Share Payload
+      const siteCenterUrl = (typeof window !== 'undefined' && window.location?.origin && window.location.origin.startsWith('http'))
+        ? window.location.origin + '/centers.html'
+        : 'https://final-cp-project.pages.dev/centers.html';
       const shareText = encodeURIComponent(
-        `🏛️ ${name}\n📍 ${address}\n📞 ${center.contact_phone}\n🕒 ${hours}\n\n👉 GramKalyan: https://gramakalyan.org/centers.html`
+        `🏛️ ${name}\n📍 ${address}\n📞 ${center.contact_phone}\n🕒 ${hours}\n\n👉 GramKalyan: ${siteCenterUrl}`
       );
 
       // Google Maps query URL

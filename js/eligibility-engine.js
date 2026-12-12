@@ -38,7 +38,8 @@ const WIZARD_STEPS = [
       { value: 'ST',       label_kn: 'ಪರಿಶಿಷ್ಟ ಪಂಗಡ',               label_en: 'Scheduled Tribe (ST)' },
       { value: 'OBC',      label_kn: 'ಇತರ ಹಿಂದುಳಿದ ವರ್ಗ',          label_en: 'Other Backward Class (OBC)' },
       { value: 'General',  label_kn: 'ಸಾಮಾನ್ಯ ವರ್ಗ',               label_en: 'General Category' },
-      { value: 'Minority', label_kn: 'ಅಲ್ಪಸಂಖ್ಯಾತ',                label_en: 'Minority' }
+      { value: 'Minority', label_kn: 'ಅಲ್ಪಸಂಖ್ಯಾತ',                label_en: 'Minority' },
+      { value: 'prefer_not_to_say', label_kn: 'ಹೇಳಲು ಇಚ್ಛಿಸುವುದಿಲ್ಲ (ಬಿಟ್ಟುಬಿಡಿ)', label_en: 'Prefer not to say (Skip)' }
     ]
   },
   {
@@ -63,7 +64,8 @@ const WIZARD_STEPS = [
       { value: 100000, label_kn: '₹೫೦,೦೦೧ – ₹೧,೦೦,೦೦೦',         label_en: 'Rs.50,001 - Rs.1,00,000' },
       { value: 200000, label_kn: '₹೧,೦೦,೦೦೧ – ₹೨,೦೦,೦೦೦',       label_en: 'Rs.1,00,001 - Rs.2,00,000' },
       { value: 500000, label_kn: '₹೨,೦೦,೦೦೧ – ₹೫,೦೦,೦೦೦',       label_en: 'Rs.2,00,001 - Rs.5,00,000' },
-      { value: 999999, label_kn: '₹೫,೦೦,೦೦೦ ಕ್ಕಿಂತ ಹೆಚ್ಚು',     label_en: 'Above Rs.5,00,000' }
+      { value: 999999, label_kn: '₹೫,೦೦,೦೦೦ ಕ್ಕಿಂತ ಹೆಚ್ಚು',     label_en: 'Above Rs.5,00,000' },
+      { value: 'prefer_not_to_say', label_kn: 'ಹೇಳಲು ಇಚ್ಛಿಸುವುದಿಲ್ಲ (ಬಿಟ್ಟುಬಿಡಿ)', label_en: 'Prefer not to say (Skip)' }
     ]
   },
   {
@@ -140,7 +142,15 @@ function evaluateScheme(scheme, answers, lang) {
   }
 
   if (elig.caste_categories && elig.caste_categories.length > 0 && !elig.caste_categories.includes('all')) {
-    if (!elig.caste_categories.includes(answers.caste_category)) {
+    if (answers.caste_category === 'prefer_not_to_say') {
+      const coversAllFive = ['SC', 'ST', 'OBC', 'General', 'Minority'].every(c => elig.caste_categories.includes(c));
+      if (!coversAllFive) {
+        conditional = true;
+        reasons.push(lang === 'kn'
+          ? 'ಸಾಮಾಜಿಕ ವರ್ಗವನ್ನು ನಮೂದಿಸಿಲ್ಲ — ಈ ಯೋಜನೆಯು ' + elig.caste_categories.join(', ') + ' ವರ್ಗಗಳಿಗೆ ಮಾತ್ರ ಅನ್ವಯಿಸುತ್ತದೆ.'
+          : 'Category skipped — verify that you belong to an eligible category (' + elig.caste_categories.join(', ') + ').');
+      }
+    } else if (!elig.caste_categories.includes(answers.caste_category)) {
       ineligible = true;
       reasons.push(lang === 'kn'
         ? 'ನಿಮ್ಮ ಸಾಮಾಜಿಕ ವರ್ಗ ಈ ಯೋಜನೆಯ ವ್ಯಾಪ್ತಿಗೆ ಒಳಪಡುವುದಿಲ್ಲ.'
@@ -157,11 +167,18 @@ function evaluateScheme(scheme, answers, lang) {
     }
   }
 
-  if (elig.max_annual_income_inr !== null && answers.annual_income_inr > elig.max_annual_income_inr) {
-    ineligible = true;
-    reasons.push(lang === 'kn'
-      ? 'ವಾರ್ಷಿಕ ಆದಾಯ ಮಿತಿ ಮೀರಿದೆ.'
-      : 'Annual income exceeds the scheme limit.');
+  if (elig.max_annual_income_inr !== null) {
+    if (answers.annual_income_inr === 'prefer_not_to_say' || answers.annual_income_inr === null || answers.annual_income_inr === undefined) {
+      conditional = true;
+      reasons.push(lang === 'kn'
+        ? 'ಆದಾಯವನ್ನು ನಮೂದಿಸಿಲ್ಲ — ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹' + elig.max_annual_income_inr.toLocaleString('en-IN') + ' ಒಳಗಿದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.'
+        : 'Income skipped — verify household annual income is within ₹' + elig.max_annual_income_inr.toLocaleString('en-IN') + '.');
+    } else if (answers.annual_income_inr > elig.max_annual_income_inr) {
+      ineligible = true;
+      reasons.push(lang === 'kn'
+        ? 'ವಾರ್ಷಿಕ ಆದಾಯ ಮಿತಿ ಮೀರಿದೆ.'
+        : 'Annual income exceeds the scheme limit.');
+    }
   }
 
   if (elig.land_holding_max_acres !== null && answers.land_holding_acres > elig.land_holding_max_acres) {
@@ -482,12 +499,12 @@ class EligibilityWizard {
 
     let html = '<div class="results-summary-banner"><div class="results-summary-icon">🎯</div>' +
       '<h2 class="results-summary-title">' +
-      (kn ? (buckets.eligible.length + ' ಯೋಜನೆಗಳಿಗೆ ನೀವು ಖಚಿತ ಅರ್ಹರು' + (buckets.conditional.length > 0 ? ', ' + buckets.conditional.length + ' ಷರತ್ತುಬದ್ಧ' : ''))
-          : ('You qualify for ' + buckets.eligible.length + ' scheme(s)' + (buckets.conditional.length > 0 ? ' and conditionally for ' + buckets.conditional.length + ' more' : ''))) +
+      (kn ? ('ಪ್ರಾಥಮಿಕ ಅರ್ಹತಾ ಹೊಂದಾಣಿಕೆ: ' + buckets.eligible.length + ' ಯೋಜನೆಗಳು' + (buckets.conditional.length > 0 ? ', ' + buckets.conditional.length + ' ಹೆಚ್ಚುವರಿ ಪರಿಶೀಲನೆಗೆ' : ''))
+          : ('Preliminary Match: ' + buckets.eligible.length + ' scheme(s)' + (buckets.conditional.length > 0 ? ' + ' + buckets.conditional.length + ' needing confirmation' : ''))) +
       '</h2>' +
       '<p class="results-summary-note">' +
-      (kn ? 'ಈ ಫಲಿತಾಂಶ ನಿಮ್ಮ ಉತ್ತರಗಳ ಆಧಾರದ ಮೇಲೆ ಮಾತ್ರ. ಅಧಿಕೃತ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರದಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.'
-          : 'This result is based only on your answers. Verify at a Grama One centre before submitting an official application.') +
+      (kn ? 'ಇದು ನಿಮ್ಮ ಉತ್ತರಗಳ ಆಧಾರದ ಮೇಲಿನ ಪ್ರಾಥಮಿಕ ಮಾರ್ಗದರ್ಶಿ ಮಾತ್ರ (ಖಚಿತ ಮಂಜೂರಾತಿಯಲ್ಲ). ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಗ್ರಾಮ ಒನ್ ಅಥವಾ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಯಮಗಳನ್ನು ದೃಢಪಡಿಸಿಕೊಳ್ಳಿ.'
+          : 'This is a preliminary guide based on your answers—not guaranteed approval. Always confirm final eligibility at Grama One or the official government portal.') +
       '</p></div>';
 
     const getOptionLabel = (stepId, val) => {
@@ -560,16 +577,18 @@ class EligibilityWizard {
   _renderResultCard(item, bucket) {
     const { scheme, reasons } = item;
     const kn = this.lang === 'kn';
-    const title = kn ? scheme.title.kn : scheme.title.en;
-    const summary = kn ? scheme.summary.kn : scheme.summary.en;
-    const dept = kn ? scheme.department.name_kn : scheme.department.name_en;
-    return '<div class="result-card result-card--' + bucket + '">' +
+    const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const title = esc(kn ? scheme.title.kn : scheme.title.en);
+    const summary = esc(kn ? scheme.summary.kn : scheme.summary.en);
+    const dept = esc(kn ? scheme.department.name_kn : scheme.department.name_en);
+    const safeSlug = encodeURIComponent(scheme.slug || '');
+    return '<div class="result-card result-card--' + esc(bucket) + '">' +
       '<div class="result-card-header"><h4 class="result-card-title">' + title + '</h4>' +
       '<span class="result-card-dept">' + dept + '</span></div>' +
       '<p class="result-card-summary">' + summary + '</p>' +
-      (reasons.length > 0 ? '<ul class="result-reasons">' + reasons.map(r => '<li>' + r + '</li>').join('') + '</ul>' : '') +
+      (reasons.length > 0 ? '<ul class="result-reasons">' + reasons.map(r => '<li>' + esc(r) + '</li>').join('') + '</ul>' : '') +
       '<div class="result-card-actions">' +
-      '<a href="/scheme-detail.html?slug=' + scheme.slug + '" class="btn btn-sm btn-primary">' +
+      '<a href="/scheme-detail.html?slug=' + safeSlug + '" class="btn btn-sm btn-primary">' +
       (kn ? 'ಸಂಪೂರ್ಣ ವಿವರ ನೋಡಿ' : 'View Full Details') + '</a></div></div>';
   }
 

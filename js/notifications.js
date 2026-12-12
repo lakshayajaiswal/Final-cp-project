@@ -164,16 +164,19 @@ class NotificationBellWidget {
       return;
     }
 
+    const escNotif = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     listEl.innerHTML = this.reminders.map(rem => {
       const unreadClass = rem.is_read ? '' : 'is-unread';
-      const safeTitle = String(rem.reminder_title || '').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const safeTitle = escNotif(rem.reminder_title);
+      const safeId = escNotif(rem.id);
+      const safeDate = escNotif(rem.target_date);
       const markLabel = lang === 'kn' ? 'ಓದಿದ್ದೇನೆ' : 'Mark read';
       return `
-        <div class="notif-item ${unreadClass}" data-rem-id="${rem.id}">
+        <div class="notif-item ${unreadClass}" data-rem-id="${safeId}">
           <div class="notif-item-title">${safeTitle}</div>
           <div class="notif-item-meta">
-            <span>📅 ${rem.target_date}</span>
-            ${!rem.is_read ? `<button type="button" class="notif-read-btn" data-mark-read="${rem.id}">${markLabel}</button>` : ''}
+            <span>📅 ${safeDate}</span>
+            ${!rem.is_read ? `<button type="button" class="notif-read-btn" data-mark-read="${safeId}">${markLabel}</button>` : ''}
           </div>
         </div>
       `;

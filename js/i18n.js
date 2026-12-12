@@ -71,6 +71,15 @@ const translations = {
     "filter.govt_all": "ಎಲ್ಲಾ ಸರ್ಕಾರಗಳು",
     "filter.govt_central": "ಕೇಂದ್ರ ಸರ್ಕಾರ",
     "filter.govt_state": "ಕರ್ನಾಟಕ ರಾಜ್ಯ",
+    "filter.who_label": "ನೀವು ಯಾರು?",
+    "persona.all": "ಎಲ್ಲಾ ನಾಗರಿಕರು",
+    "persona.farmers": "🌾 ರೈತರು",
+    "persona.women": "👩 ಮಹಿಳೆಯರು",
+    "persona.students": "🎓 ವಿದ್ಯಾರ್ಥಿಗಳು",
+    "persona.seniors": "👴 ಹಿರಿಯ ನಾಗರಿಕರು",
+    "persona.workers": "🛠️ ಕಾರ್ಮಿಕರು",
+    "persona.disability": "♿ ದಿವ್ಯಾಂಗರು",
+    "persona.entrepreneurs": "💼 ಉದ್ಯಮಿಗಳು",
 
     // Badges & Statuses
     "badge.karnataka": "ಕರ್ನಾಟಕ ರಾಜ್ಯ",
@@ -392,6 +401,15 @@ const translations = {
     "filter.govt_all": "All Governments",
     "filter.govt_central": "Central Govt",
     "filter.govt_state": "Karnataka State",
+    "filter.who_label": "Who are you?",
+    "persona.all": "Everyone",
+    "persona.farmers": "🌾 Farmers",
+    "persona.women": "👩 Women",
+    "persona.students": "🎓 Students",
+    "persona.seniors": "👴 Senior Citizens",
+    "persona.workers": "🛠️ Workers & Artisans",
+    "persona.disability": "♿ Persons with Disabilities",
+    "persona.entrepreneurs": "💼 Entrepreneurs",
 
     // Badges & Statuses
     "badge.karnataka": "Karnataka State",

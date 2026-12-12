@@ -4,12 +4,32 @@
  * sector filter chips, department selector, and Web Speech API voice search.
  */
 
+function escapeCatalogHtml(text) {
+  return String(text ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function safePortalHref(url) {
+  if (!url || typeof url !== 'string') return '';
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === 'https:' ? parsed.href : '';
+  } catch (_) {
+    return '';
+  }
+}
+
 class SchemeCatalog {
   constructor() {
     this.schemes = [];
     this.filteredSchemes = [];
     this.savedSlugs = new Set();
     this.activeGovt = 'all';
+    this.activePersona = 'all';
     this.activeSector = 'all';
     this.activeDepartment = 'all';
     this.searchQuery = '';
@@ -144,6 +164,21 @@ class SchemeCatalog {
       });
     });
 
+    // Beneficiary Persona ("Who are you?") quick filter buttons
+    const personaBtns = document.querySelectorAll('.persona-btn[data-persona]');
+    personaBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        personaBtns.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
+        this.activePersona = btn.getAttribute('data-persona') || 'all';
+        this.applyFilters();
+      });
+    });
+
     // Sector chips listener
     const chipBtns = document.querySelectorAll('.chip-btn[data-sector]');
     chipBtns.forEach(btn => {
@@ -234,6 +269,36 @@ class SchemeCatalog {
     }
   }
 
+  matchesPersona(scheme, persona) {
+    if (!persona || persona === 'all') return true;
+    if (Array.isArray(scheme.beneficiary_groups) && scheme.beneficiary_groups.includes(persona)) {
+      return true;
+    }
+    const dept = (scheme.department && scheme.department.code) || '';
+    const slug = scheme.slug || '';
+    const elig = scheme.eligibility || {};
+    const occs = Array.isArray(elig.occupation_types) ? elig.occupation_types : [];
+    const benType = (scheme.benefits && scheme.benefits.type) || '';
+    switch (persona) {
+      case 'farmers':
+        return dept === 'AGRI' || occs.includes('farmer') || slug.includes('ganga-kalyana');
+      case 'women':
+        return dept === 'WCD' || elig.gender === 'female' || slug === 'shakti-scheme' || slug === 'udyogini-karnataka' || slug === 'sukanya-samriddhi' || slug === 'pm-ujjwala';
+      case 'students':
+        return dept === 'EDU' || dept === 'SKILL' || occs.includes('student') || benType === 'scholarship' || slug === 'yuva-nidhi';
+      case 'seniors':
+        return (benType === 'pension' && slug !== 'karnataka-disability-pension') || (elig.min_age && elig.min_age >= 50);
+      case 'workers':
+        return dept === 'LABOUR' || occs.includes('worker') || occs.includes('artisan') || occs.includes('vendor') || slug === 'mgnrega' || slug === 'pm-vishwakarma' || slug === 'pm-svanidhi';
+      case 'disability':
+        return slug.includes('disability') || slug.includes('saksham');
+      case 'entrepreneurs':
+        return dept === 'MSME' || benType === 'loan' || slug === 'udyogini-karnataka';
+      default:
+        return true;
+    }
+  }
+
   applyFilters() {
     this.filteredSchemes = this.schemes.filter(scheme => {
       // 0. Government sponsor match
@@ -243,6 +308,9 @@ class SchemeCatalog {
       } else if (this.activeGovt === 'karnataka_state') {
         matchesGovt = scheme.sponsoring_government === 'karnataka_state' || scheme.sponsoring_government === 'centrally_sponsored';
       }
+
+      // 0b. Beneficiary persona match
+      const matchesPersona = this.matchesPersona(scheme, this.activePersona);
 
       // 1. Sector match
       let matchesSector = true;
@@ -263,10 +331,10 @@ class SchemeCatalog {
             matchesSector = dept === 'HOUSING';
             break;
           case 'employment':
-            matchesSector = dept === 'MSME' || dept === 'RDPR';
+            matchesSector = dept === 'MSME' || dept === 'RDPR' || dept === 'LABOUR';
             break;
           case 'social':
-            matchesSector = dept === 'SWD' || scheme.slug === 'karnataka-disability-pension' || scheme.slug === 'nsap-pension';
+            matchesSector = dept === 'SWD' || dept === 'LABOUR' || scheme.slug === 'karnataka-disability-pension' || scheme.slug === 'nsap-pension';
             break;
           case 'energy':
             matchesSector = dept === 'ENERGY';
@@ -275,7 +343,7 @@ class SchemeCatalog {
             matchesSector = dept === 'FCS';
             break;
           case 'youth':
-            matchesSector = dept === 'SKILL' || dept === 'EDU' || scheme.slug === 'post-matric-scholarship';
+            matchesSector = dept === 'SKILL' || dept === 'EDU' || scheme.slug === 'post-matric-scholarship' || scheme.slug === 'raitha-vidya-nidhi';
             break;
           case 'transport':
             matchesSector = dept === 'TRANS';
@@ -308,7 +376,7 @@ class SchemeCatalog {
         matchesSearch = fullSearchString.includes(this.searchQuery);
       }
 
-      return matchesGovt && matchesSector && matchesDept && matchesSearch;
+      return matchesGovt && matchesPersona && matchesSector && matchesDept && matchesSearch;
     });
 
     this.render();
@@ -318,54 +386,61 @@ class SchemeCatalog {
     const container = document.getElementById('schemesContainer');
     if (!container) return;
 
+    const currentLang = window.i18n ? window.i18n.getLang() : 'kn';
+    const metaBar = document.getElementById('catalogMetaBar');
+    if (metaBar) {
+      metaBar.textContent = currentLang === 'kn'
+        ? `ಒಟ್ಟು ${this.schemes.length} ರಲ್ಲಿ ${this.filteredSchemes.length} ಯೋಜನೆಗಳು ತೋರಿಸಲಾಗುತ್ತಿದೆ`
+        : `Showing ${this.filteredSchemes.length} of ${this.schemes.length} verified & catalogued schemes`;
+    }
+
     if (this.filteredSchemes.length === 0) {
       const notFoundText = window.i18n ? window.i18n.t('card.not_found') : 'No matching schemes found.';
       container.innerHTML = `
         <div class="safety-box" style="grid-column: 1 / -1; text-align: center; padding: 3rem 1rem;">
-          <p style="font-size: var(--font-size-lg); font-weight: 700; margin-bottom: 1rem;">${notFoundText}</p>
+          <p style="font-size: var(--font-size-lg); font-weight: 700; margin-bottom: 1rem;">${escapeCatalogHtml(notFoundText)}</p>
         </div>
       `;
       return;
     }
 
-    const currentLang = window.i18n ? window.i18n.getLang() : 'kn';
-
     container.innerHTML = this.filteredSchemes.map(scheme => {
-      const title = currentLang === 'kn' ? scheme.title.kn : scheme.title.en;
-      const summary = currentLang === 'kn' ? scheme.summary.kn : scheme.summary.en;
-      const deptName = currentLang === 'kn' ? scheme.department.name_kn : scheme.department.name_en;
-      const benefitDesc = currentLang === 'kn' ? scheme.benefits.description_kn : scheme.benefits.description_en;
+      const title = escapeCatalogHtml(currentLang === 'kn' ? scheme.title.kn : scheme.title.en);
+      const summary = escapeCatalogHtml(currentLang === 'kn' ? scheme.summary.kn : scheme.summary.en);
+      const deptName = escapeCatalogHtml(currentLang === 'kn' ? scheme.department.name_kn : scheme.department.name_en);
+      const benefitDesc = escapeCatalogHtml(currentLang === 'kn' ? scheme.benefits.description_kn : scheme.benefits.description_en);
+      const safeSlug = encodeURIComponent(scheme.slug || '');
 
       // Government Badge
       const isKarnataka = scheme.sponsoring_government === 'karnataka_state';
       const isJoint = scheme.sponsoring_government === 'centrally_sponsored';
       const govtBadgeClass = isKarnataka ? 'badge-state' : 'badge-central';
-      const govtBadgeText = window.i18n
+      const govtBadgeText = escapeCatalogHtml(window.i18n
         ? (isKarnataka
             ? window.i18n.t('badge.karnataka')
             : (isJoint ? window.i18n.t('badge.centrally_sponsored') : window.i18n.t('badge.central')))
-        : (isKarnataka ? 'Karnataka State' : (isJoint ? 'Centrally Sponsored' : 'Central Govt'));
+        : (isKarnataka ? 'Karnataka State' : (isJoint ? 'Centrally Sponsored' : 'Central Govt')));
 
       // Status Badge
-      const isVerified = scheme.status === 'published' || scheme.governance?.verification_date;
+      const isVerified = scheme.status === 'published' && scheme.eligibility?.verification_status === 'verified';
       const statusBadgeClass = isVerified ? 'badge-verified' : 'badge-draft';
-      const statusBadgeText = window.i18n
+      const statusBadgeText = escapeCatalogHtml(window.i18n
         ? (isVerified ? window.i18n.t('badge.verified') : window.i18n.t('badge.draft'))
-        : (isVerified ? 'Verified' : 'Draft');
+        : (isVerified ? 'Verified' : 'Needs Review'));
 
-      const verificationDate = scheme.governance?.verification_date || '2026-10-26';
-      const verificationPrefix = window.i18n ? window.i18n.t('card.verified_on') : 'Verified:';
-      const viewDetailText = window.i18n ? window.i18n.t('card.view_detail') : 'View Details';
-      const applyPortalText = window.i18n ? window.i18n.t('card.apply_portal') : 'Apply on Portal';
+      const verificationDate = escapeCatalogHtml(scheme.governance?.verification_date || '2026-12-13');
+      const verificationPrefix = escapeCatalogHtml(window.i18n ? window.i18n.t('card.verified_on') : 'Verified:');
+      const viewDetailText = escapeCatalogHtml(window.i18n ? window.i18n.t('card.view_detail') : 'View Details');
+      const applyPortalText = escapeCatalogHtml(window.i18n ? window.i18n.t('card.apply_portal') : 'Apply on Portal');
 
-      const officialPortalUrl = scheme.application_process?.official_portal_url || scheme.department?.official_portal;
+      const officialPortalUrl = safePortalHref(scheme.application_process?.official_portal_url || scheme.department?.official_portal);
       const isSaved = this.savedSlugs.has(scheme.slug);
-      const saveAria = currentLang === 'kn'
+      const saveAria = escapeCatalogHtml(currentLang === 'kn'
         ? (isSaved ? 'ಉಳಿಸಿದ ಯೋಜನೆಯಿಂದ ತೆಗೆದುಹಾಕಿ' : 'ಯೋಜನೆಯನ್ನು ಉಳಿಸಿ')
-        : (isSaved ? 'Remove bookmark' : 'Save scheme bookmark');
+        : (isSaved ? 'Remove bookmark' : 'Save scheme bookmark'));
 
       return `
-        <article class="scheme-card" data-slug="${scheme.slug}">
+        <article class="scheme-card" data-slug="${escapeCatalogHtml(scheme.slug)}">
           <div class="card-header">
             <div class="card-top-meta">
               <div class="badges-row">
@@ -375,7 +450,7 @@ class SchemeCatalog {
               <button
                 type="button"
                 class="bookmark-icon-btn ${isSaved ? 'is-saved' : ''}"
-                data-bookmark-slug="${scheme.slug}"
+                data-bookmark-slug="${escapeCatalogHtml(scheme.slug)}"
                 aria-label="${saveAria}"
                 aria-pressed="${isSaved ? 'true' : 'false'}"
                 title="${saveAria}">
@@ -387,7 +462,7 @@ class SchemeCatalog {
           </div>
 
           <div class="benefit-highlight-box">
-            <span class="benefit-box-kicker">${window.i18n ? window.i18n.t('card.benefit_label') : 'Benefit:'}</span>
+            <span class="benefit-box-kicker">${escapeCatalogHtml(window.i18n ? window.i18n.t('card.benefit_label') : 'Benefit:')}</span>
             <div class="benefit-amount">${benefitDesc}</div>
           </div>
 
@@ -398,11 +473,11 @@ class SchemeCatalog {
           </div>
 
           <div class="card-footer">
-            <a href="/scheme-detail.html?slug=${scheme.slug}" class="btn btn-outline card-action-btn">
+            <a href="/scheme-detail.html?slug=${safeSlug}" class="btn btn-outline card-action-btn">
               ${viewDetailText}
             </a>
             ${officialPortalUrl ? `
-              <a href="${officialPortalUrl}" class="btn btn-primary card-action-btn official-link" data-external-portal="${officialPortalUrl}">
+              <a href="${escapeCatalogHtml(officialPortalUrl)}" class="btn btn-primary card-action-btn official-link" data-external-portal="${escapeCatalogHtml(officialPortalUrl)}">
                 ${applyPortalText} ↗
               </a>
             ` : ''}

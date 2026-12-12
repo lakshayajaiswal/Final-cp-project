@@ -112,7 +112,7 @@
         </div>
         <div class="hero-metrics-grid">
           <div class="hero-metric-tile">
-            <span class="hero-metric-value" id="heroSchemeCount">34</span>
+            <span class="hero-metric-value" id="heroSchemeCount">62</span>
             <span class="hero-metric-label" data-i18n="hero.stat_schemes_label">ಪರಿಶೀಲಿಸಿದ ಯೋಜನೆಗಳು</span>
           </div>
           <div class="hero-metric-tile">
@@ -156,6 +156,17 @@
             </div>
           </div>
         </div>
+        <div class="persona-filter-row" role="group" aria-label="Filter by Beneficiary Group">
+          <span class="persona-label" data-i18n="filter.who_label">ನೀವು ಯಾರು?</span>
+          <button type="button" class="persona-btn active" data-persona="all" aria-pressed="true" data-i18n="persona.all">ಎಲ್ಲಾ ನಾಗರಿಕರು</button>
+          <button type="button" class="persona-btn" data-persona="farmers" aria-pressed="false" data-i18n="persona.farmers">🌾 ರೈತರು</button>
+          <button type="button" class="persona-btn" data-persona="women" aria-pressed="false" data-i18n="persona.women">👩 ಮಹಿಳೆಯರು</button>
+          <button type="button" class="persona-btn" data-persona="students" aria-pressed="false" data-i18n="persona.students">🎓 ವಿದ್ಯಾರ್ಥಿಗಳು</button>
+          <button type="button" class="persona-btn" data-persona="seniors" aria-pressed="false" data-i18n="persona.seniors">👴 ಹಿರಿಯ ನಾಗರಿಕರು</button>
+          <button type="button" class="persona-btn" data-persona="workers" aria-pressed="false" data-i18n="persona.workers">🛠️ ಕಾರ್ಮಿಕರು</button>
+          <button type="button" class="persona-btn" data-persona="disability" aria-pressed="false" data-i18n="persona.disability">♿ ದಿವ್ಯಾಂಗರು</button>
+          <button type="button" class="persona-btn" data-persona="entrepreneurs" aria-pressed="false" data-i18n="persona.entrepreneurs">💼 ಉದ್ಯಮಿಗಳು</button>
+        </div>
         <div class="chips-wrapper">
           <button class="chip-btn active" data-sector="all" data-i18n="filter.all">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</button>
           <button class="chip-btn" data-sector="agri" data-i18n="filter.agri">ಕೃಷಿ & ರೈತರು</button>
@@ -174,6 +185,7 @@
 
       <!-- Schemes Cards Grid (Dynamic JS populated) -->
       <section aria-label="Schemes Directory">
+        <div id="catalogMetaBar" class="catalog-results-meta"></div>
         <div id="schemesContainer" class="schemes-grid">
           <!-- Rendered dynamically by js/catalog.js -->
         </div>

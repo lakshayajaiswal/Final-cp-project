@@ -190,18 +190,22 @@ class ProfileController {
       return;
     }
 
+    const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     const html = saved.map(scheme => {
-      const title = lang === 'kn' ? (scheme.title_kn || scheme.title_en) : scheme.title_en;
+      const title = esc(lang === 'kn' ? (scheme.title_kn || scheme.title_en) : scheme.title_en);
+      const rawSlug = String(scheme.slug || '');
+      const urlSlug = encodeURIComponent(rawSlug);
+      const attrSlug = esc(rawSlug);
       return `
         <div style="display: flex; justify-content: space-between; align-items: center; padding: var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-md); margin-bottom: var(--space-2); background: #ffffff;">
           <div>
             <strong style="color: var(--color-primary-dark); font-size: var(--font-size-sm);">${title}</strong>
           </div>
           <div style="display: flex; gap: var(--space-2);">
-            <a href="/scheme-detail.html?slug=${scheme.slug}" class="btn btn-outline" style="min-height: 36px; padding: 4px 10px; font-size: var(--font-size-xs);">
+            <a href="/scheme-detail.html?slug=${urlSlug}" class="btn btn-outline" style="min-height: 36px; padding: 4px 10px; font-size: var(--font-size-xs);">
               ${lang === 'kn' ? 'ವಿವರ' : 'View'}
             </a>
-            <button class="btn btn-outline remove-saved-btn" data-slug="${scheme.slug}" style="min-height: 36px; padding: 4px 10px; font-size: var(--font-size-xs); color: #dc2626; border-color: #fca5a5;">
+            <button class="btn btn-outline remove-saved-btn" data-slug="${attrSlug}" style="min-height: 36px; padding: 4px 10px; font-size: var(--font-size-xs); color: #dc2626; border-color: #fca5a5;">
               ✕
             </button>
           </div>
@@ -232,9 +236,11 @@ class ProfileController {
       return;
     }
 
+    const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     const html = localChecklistKeys.map(k => {
-      const slug = k.replace('gk_checklist_', '');
-      const data = JSON.parse(localStorage.getItem(k) || '{}');
+      const slug = esc(k.replace('gk_checklist_', ''));
+      let data = {};
+      try { data = JSON.parse(localStorage.getItem(k) || '{}'); } catch (_) { data = {}; }
       const count = Object.values(data).filter(Boolean).length;
       const readyLabel = this.isEn() ? `${count} docs ready` : `${count} ದಾಖಲೆಗಳು ಸಿದ್ಧವಾಗಿವೆ`;
       return `

@@ -118,8 +118,14 @@ const unverifiedSlugs = buckets.unverified.map(item => item.scheme.slug);
 assert(unverifiedSlugs.includes('gruha-lakshmi'), 'Gruha Lakshmi must fail closed as unverified');
 assert(unverifiedSlugs.includes('sandhya-suraksha'), 'Sandhya Suraksha must fail closed as unverified');
 assert(unverifiedSlugs.includes('raitha-siri'), 'Raitha Siri must fail closed as unverified');
-assert.strictEqual(buckets.unverified.length, 10, 'All 10 draft schemes must fail closed');
-console.log('  ✓ Anti-hallucination / TC-02.2 invariant passed: 10 unverified schemes failed closed safely.');
+const expectedUnverifiedCount = schemesData.filter(s => !s.eligibility || s.eligibility.verification_status !== 'verified').length;
+assert.strictEqual(buckets.unverified.length, expectedUnverifiedCount, `All ${expectedUnverifiedCount} unverified schemes must fail closed`);
+console.log(`  ✓ Anti-hallucination / TC-02.2 invariant passed: ${expectedUnverifiedCount} unverified schemes failed closed safely.`);
+
+// Test privacy skip ('prefer_not_to_say') yields conditional instead of rejecting/blindly approving
+const skipProfile = { ...eligibleProfile, caste_category: 'prefer_not_to_say', annual_income_inr: 'prefer_not_to_say' };
+const skipResult = evaluateScheme(schemesData.find(s => s.slug === 'pm-yasasvi-scholarship') || schemesData.find(s => s.slug === 'vidyasiri'), skipProfile, 'en');
+assert(skipResult.result === 'conditional' || skipResult.result === 'unverified', 'Skipped optional fields must return conditional or unverified rather than ineligible');
 
 // Test exclusion: Taxpayer Profile
 const taxpayerProfile = { ...eligibleProfile, pays_income_tax: 'yes' };

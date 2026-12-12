@@ -144,34 +144,37 @@ class FacilitatorEngine {
     if (!container) return;
 
     const kn = lang === 'kn';
+    const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     const renderGroup = (title, items, badgeClass) => {
       if (!items.length) return '';
       return `
         <div style="margin-bottom: var(--space-6);">
           <h2 style="font-size: var(--font-size-lg); margin-bottom: var(--space-3); color: var(--color-primary-dark);">
-            ${title} (${items.length})
+            ${esc(title)} (${items.length})
           </h2>
           <div class="fac-results-grid">
             ${items.map(({ scheme, reasons }) => {
-              const name = kn ? scheme.title.kn : scheme.title.en;
+              const name = esc(kn ? scheme.title.kn : scheme.title.en);
+              const safeSlug = encodeURIComponent(scheme.slug || '');
+              const attrSlug = esc(scheme.slug);
               const checked = this.selectedSlugs.has(scheme.slug) ? 'checked' : '';
               return `
                 <article class="center-card" style="padding: var(--space-4);">
                   <div>
                     <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
                       <h3 class="center-card-title" style="font-size: var(--font-size-base);">${name}</h3>
-                      <span class="badge ${badgeClass}">${scheme.department?.code || ''}</span>
+                      <span class="badge ${esc(badgeClass)}">${esc(scheme.department?.code || '')}</span>
                     </div>
                     <p style="font-size: var(--font-size-xs); color: var(--color-text-muted); margin: var(--space-2) 0;">
-                      ${reasons[0] || ''}
+                      ${esc(reasons[0] || '')}
                     </p>
                   </div>
                   <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-top: var(--space-3); padding-top: var(--space-2); border-top: 1px solid var(--color-border-subtle);">
                     <label class="checkbox-label" style="min-height: 44px; font-weight:700;">
-                      <input type="checkbox" class="fac-combine-cb" data-slug="${scheme.slug}" ${checked} />
+                      <input type="checkbox" class="fac-combine-cb" data-slug="${attrSlug}" ${checked} />
                       <span>${kn ? 'ದಾಖಲೆ ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ' : 'Add to Checklist'}</span>
                     </label>
-                    <a href="/scheme-detail.html?slug=${scheme.slug}" class="btn btn-outline" style="min-height: 40px; padding: 4px 10px; font-size: var(--font-size-xs);">
+                    <a href="/scheme-detail.html?slug=${safeSlug}" class="btn btn-outline" style="min-height: 40px; padding: 4px 10px; font-size: var(--font-size-xs);">
                       ${kn ? 'ವಿವರ' : 'Details'} →
                     </a>
                   </div>
@@ -257,10 +260,11 @@ class FacilitatorEngine {
       return;
     }
 
+    const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     body.innerHTML = docs.map(d => {
-      const docName = kn ? d.name_kn : d.name_en;
-      const auth = kn ? d.issuing_authority_kn : d.issuing_authority_en;
-      const schemeNames = d.schemes.map(s => (kn ? s.title.kn : s.title.en)).join(', ');
+      const docName = esc(kn ? d.name_kn : d.name_en);
+      const auth = esc(kn ? d.issuing_authority_kn : d.issuing_authority_en);
+      const schemeNames = esc(d.schemes.map(s => (kn ? s.title.kn : s.title.en)).join(', '));
       return `
         <div class="checklist-item">
           <input type="checkbox" class="checklist-checkbox" aria-label="${docName}" />
